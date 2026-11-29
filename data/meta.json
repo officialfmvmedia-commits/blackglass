@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T15:58:40.781462Z",
- "threat": 59,
+ "generated": "2026-11-29T22:44:10.034922Z",
+ "threat": 58,
  "counts": {
   "addresses": 221,
   "clusters": 16,
   "alerts": 2190,
   "candidates": 1315,
-  "alerts_30d": 615,
+  "alerts_30d": 612,
   "txs_scanned": 2754,
   "alerts_by_type": {
    "exchange": 616,
@@ -16,8 +16,8 @@
   "registry_wallets": 457,
   "exchanges": 19,
   "incidents": 40,
-  "new_this_run": 1,
-  "flagged_hack_addresses": 51913
+  "new_this_run": 0,
+  "flagged_hack_addresses": 51916
  },
  "sources": [
   {
@@ -116,7 +116,7 @@
    "name": "Elliptic Binance-hack blocklist (CSV)",
    "url": "https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv",
    "ok": true,
-   "count": 51913
+   "count": 51916
   },
   {
    "name": "DefiLlama coin prices",
