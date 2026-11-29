@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:38:32.403366Z",
+ "generated": "2026-11-29T15:58:40.781462Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,14 +21,14 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 102971520,
-   "flow_out_usd": 123219413,
+   "flow_in_usd": 59315,
+   "flow_out_usd": 1349,
    "biggest": {
-    "usd": 39935080.0,
-    "text": "40.00M USD1 out to 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x9fec7fd792190efe2cd784e9b0450e4f72074c76eb2dcb89475333fd765a122a"
+    "usd": 36519.58002,
+    "text": "4,000 LINK in from 0xde1C31\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x7f419123efa963964b79350f6256e88bcc712d6285c356e23a81526e0e802294"
    },
-   "alerts_24h": 12,
+   "alerts_24h": 4,
    "anomaly": false
   },
   {
@@ -65,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 9514858,
-   "flow_out_usd": 1583103,
+   "flow_in_usd": 20452131,
+   "flow_out_usd": 2222080,
    "biggest": {
-    "usd": 3403234.74035616,
-    "text": "3.41M USDT in from 0x386F6B\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa22d0befc86a7bf840bcbdcb43c75b29cd1dde761502d6bbd38e0b035eeb9125"
+    "usd": 16607751.661575759,
+    "text": "16.62M USDT in from 0x386F6B\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xd9938f7096e63bb3e0e7391fca22ae110161f799500fea5dfa8194b46b80e128"
    },
-   "alerts_24h": 7,
+   "alerts_24h": 6,
    "anomaly": false
   },
   {
@@ -90,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 93907,
-   "flow_out_usd": 82762,
+   "flow_in_usd": 5666,
+   "flow_out_usd": 5719,
    "biggest": {
-    "usd": 79935.04,
-    "text": "80,000 USDT0 out to 0x07527f\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x43d644534d8a68484cfa7370898e01d47e977cb658ce514f7145dd61b3dfefa6"
+    "usd": 2998.146,
+    "text": "3,000 USDT0 out to 0x44966c\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0x7c825e48b4b4db9fcc7321b84bdec243e452d48240476123e3a8a8b2bd51af54"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,9 +129,13 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 458151,
+   "flow_out_usd": 10104,
+   "biggest": {
+    "usd": 403798.704104,
+    "text": "403,879 USDC in from 0x6c08aE\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x48ee52411143b3753f8dce4e1188ac5cc7948d20f847f268fbd6fe97c3b56bde"
+   },
    "alerts_24h": 1,
    "anomaly": true
   },
@@ -146,13 +150,9 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 1,
+   "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": {
-    "usd": 0.9859730827669689,
-    "text": "0.0005974 ETH in from 0xc1b8B4\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x75a979e9721d7cef1e0d1d61d08d444cb752be769ec4e398d07d96da45ed306e"
-   },
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -257,13 +257,9 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 166587,
-   "flow_out_usd": 10850561,
-   "biggest": {
-    "usd": 9997120.0,
-    "text": "10.00M USDE out to 0x9642b2\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xc1d90919715d9bcd42aa56e501a65cc6a6638b645339d5f6f61681ef4e41f6e0"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 1,
    "anomaly": false
   },
@@ -298,7 +294,7 @@
    "flow_in_usd": 0,
    "flow_out_usd": 0,
    "biggest": null,
-   "alerts_24h": 1,
+   "alerts_24h": 0,
    "anomaly": false
   },
   {
@@ -362,13 +358,9 @@
     "unspecified": 1
    },
    "monitored": true,
-   "flow_in_usd": 8929,
-   "flow_out_usd": 18326,
-   "biggest": {
-    "usd": 3937.4849605799996,
-    "text": "799,962 PEOPLE out to 0x6C55c3\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x2fe52d0468d137af303fede7fcd950be06238491cdee2d8d5880106c5e79933f"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   }
