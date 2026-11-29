@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:15:43.992855Z",
+ "generated": "2026-11-29T00:02:01.637509Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -22,12 +22,8 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 6386891,
-   "biggest": {
-    "usd": 5870726.4,
-    "text": "399.00M PORTAL out to 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x54c823c3f32202780361e8532953b0fa5927bfaf78a9ba3885217c714277eb32"
-   },
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 1,
    "anomaly": false
   },
@@ -65,14 +61,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 4150289,
-   "flow_out_usd": 37401781,
+   "flow_in_usd": 42079890,
+   "flow_out_usd": 6661931,
    "biggest": {
-    "usd": 7995421.853328599,
-    "text": "8.00M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xec32bb3fded0f190f292a7ee4544ff666190e160ea996c55022cb962e5d3301c"
+    "usd": 22745306.712883998,
+    "text": "22.76M USDT in from 0x6AeA88\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xa3b66f5d3482a896cb084dbb931b5ccf23a2028df7e64fa9e7975f35ad987e5f"
    },
-   "alerts_24h": 7,
+   "alerts_24h": 8,
    "anomaly": false
   },
   {
@@ -90,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 165348,
-   "flow_out_usd": 110376,
+   "flow_in_usd": 7632,
+   "flow_out_usd": 13552,
    "biggest": {
-    "usd": 109988.5858320181,
-    "text": "110,074 USDT0 in from 0xFED968\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0xe133a93c9480f8a3106ba33d0b4fdb19f4b466a6222996717d22405eec8c2cab"
+    "usd": 3506.788901352,
+    "text": "113,655 WCT out to 0xC8e4d2\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0xe8a34b176fd4a1aeb337953409d01a890d6600caafb16bc1e86c234c17c0c51b"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -167,7 +163,11 @@
    "monitored": true,
    "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": null,
+   "biggest": {
+    "usd": 0.008225850000000002,
+    "text": "5e-06 ETH in from 0xda9Df6\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x9409c8a8b2ce141722b451b5c04c9cb7bc2c2c29db33718f1c032461de9fcf52"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
