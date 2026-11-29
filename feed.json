@@ -5,6 +5,111 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-11-29T06",
+   "url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "title": "[MONITORING] Coinbase 10 (ETH) balance down 68%: $13.2M \u2192 $4.16M between checks.",
+   "content_text": "Coinbase 10 (ETH) balance down 68%: $13.2M \u2192 $4.16M between checks. Status: MONITORING. No matching internal transfer found in logged activity. Destination not identified. Risk score 70/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T06:38:32.403366Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "anomaly"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "No matching internal transfer found in logged activity. Destination not identified.",
+    "risk": 70
+   }
+  },
+  {
+   "id": "ETH:0xc1d90919715d9bcd42aa56e501a65cc6a6638b645339d5f6f61681ef4e41f6e0:10000000.0",
+   "url": "https://eth.blockscout.com/tx/0xc1d90919715d9bcd42aa56e501a65cc6a6638b645339d5f6f61681ef4e41f6e0",
+   "title": "[MONITORING] Mexc.com 3 sent $10.0M (10.00M USDE) to an unlabeled address 0x9642\u20265D4E.",
+   "content_text": "Mexc.com 3 sent $10.0M (10.00M USDE) to an unlabeled address 0x9642\u20265D4E. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T06:23:11Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x02b010675a15e00196f2ed28f011238ed0afdffc7006eae3a9ce2b280c464b82:1743964209.632",
+   "url": "https://eth.blockscout.com/tx/0x02b010675a15e00196f2ed28f011238ed0afdffc7006eae3a9ce2b280c464b82",
+   "title": "[SAFE] Binance 28 received $29.3M (1.74B WLFI) from an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 received $29.3M (1.74B WLFI) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T03:26:11Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x4fc74f0a70328a2931d4c47d9f7da88491079a8111ba6b4f349ad08dfb37c8a6:2170000000.0",
+   "url": "https://eth.blockscout.com/tx/0x4fc74f0a70328a2931d4c47d9f7da88491079a8111ba6b4f349ad08dfb37c8a6",
+   "title": "[MONITORING] Binance 8 sent $36.5M (2.17B WLFI) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 8 sent $36.5M (2.17B WLFI) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T03:23:11Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
+   "id": "ETH:0x6bec406fc1560250b881343ca7941d6954547bf86482f42ff51ff93f305e3907:5089192.93",
+   "url": "https://eth.blockscout.com/tx/0x6bec406fc1560250b881343ca7941d6954547bf86482f42ff51ff93f305e3907",
+   "title": "[SAFE] Binance 28 received $5.1M (5.09M RLUSD) from an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 received $5.1M (5.09M RLUSD) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T00:15:59Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0x6fba3c32e8c75cc9efcfa97f4c9672ab1f3a770f6f60ecb5ce5df82edac0231d:12865.159",
+   "url": "https://eth.blockscout.com/tx/0x6fba3c32e8c75cc9efcfa97f4c9672ab1f3a770f6f60ecb5ce5df82edac0231d",
+   "title": "[SAFE] Binance 28 received $21.2M (12,865 ETH) from an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 received $21.2M (12,865 ETH) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T23:15:35Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 30
+   }
+  },
+  {
    "id": "ETH:0x53efec9035a9315899dd80eda7412ef97f4caa0ed6598130c098a74f7fe90302:5315734.8521",
    "url": "https://eth.blockscout.com/tx/0x53efec9035a9315899dd80eda7412ef97f4caa0ed6598130c098a74f7fe90302",
    "title": "[MONITORING] Bitfinex: Hot Wallet sent $5.3M (5.32M USDT) to an unlabeled address 0xea6D\u2026aE1c.",
@@ -126,11 +231,133 @@
    }
   },
   {
+   "id": "ETH:0x6b95efd4054ed284f05e0d0c25f06c2185473fcd2fc4dcb1c4f5c20ecc8dc950:9414631.591",
+   "url": "https://eth.blockscout.com/tx/0x6b95efd4054ed284f05e0d0c25f06c2185473fcd2fc4dcb1c4f5c20ecc8dc950",
+   "title": "[SAFE] Binance 28 received $9.4M (9.41M USD1) from an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 received $9.4M (9.41M USD1) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T14:45:47Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0x562d4b4da02ed5ef97593bfa00fae49494b4f2e85f9f6c7687ea4c1e305de1a5:10000000.0",
+   "url": "https://eth.blockscout.com/tx/0x562d4b4da02ed5ef97593bfa00fae49494b4f2e85f9f6c7687ea4c1e305de1a5",
+   "title": "[MONITORING] Binance 28 sent $10.0M (10.00M USD1) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $10.0M (10.00M USD1) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T12:25:35Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xf108e0d329047f047557742b88e404de3aeaf72d7f5a2a6f7181a77c4a0dc37c:365550615.0",
+   "url": "https://eth.blockscout.com/tx/0xf108e0d329047f047557742b88e404de3aeaf72d7f5a2a6f7181a77c4a0dc37c",
+   "title": "[SAFE] Binance 28 received $5.6M (365.55M PORTAL) from an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 received $5.6M (365.55M PORTAL) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T12:23:59Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
    "id": "ETH:0x54c823c3f32202780361e8532953b0fa5927bfaf78a9ba3885217c714277eb32:399000000.0",
    "url": "https://eth.blockscout.com/tx/0x54c823c3f32202780361e8532953b0fa5927bfaf78a9ba3885217c714277eb32",
    "title": "[MONITORING] Binance 8 sent $5.9M (399.00M PORTAL) to an unlabeled address 0x690C\u202691cC.",
    "content_text": "Binance 8 sent $5.9M (399.00M PORTAL) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
    "date_published": "2026-11-28T12:19:47Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xefe41dc5bdee89a70fa574c5219523373f3ec3807cf1ac0abf314cf0f7712194:15000000.0",
+   "url": "https://eth.blockscout.com/tx/0xefe41dc5bdee89a70fa574c5219523373f3ec3807cf1ac0abf314cf0f7712194",
+   "title": "[MONITORING] Binance 28 sent $15.0M (15.00M RLUSD) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $15.0M (15.00M RLUSD) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T11:35:47Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
+   "id": "ETH:0xa0948c0d1cb0fc1297e79776f5c5c161c7652b15bc82d658d45dc2f3cf18408f:30976297.529",
+   "url": "https://eth.blockscout.com/tx/0xa0948c0d1cb0fc1297e79776f5c5c161c7652b15bc82d658d45dc2f3cf18408f",
+   "title": "[SAFE] Binance 28 received $31.0M (30.98M USDT) from an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 received $31.0M (30.98M USDT) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T09:03:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x9fec7fd792190efe2cd784e9b0450e4f72074c76eb2dcb89475333fd765a122a:40000000.0",
+   "url": "https://eth.blockscout.com/tx/0x9fec7fd792190efe2cd784e9b0450e4f72074c76eb2dcb89475333fd765a122a",
+   "title": "[MONITORING] Binance 28 sent $39.9M (40.00M USD1) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $39.9M (40.00M USD1) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T07:41:23Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
+   "id": "ETH:0xaad76a4d2b5b9e53290555032c3b0211fffe7eecd1a62ca7c75444d938fdaf48:400000000.0",
+   "url": "https://eth.blockscout.com/tx/0xaad76a4d2b5b9e53290555032c3b0211fffe7eecd1a62ca7c75444d938fdaf48",
+   "title": "[MONITORING] Binance 28 sent $6.7M (400.00M WLFI) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $6.7M (400.00M WLFI) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T07:40:35Z",
    "tags": [
     "exchange",
     "MONITORING",
@@ -2394,228 +2621,6 @@
     "status": "RISK",
     "basis": "Wallet is named in a public hack post-mortem.",
     "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x8aca18db416276557f1e693fe287a06283b09416f172615e2b0d307a08c04cbf",
-   "url": "https://eth.blockscout.com/tx/0x8aca18db416276557f1e693fe287a06283b09416f172615e2b0d307a08c04cbf",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xAC59F8\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xAC59F8\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:22:47.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x592f40535610719292e81b703bee48b63a4979e4feca3a9664d78d4ba10d5020",
-   "url": "https://eth.blockscout.com/tx/0x592f40535610719292e81b703bee48b63a4979e4feca3a9664d78d4ba10d5020",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xBda2b8\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xBda2b8\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:21:59.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x4c4318efc0012c74c5be5281e37f8923803103881ada7eec3b166b6c7acdd71a",
-   "url": "https://eth.blockscout.com/tx/0x4c4318efc0012c74c5be5281e37f8923803103881ada7eec3b166b6c7acdd71a",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x9e6b21\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x9e6b21\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:21:11.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x441fe3d7d52a093f9200c2678f9e1cf8f01ad387f3da6c7144a85dc5311e513d",
-   "url": "https://eth.blockscout.com/tx/0x441fe3d7d52a093f9200c2678f9e1cf8f01ad387f3da6c7144a85dc5311e513d",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x913cA7\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x913cA7\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:20:23.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xa608610d13755225b0d2894d3c4bf502360949a69a123721cf0d89286ad5a5bd",
-   "url": "https://eth.blockscout.com/tx/0xa608610d13755225b0d2894d3c4bf502360949a69a123721cf0d89286ad5a5bd",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x536ec1\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x536ec1\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:19:23.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x5b3bffaa96d4721c41a6e6c2af5800ae728ec50667ed827faf8cf00ed27bf603",
-   "url": "https://eth.blockscout.com/tx/0x5b3bffaa96d4721c41a6e6c2af5800ae728ec50667ed827faf8cf00ed27bf603",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xC09DA1\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xC09DA1\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:18:35.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xeecc4222599cb92f084da45376eb0da72139bb6fa7a0b43b69cd26c379f641de",
-   "url": "https://eth.blockscout.com/tx/0xeecc4222599cb92f084da45376eb0da72139bb6fa7a0b43b69cd26c379f641de",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x581d7f\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x581d7f\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:17:47.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x3a01b70f76a2c2fc1a87021472704b3071030cd049a7aa63cd9ec5d6866d103e",
-   "url": "https://eth.blockscout.com/tx/0x3a01b70f76a2c2fc1a87021472704b3071030cd049a7aa63cd9ec5d6866d103e",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x673682\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x673682\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:16:23.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xfdd759a2669940e20f426a630684db5bdb02be31cda33062e4dc4c9b2a644018",
-   "url": "https://eth.blockscout.com/tx/0xfdd759a2669940e20f426a630684db5bdb02be31cda33062e4dc4c9b2a644018",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xBeFE16\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xBeFE16\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:15:35.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x1638f7bf7dac0c65633539569047b35a3714a88d093ef092972b6027fa2b566f",
-   "url": "https://eth.blockscout.com/tx/0x1638f7bf7dac0c65633539569047b35a3714a88d093ef092972b6027fa2b566f",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xE6547F\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0xE6547F\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:14:59.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xe5e43d18284ea26672a34822226a364e0400ea72b5ef3ae72b4a6653029ed6ee",
-   "url": "https://eth.blockscout.com/tx/0xe5e43d18284ea26672a34822226a364e0400ea72b5ef3ae72b4a6653029ed6ee",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x053A8F\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x053A8F\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:12:47.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xd0d87f2fc9da4f4cd95c46015bc4331fce54ad6784e3b8e318cf62814059b436:8634.148",
-   "url": "https://eth.blockscout.com/tx/0xd0d87f2fc9da4f4cd95c46015bc4331fce54ad6784e3b8e318cf62814059b436",
-   "title": "[SAFE] Binance 28 received $14.0M (8,634 ETH) from an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 28 received $14.0M (8,634 ETH) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T04:04:47Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0xcdd442e8fb642801be6a4464a80f8ec8b61fdd319b3f2f1eb911d7496579ce59:87000000.0",
-   "url": "https://eth.blockscout.com/tx/0xcdd442e8fb642801be6a4464a80f8ec8b61fdd319b3f2f1eb911d7496579ce59",
-   "title": "[SAFE] Binance 8 sent $7.9M (87.00M SYRUP) to Binance 28.",
-   "content_text": "Binance 8 sent $7.9M (87.00M SYRUP) to Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T01:42:59Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 20
    }
   }
  ]
