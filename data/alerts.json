@@ -1,6 +1,94 @@
 {
- "generated": "2026-11-29T22:44:10.034922Z",
+ "generated": "2026-11-30T04:11:25.321606Z",
  "alerts": [
+  {
+   "id": "drop:ETH:0x0d0707963952f2fba59dd06f2b425ace40b492fe:2026-11-30T04",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-30T04:11:25.321606Z",
+   "chain": "ETH",
+   "usd": 14742792,
+   "level": 70,
+   "message": "Gate.io (ETH) balance down 51%: $29.1M \u2192 $14.4M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "address_url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
+  {
+   "id": "ETH:0xa563435c698b6c60a19caad2d0a97f2d76f7a4de65e00c5d8524fff54a244b15:7999997.8521",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-11-30T02:45:47Z",
+   "chain": "ETH",
+   "usd": 7994886,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "counterparty_label": "an unlabeled address 0x1468\u2026B65c",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xa563435c698b6c60a19caad2d0a97f2d76f7a4de65e00c5d8524fff54a244b15",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0x24a03c533a1a0dd32bfd18973e58eec579042bb11b3db856b3010786238b94f8:7999997.8521",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-11-30T02:44:23Z",
+   "chain": "ETH",
+   "usd": 7994886,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "counterparty_label": "an unlabeled address 0x1468\u2026B65c",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x24a03c533a1a0dd32bfd18973e58eec579042bb11b3db856b3010786238b94f8",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
   {
    "id": "ETH:0xd9938f7096e63bb3e0e7391fca22ae110161f799500fea5dfa8194b46b80e128:16617073.84",
    "type": "exchange",
@@ -85,6 +173,62 @@
    "cluster": "MEXC",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xdd28ba21720cfd88daa3c92a2157e5d34e25242621e475b9bfcadb503de58e2b:6915689.1391",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-29T04:28:23Z",
+   "chain": "ETH",
+   "usd": 6911270,
+   "level": 20,
+   "message": "Gate.io 5 received $6.9M (6.92M USDT) from Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xdd28ba21720cfd88daa3c92a2157e5d34e25242621e475b9bfcadb503de58e2b",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x8a1d278aaf67fdf6d9c15c739a1290cb66ddfedec281e12292917963925c8882:4391775.6455",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-29T04:27:59Z",
+   "chain": "ETH",
+   "usd": 5094460,
+   "level": 20,
+   "message": "Gate.io 5 received $5.1M (4.39M USDY) from Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x8a1d278aaf67fdf6d9c15c739a1290cb66ddfedec281e12292917963925c8882",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
   },
   {
    "id": "ETH:0x02b010675a15e00196f2ed28f011238ed0afdffc7006eae3a9ce2b280c464b82:1743964209.632",
@@ -346,6 +490,120 @@
    "cluster": "Bitfinex",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xbdd4827ab17fe4223015b7b7588ff7285483e76ddd66f8099b4822631661b240:10879436.3526",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-28T17:44:35Z",
+   "chain": "ETH",
+   "usd": 10865282,
+   "level": 30,
+   "message": "Gate.io 5 sent $10.9M (10.88M USD1) to Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xbdd4827ab17fe4223015b7b7588ff7285483e76ddd66f8099b4822631661b240",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xd57f4975a30766728ff90f6e96a37f00bf7ab1daae05dbddfdd5256b79c82e96:7252957.5684",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-28T17:09:23Z",
+   "chain": "ETH",
+   "usd": 7243521,
+   "level": 20,
+   "message": "Gate.io 5 sent $7.2M (7.25M USD1) to Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xd57f4975a30766728ff90f6e96a37f00bf7ab1daae05dbddfdd5256b79c82e96",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xef311164c8eefbf0e9acacadad1f4b61d8336ba122144355c462f72c3e476427:10332.7857",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-28T15:12:23Z",
+   "chain": "ETH",
+   "usd": 17302911,
+   "level": 30,
+   "message": "Gate.io 5 received $17.3M (10,333 ETH) from Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xef311164c8eefbf0e9acacadad1f4b61d8336ba122144355c462f72c3e476427",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xc9b5d3675aff2fbc540d7f59d541f039ff7f17957101f57d830d8eaba64e7d20:6810148.2438",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Gate",
+   "time": "2026-11-28T15:10:23Z",
+   "chain": "ETH",
+   "usd": 6805797,
+   "level": 20,
+   "message": "Gate.io 5 received $6.8M (6.81M USDT) from Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xc9b5d3675aff2fbc540d7f59d541f039ff7f17957101f57d830d8eaba64e7d20",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
   },
   {
    "id": "ETH:0xcb96b7fa3286091b2175048a1bdc71bb5d2e80628f72b8702b3c93376d93a1d7:7999997.8521",

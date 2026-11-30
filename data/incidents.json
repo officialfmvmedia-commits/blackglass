@@ -1,6 +1,28 @@
 {
- "generated": "2026-11-29T22:44:10.034922Z",
+ "generated": "2026-11-30T04:11:25.321606Z",
  "incidents": [
+  {
+   "id": "HPOTS Money",
+   "name": "POTS Money",
+   "date": "2026-11-29",
+   "amount_usd": 5724519,
+   "chains": [
+    "BSC"
+   ],
+   "technique": "Private Key Compromised",
+   "classification": "Key Compromise",
+   "description": "An attacker used POTS Money's privileged governance account to exploit its IBS stabilization system on BSC, minting approximately 101 billion IBS tokens and selling them into the IBS/USDT PancakeSwap pool. Two mint-and-sell transactions drained approximately $5.72M in USDT, leaving the pool almost entirely depleted. The governance account's signing authority may have been compromised, but whether the activity resulted from stolen credentials or malicious use of legitimate privileges remains unconfirmed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "HAtoshi Bridge",
    "name": "Atoshi Bridge",
@@ -861,28 +883,6 @@
    "technique": "Unknown",
    "classification": "Protocol Logic",
    "description": "In late October and early November 2026, Loopscale was targeted by a sustained attack campaign involving more than 30,000 malicious API requests per day, primarily directed at its SOL and USDC Genesis Vaults on Solana. On November 5, the protocol paused operations after detecting an escalation in the activity. Loopscale stated that the affected vaults had been made whole and that no user deposits incurred losses, but did not disclose whether funds had been stolen or explain the attack mechanism. The protocol remained paused pending further investigation and security improvements",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "Hchain#defichain",
-   "name": "DeFiChain",
-   "date": "2026-11-03",
-   "amount_usd": null,
-   "chains": [
-    "DefiChain"
-   ],
-   "technique": "Arithmetic Error",
-   "classification": "Token & Share Accounting",
-   "description": "An attacker exploited an arithmetic overflow in DeFiChain's native account-to-account transfer mechanism, causing the blockchain to deduct only one satoshi of DFI from the sender while crediting recipients with the full transfer amounts. The vulnerability was exploited at least twice, creating approximately 184.47 billion unauthorized DFI across two addresses, more than 140 times the intended maximum supply. The development contributors contacted declined to implement a fix or rollback, leaving the vulnerability and inflated supply unaddressed",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

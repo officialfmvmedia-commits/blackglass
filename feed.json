@@ -5,6 +5,57 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "drop:ETH:0x0d0707963952f2fba59dd06f2b425ace40b492fe:2026-11-30T04",
+   "url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "title": "[MONITORING] Gate.io (ETH) balance down 51%: $29.1M \u2192 $14.4M between checks.",
+   "content_text": "Gate.io (ETH) balance down 51%: $29.1M \u2192 $14.4M between checks. Status: MONITORING. No matching internal transfer found in logged activity. Destination not identified. Risk score 70/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
+   "date_published": "2026-11-30T04:11:25.321606Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "anomaly"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "No matching internal transfer found in logged activity. Destination not identified.",
+    "risk": 70
+   }
+  },
+  {
+   "id": "ETH:0xa563435c698b6c60a19caad2d0a97f2d76f7a4de65e00c5d8524fff54a244b15:7999997.8521",
+   "url": "https://eth.blockscout.com/tx/0xa563435c698b6c60a19caad2d0a97f2d76f7a4de65e00c5d8524fff54a244b15",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-30T02:45:47Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x24a03c533a1a0dd32bfd18973e58eec579042bb11b3db856b3010786238b94f8:7999997.8521",
+   "url": "https://eth.blockscout.com/tx/0x24a03c533a1a0dd32bfd18973e58eec579042bb11b3db856b3010786238b94f8",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-30T02:44:23Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
    "id": "ETH:0xd9938f7096e63bb3e0e7391fca22ae110161f799500fea5dfa8194b46b80e128:16617073.84",
    "url": "https://eth.blockscout.com/tx/0xd9938f7096e63bb3e0e7391fca22ae110161f799500fea5dfa8194b46b80e128",
    "title": "[SAFE] Bitfinex: Hot Wallet received $16.6M (16.62M USDT) from an unlabeled address 0x386F\u20267F03.",
@@ -54,6 +105,40 @@
     "status": "MONITORING",
     "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
     "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xdd28ba21720cfd88daa3c92a2157e5d34e25242621e475b9bfcadb503de58e2b:6915689.1391",
+   "url": "https://eth.blockscout.com/tx/0xdd28ba21720cfd88daa3c92a2157e5d34e25242621e475b9bfcadb503de58e2b",
+   "title": "[SAFE] Gate.io 5 received $6.9M (6.92M USDT) from Gate.io.",
+   "content_text": "Gate.io 5 received $6.9M (6.92M USDT) from Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T04:28:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0x8a1d278aaf67fdf6d9c15c739a1290cb66ddfedec281e12292917963925c8882:4391775.6455",
+   "url": "https://eth.blockscout.com/tx/0x8a1d278aaf67fdf6d9c15c739a1290cb66ddfedec281e12292917963925c8882",
+   "title": "[SAFE] Gate.io 5 received $5.1M (4.39M USDY) from Gate.io.",
+   "content_text": "Gate.io 5 received $5.1M (4.39M USDY) from Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-29T04:27:59Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 20
    }
   },
   {
@@ -212,6 +297,76 @@
     "status": "MONITORING",
     "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
     "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xbdd4827ab17fe4223015b7b7588ff7285483e76ddd66f8099b4822631661b240:10879436.3526",
+   "url": "https://eth.blockscout.com/tx/0xbdd4827ab17fe4223015b7b7588ff7285483e76ddd66f8099b4822631661b240",
+   "title": "[SAFE] Gate.io 5 sent $10.9M (10.88M USD1) to Gate.io.",
+   "content_text": "Gate.io 5 sent $10.9M (10.88M USD1) to Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T17:44:35Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xd57f4975a30766728ff90f6e96a37f00bf7ab1daae05dbddfdd5256b79c82e96:7252957.5684",
+   "url": "https://eth.blockscout.com/tx/0xd57f4975a30766728ff90f6e96a37f00bf7ab1daae05dbddfdd5256b79c82e96",
+   "title": "[SAFE] Gate.io 5 sent $7.2M (7.25M USD1) to Gate.io.",
+   "content_text": "Gate.io 5 sent $7.2M (7.25M USD1) to Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T17:09:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0xef311164c8eefbf0e9acacadad1f4b61d8336ba122144355c462f72c3e476427:10332.7857",
+   "url": "https://eth.blockscout.com/tx/0xef311164c8eefbf0e9acacadad1f4b61d8336ba122144355c462f72c3e476427",
+   "title": "[SAFE] Gate.io 5 received $17.3M (10,333 ETH) from Gate.io.",
+   "content_text": "Gate.io 5 received $17.3M (10,333 ETH) from Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T15:12:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xc9b5d3675aff2fbc540d7f59d541f039ff7f17957101f57d830d8eaba64e7d20:6810148.2438",
+   "url": "https://eth.blockscout.com/tx/0xc9b5d3675aff2fbc540d7f59d541f039ff7f17957101f57d830d8eaba64e7d20",
+   "title": "[SAFE] Gate.io 5 received $6.8M (6.81M USDT) from Gate.io.",
+   "content_text": "Gate.io 5 received $6.8M (6.81M USDT) from Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-11-28T15:10:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 20
    }
   },
   {
@@ -2468,160 +2623,6 @@
     "status": "SAFE",
     "basis": "Inbound deposit. Funds entered exchange custody.",
     "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x2025ea28e7f46d2296739f1a3bbef14fe4123cf4beb27e6e94bdb9c40fc1a63c:50555529.7301",
-   "url": "https://eth.blockscout.com/tx/0x2025ea28e7f46d2296739f1a3bbef14fe4123cf4beb27e6e94bdb9c40fc1a63c",
-   "title": "[SAFE] Bitfinex 2 received $50.5M (50.56M USDT) from Bitfinex: Hot Wallet.",
-   "content_text": "Bitfinex 2 received $50.5M (50.56M USDT) from Bitfinex: Hot Wallet. Status: SAFE. Counterparty is Bitfinex: Hot Wallet (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T15:29:23Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Bitfinex: Hot Wallet (same exchange). Internal transfer.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x38a131ec76314b014958626b85a199abc774e00a368b6dbf15280740c24bc8a9:5699997.8521",
-   "url": "https://eth.blockscout.com/tx/0x38a131ec76314b014958626b85a199abc774e00a368b6dbf15280740c24bc8a9",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $5.7M (5.70M USDT) to an unlabeled address 0x7914\u20260f99.",
-   "content_text": "Bitfinex: Hot Wallet sent $5.7M (5.70M USDT) to an unlabeled address 0x7914\u20260f99. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T09:00:47Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0xe267fa69038c4d8c84fb44f64d614a28a877ba54c437e54155e312a2e2dca7b5:7999997.8521",
-   "url": "https://eth.blockscout.com/tx/0xe267fa69038c4d8c84fb44f64d614a28a877ba54c437e54155e312a2e2dca7b5",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
-   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:37:35Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x405769ff75a104cf83af517d9d382b73c60993d151bbaa6207e3f598d4d57a82:7999997.8521",
-   "url": "https://eth.blockscout.com/tx/0x405769ff75a104cf83af517d9d382b73c60993d151bbaa6207e3f598d4d57a82",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
-   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:36:59Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0xf8d964d803aca29ebb81f43107b44f3993a8c1680d2b05ab2c4139bff522f56a",
-   "url": "https://eth.blockscout.com/tx/0xf8d964d803aca29ebb81f43107b44f3993a8c1680d2b05ab2c4139bff522f56a",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $9.5M (5,460 ETH) to a wallet flagged in the Binance CEX hack.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $9.5M (5,460 ETH) to a wallet flagged in the Binance CEX hack. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:28:35.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x34ce520651029e8523d2b3d8621e1cc35a7ec966c504e2282ffa1f7366f63f8b",
-   "url": "https://eth.blockscout.com/tx/0x34ce520651029e8523d2b3d8621e1cc35a7ec966c504e2282ffa1f7366f63f8b",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x552327\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x552327\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:27:11.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0x703c04df939f97006eff0ee52fbd0054734a938fd89a952355c9dff0d54df9c6",
-   "url": "https://eth.blockscout.com/tx/0x703c04df939f97006eff0ee52fbd0054734a938fd89a952355c9dff0d54df9c6",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x800AD4\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x800AD4\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:26:23.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xc56ed447e8a58ea9d8d354a573c62d46e88656c087ec02e734cbf10001ee1eeb",
-   "url": "https://eth.blockscout.com/tx/0xc56ed447e8a58ea9d8d354a573c62d46e88656c087ec02e734cbf10001ee1eeb",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x54a16b\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x54a16b\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:25:23.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
-   }
-  },
-  {
-   "id": "ETH:0xf1f98b4b96d621522c183a52397261fe0bc0b84254c4d7599d3d5ff69a1494e5",
-   "url": "https://eth.blockscout.com/tx/0xf1f98b4b96d621522c183a52397261fe0bc0b84254c4d7599d3d5ff69a1494e5",
-   "title": "[RISK] Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x3E79D4\u2026.",
-   "content_text": "Binance CEX hack wallet (parked ETH) moved $21.0M (12,000 ETH) to an unlabeled address 0x3E79D4\u2026. Status: RISK. Wallet is named in a public hack post-mortem. Risk score 80/100. Sources: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/, https://www.elliptic.co/insights/free-binance-exploit-blocklist-available-from-elliptic-for-the-crypto-community-to-screen-against-the-attributed-addresses-now/ Labels are heuristic, not attribution.",
-   "date_published": "2026-11-20T08:24:35.000000Z",
-   "tags": [
-    "hack",
-    "RISK",
-    "incident"
-   ],
-   "_hackwatch": {
-    "status": "RISK",
-    "basis": "Wallet is named in a public hack post-mortem.",
-    "risk": 80
    }
   }
  ]
