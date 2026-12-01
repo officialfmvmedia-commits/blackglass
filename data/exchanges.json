@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:09:22.085133Z",
+ "generated": "2026-12-01T06:51:29.005474Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -61,14 +61,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 1575240,
-   "flow_out_usd": 26227538,
+   "flow_in_usd": 2441222,
+   "flow_out_usd": 21687404,
    "biggest": {
-    "usd": 7992957.853990152,
-    "text": "8.00M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x4971b5181305ec766dda86f03991bb33d64abe25ca265ebee6442157c066ed50"
+    "usd": 17560672.701252647,
+    "text": "17.58M USDT out to 0xea6DF8\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xf74021fd874192a35b62ff82e7ab0785719505ce2d7542c8d8d6dc5f7a5bec36"
    },
-   "alerts_24h": 4,
+   "alerts_24h": 3,
    "anomaly": false
   },
   {
@@ -86,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 28964,
-   "flow_out_usd": 11232,
+   "flow_in_usd": 252459,
+   "flow_out_usd": 149346,
    "biggest": {
-    "usd": 9317.3750393516,
-    "text": "347,447 WCT in from 0xA72254\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0xcde0eda492a3c89964998b371d9139bcdd39992de25fa40a8f9961e49ce5cf39"
+    "usd": 194194.3248,
+    "text": "194,400 USDT0 in from ERC1967Proxy",
+    "tx": "https://optimism.blockscout.com/tx/0xe0eb9e5c0ac3c64cfff7f896dcf6dabed5105d9ccdc2fb8e62a2a1c15bfa1bbf"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -161,9 +161,13 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
+   "flow_in_usd": 23,
    "flow_out_usd": 0,
-   "biggest": null,
+   "biggest": {
+    "usd": 14.99277,
+    "text": "15 USDC in from 0xdDd9C1\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xc81805dc0ce62b2990b011d376fcc85461a5fc90a215b4158c2ae9464249f6cf"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -286,8 +290,8 @@
    "flow_in_usd": 0,
    "flow_out_usd": 0,
    "biggest": null,
-   "alerts_24h": 1,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Bittrex",

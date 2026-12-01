@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:09:22.085133Z",
+ "generated": "2026-12-01T06:51:29.005474Z",
  "incidents": [
   {
    "id": "HPOTS Money",
@@ -12,6 +12,28 @@
    "technique": "Private Key Compromised",
    "classification": "Key Compromise",
    "description": "An attacker used POTS Money's privileged governance account to exploit its IBS stabilization system on BSC, minting approximately 101 billion IBS tokens and selling them into the IBS/USDT PancakeSwap pool. Two mint-and-sell transactions drained approximately $5.72M in USDT, leaving the pool almost entirely depleted. The governance account's signing authority may have been compromised, but whether the activity resulted from stolen credentials or malicious use of legitimate privileges remains unconfirmed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HEYEONTHESKY (EOS)",
+   "name": "EYEONTHESKY (EOS)",
+   "date": "2026-11-29",
+   "amount_usd": 68700,
+   "chains": [
+    "BSC"
+   ],
+   "technique": "Arithmetic Error",
+   "classification": "Token & Share Accounting",
+   "description": "An attacker exploited an arithmetic error in EYEONTHESKY's reflection-token burn function, which deducted raw token amounts from reflection-scaled balances and total supply without correctly adjusting the reflection supply. By manipulating the token's balance calculations and synchronizing the PancakeSwap pool's reserves, the attacker created an artificial increase in the pool's reported EOS balance without transferring additional tokens. The pool's swap function treated this increase as legitimate input, allowing approximately 124.7 WBNB ($68.7K) to be withdrawn",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -167,6 +189,28 @@
    "technique": "Validator Key Compromised",
    "classification": "Key Compromise",
    "description": "An attacker exploited a vulnerability affecting Chainflip's aggregate validator signing system to authorize unauthorized withdrawals from its Bitcoin and Ethereum vaults. Approximately 122.86 BTC was stolen from the Bitcoin vault, followed by 520.22 ETH, 3.25M USDC and 758K USDT from the Ethereum vault, totaling approximately $12M. The Ethereum proceeds were converted to ETH and sent through Tornado Cash. Chainflip subsequently disclosed that it had identified the mechanism of signing-key exposure and implemented measures to prevent recurrence, but has not publicly detailed the technical root cause",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HKrystal",
+   "name": "Krystal",
+   "date": "2026-11-21",
+   "amount_usd": 310000,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Unknown",
+   "classification": "Frontend & Infrastructure",
+   "description": "An attacker compromised an internal service operated by Krystal and modified automated orders to redirect execution through a malicious contract. The unauthorized transactions drained approximately $310K from affected automated positions on Ethereum. Krystal reported that the vulnerability has been fixed, that its Vaults and other products were unaffected, and that impacted users will be fully compensated",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -839,50 +883,6 @@
    "technique": "Key Leaked via Infrastructure",
    "classification": "Frontend & Infrastructure",
    "description": "In November 2026, attackers exploited a vulnerability in Web3Auth's infrastructure that exposed private keys belonging to Keplr wallets created using Google or Apple login, allowing unauthorized transactions from affected accounts. Web3Auth and Keplr suspended the affected services and initiated a recovery operation using the same vulnerability to transfer approximately $5.6 million from exposed wallets into secure addresses before attackers could steal the funds. The total amount stolen before the recovery operation remains undisclosed, and the teams are working to return the secured assets to their owners",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HTENDRIL",
-   "name": "TENDRIL",
-   "date": "2026-11-05",
-   "amount_usd": 550000,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Swap Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On November 5, 2026, an attacker exploited TENDRIL's token sell logic to drain approximately 550,000 USDT from its PancakeSwap V2 liquidity pool on BSC. Each sell triggered PoolControl.sellToken(), which called TENDRIL.controlburn() to burn tokens directly from the liquidity pair and synchronize its reserves before the seller's remaining tokens arrived. The attacker used flash-loan-funded transactions to exploit the resulting reserve imbalance and withdraw nearly all the pool's USDT liquidity. ExVul estimated the attacker's campaign profit at no more than 181,910 USDT after observed purchases and gas costs, excluding an unresolved LP-position basis",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6461",
-   "name": "Loopscale Lending",
-   "date": "2026-11-05",
-   "amount_usd": null,
-   "chains": [
-    "Solana"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "In late October and early November 2026, Loopscale was targeted by a sustained attack campaign involving more than 30,000 malicious API requests per day, primarily directed at its SOL and USDC Genesis Vaults on Solana. On November 5, the protocol paused operations after detecting an escalation in the activity. Loopscale stated that the affected vaults had been made whole and that no user deposits incurred losses, but did not disclose whether funds had been stolen or explain the attack mechanism. The protocol remained paused pending further investigation and security improvements",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
