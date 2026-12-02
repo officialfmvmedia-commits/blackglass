@@ -1,6 +1,72 @@
 {
- "generated": "2026-12-01T06:51:29.005474Z",
+ "generated": "2026-12-02T04:16:20.355948Z",
  "incidents": [
+  {
+   "id": "H6945",
+   "name": "Unlock Protocol",
+   "date": "2026-12-01",
+   "amount_usd": 19196,
+   "chains": [
+    "Base"
+   ],
+   "technique": "Malicious Proposal",
+   "classification": "Governance",
+   "description": "An attacker passed a deceptive Unlock DAO proposal presented as an AI and automation initiative, granting their wallet ownership of three ProxyAdmin contracts controlling protocol governance and upgrade authority. After executing the proposal on Base, the attacker upgraded DAO-controlled contracts and withdrew ETH, USDC and other tokens from DAO assets. The attacker also modified membership Lock contracts to extract USDC from four users, resulting in approximately $19.2K in reported losses",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HElectrum-LTC",
+   "name": "Electrum-LTC",
+   "date": "2026-12-01",
+   "amount_usd": null,
+   "chains": [
+    "Litecoin"
+   ],
+   "technique": "Signature Verification Flaw",
+   "classification": "Input Validation",
+   "description": "Malicious Electrum-LTC servers intercepted users' newly broadcast transactions and substituted conflicting, invalid transactions directing funds to attacker-controlled addresses. Vulnerable wallet clients failed to verify signatures on unconfirmed transactions, displaying the substituted transactions as legitimate. When users attempted to increase their fees using Replace-By-Fee, their wallets signed valid transactions paying the attacker, resulting in LTC theft",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H7205",
+   "name": "Permapod",
+   "date": "2026-11-30",
+   "amount_usd": null,
+   "chains": [
+    "ZIGChain"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "Permapod reported an exploit affecting its lending protocol on ZIGChain on November 30, 2026. ZIG Finance subsequently halted block production on ZIGChain to contain the incident while investigating its cause and financial impact. The vulnerability, affected contracts, stolen assets, and realized losses remain undisclosed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "HPOTS Money",
    "name": "POTS Money",
@@ -34,6 +100,28 @@
    "technique": "Arithmetic Error",
    "classification": "Token & Share Accounting",
    "description": "An attacker exploited an arithmetic error in EYEONTHESKY's reflection-token burn function, which deducted raw token amounts from reflection-scaled balances and total supply without correctly adjusting the reflection supply. By manipulating the token's balance calculations and synchronizing the PancakeSwap pool's reserves, the attacker created an artificial increase in the pool's reported EOS balance without transferring additional tokens. The pool's swap function treated this increase as legitimate input, allowing approximately 124.7 WBNB ($68.7K) to be withdrawn",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H8273",
+   "name": "DiversiFi",
+   "date": "2026-11-27",
+   "amount_usd": 353000,
+   "chains": [
+    "Solana"
+   ],
+   "technique": "Supply Chain Attack",
+   "classification": "Frontend & Infrastructure",
+   "description": "An attacker exploited an outdated third-party dependency to gain unauthorized access to DiversiFi's off-chain price-update infrastructure. The compromise enabled unauthorized activity that drained approximately $353K from Solana portfolio vaults between 03:41 and 07:46 UTC on November 27. The stolen proceeds were bridged and converted into ETH, with 191 ETH subsequently deposited into Tornado Cash. DiversiFi fixed the infrastructure vulnerability, paused the protocol, and offered the attacker a 40% bounty in exchange for returning the remaining funds",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -792,97 +880,6 @@
    "technique": "Cross-Chain Message Spoofing",
    "classification": "Bridge & Cross-Chain",
    "description": "On November 9, 2026, an attacker exploited Ankr's cross-chain bridge on Ethereum by submitting five forged withdrawal receipts referencing a single Optimism deposit that had already been redeemed. The attacker modified the recipients, assets, and withdrawal amounts, while presenting valid signatures from the bridge's trusted consensus signer. The bridge accepted the falsified receipts and released approximately $304,500 in assets, including ankrETH, ankrPOL, ANKR, and other staking tokens. The origin of the unauthorized signatures remains under investigation",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HLNbits",
-   "name": "LNbits",
-   "date": "2026-11-08",
-   "amount_usd": null,
-   "chains": [
-    "Bitcoin",
-    "Lightning Network"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On November 8, 2026, attackers exploited vulnerabilities in LNbits, an open-source Bitcoin Lightning wallet management platform, to create unauthorized accounts and withdraw funds from affected installations. One confirmed operator reported losing 2,285,545 satoshis, while the aggregate loss across other instances remained undisclosed. LNbits instructed operators to shut down their servers and subsequently released version 1.7.0 on November 10 to address the vulnerabilities. The project also advised operators to rotate wallet keys and funding-source credentials, with the exact attack mechanism pending a full technical report",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H208",
-   "name": "ACryptoS",
-   "date": "2026-11-08",
-   "amount_usd": 665429,
-   "chains": [
-    "Arbitrum",
-    "BSC",
-    "Polygon",
-    "Base",
-    "Optimism"
-   ],
-   "technique": "Missing Input Validation",
-   "classification": "Input Validation",
-   "description": "On November 8, 2026, attackers exploited a missing input validation check in ACryptoS's concentrated-liquidity vaults across Arbitrum, BSC, Polygon, Base, and Optimism, stealing approximately $665,429 from 77 vaults. The vulnerable depositMulti() function accepted an incomplete token-amount array, causing the vault to undervalue its existing assets and mint disproportionately large amounts of shares for minimal deposits",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H7104",
-   "name": "LiquidCore",
-   "date": "2026-11-07",
-   "amount_usd": 136664,
-   "chains": [
-    "Hyperliquid L1"
-   ],
-   "technique": "Deployer Key Compromised",
-   "classification": "Key Compromise",
-   "description": "On November 7, 2026, an attacker reportedly compromised a LiquidCore deployer wallet and used its upgrade privileges to modify two liquidity pool contracts on HyperEVM. The attacker subsequently drained approximately $136,664 in USD\u20ae0, WHYPE and UETH from the affected pools. The stolen assets were transferred to an attacker-controlled address and subsequently routed through cross-chain services, including Mayan and LI.FI. The extent of the deployer-key compromise, recovery status and plans to reimburse affected liquidity providers remain unconfirmed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HKeplr Wallet (Web3Auth)",
-   "name": "Keplr Wallet (Web3Auth)",
-   "date": "2026-11-06",
-   "amount_usd": null,
-   "chains": [],
-   "technique": "Key Leaked via Infrastructure",
-   "classification": "Frontend & Infrastructure",
-   "description": "In November 2026, attackers exploited a vulnerability in Web3Auth's infrastructure that exposed private keys belonging to Keplr wallets created using Google or Apple login, allowing unauthorized transactions from affected accounts. Web3Auth and Keplr suspended the affected services and initiated a recovery operation using the same vulnerability to transfer approximately $5.6 million from exposed wallets into secure addresses before attackers could steal the funds. The total amount stolen before the recovery operation remains undisclosed, and the teams are working to return the secured assets to their owners",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
