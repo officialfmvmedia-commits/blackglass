@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-02T04:16:20.355948Z",
+ "generated": "2026-12-03T04:17:50.360743Z",
  "incidents": [
+  {
+   "id": "H5461",
+   "name": "ApeChain Bridge",
+   "date": "2026-12-02",
+   "amount_usd": 9870000,
+   "chains": [
+    "ApeChain",
+    "Ethereum"
+   ],
+   "technique": "Unbacked Mint",
+   "classification": "Token & Share Accounting",
+   "description": "On December 2, 2026, an attacker exploited an apparent native APE accounting vulnerability on ApeChain, using a CREATE2/SELFDESTRUCT loop to inflate approximately 1 APE into roughly 268 million APE. The attacker transferred 138 million of the unbacked tokens through ApeCoin's LayerZero OFT bridge, causing approximately 138 million genuine APE to be released from ApeCoin Staking on Ethereum. The attacker subsequently sold part of the extracted tokens for ETH. The exact underlying vulnerability, final realized loss, and containment status remain under investigation",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H6945",
    "name": "Unlock Protocol",
@@ -558,8 +581,8 @@
    "addresses": []
   },
   {
-   "id": "H6751",
-   "name": "Lighter Perps",
+   "id": "HLighter user Key Compromise",
+   "name": "Lighter user Key Compromise",
    "date": "2026-11-16",
    "amount_usd": 10393057,
    "chains": [
@@ -567,7 +590,7 @@
    ],
    "technique": "API Key Compromised",
    "classification": "Frontend & Infrastructure",
-   "description": "On November 16, 2026, an attacker exploited a leaked API key belonging to a trader on Lighter, enabling unauthorized activity that resulted in the withdrawal of approximately 10.39 million USDC from the platform. The stolen funds were transferred to an attacker-controlled Ethereum wallet, exchanged for ETH through CoW Swap, and partially routed to Hyperliquid. Lighter confirmed that its protocol and smart contracts were not compromised, temporarily suspended withdrawals and liquidity pool creation, and activated Guardian mode to prevent further unauthorized withdrawals. An additional attempted withdrawal remained under investigation, with the full scope and recovery status unconfirmed",
+   "description": "On November 16, 2026, an attacker obtained API private keys belonging to an external trading entity using Lighter after its custom signing implementation reused cryptographic nonces, allowing the keys to be recovered from publicly available signatures. Although Lighter's API keys could not directly withdraw to another wallet, its authorization design permitted transfers into public pools without a separate wallet signature. The attacker exploited this functionality by creating a public pool, acquiring shares through an attacker-controlled account, transferring the victim's funds into the pool, and redeeming those shares to withdraw approximately $10.39M USDC. Lighter stated that its protocol, smart contracts, infrastructure, and official SDKs were not compromised, but subsequently changed public-pool transfers to require wallet signatures and made API-key signatures non-public",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -858,28 +881,6 @@
    "technique": "Private Key Compromised",
    "classification": "Key Compromise",
    "description": "On November 10, 2026, an attacker used compromised rollup infrastructure keys to fabricate IBC transfers and withdraw assets from escrow accounts on Initia's Layer 1 that held funds bridged to multiple rollups. Approximately $615,000 in assets, including 605,000 USDC, was transferred out through Noble before validators halted the Initia network at 06:18 UTC. Additional assets were moved from the affected escrow accounts but remained on the halted blockchain. Initia began investigating the compromise with security teams and exchanges, while the full scope of the incident and recovery status remained undetermined",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HAnkr Bridge",
-   "name": "Ankr Bridge",
-   "date": "2026-11-09",
-   "amount_usd": 304500,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Cross-Chain Message Spoofing",
-   "classification": "Bridge & Cross-Chain",
-   "description": "On November 9, 2026, an attacker exploited Ankr's cross-chain bridge on Ethereum by submitting five forged withdrawal receipts referencing a single Optimism deposit that had already been redeemed. The attacker modified the recipients, assets, and withdrawal amounts, while presenting valid signatures from the bridge's trusted consensus signer. The bridge accepted the falsified receipts and released approximately $304,500 in assets, including ankrETH, ankrPOL, ANKR, and other staking tokens. The origin of the unauthorized signatures remains under investigation",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
