@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-04T14:15:52.998125Z",
+ "generated": "2026-12-04T22:11:58.605828Z",
  "incidents": [
+  {
+   "id": "H235",
+   "name": "PEAKDEFI",
+   "date": "2026-12-04",
+   "amount_usd": 33820,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Reward Logic Flaw",
+   "classification": "Protocol Logic",
+   "description": "On December 4, 2026, an attacker exploited a referral-reward calculation flaw in PEAKDEFI's fund contracts on Ethereum. The attacker used a 50 million USDC flash loan to make a temporary deposit while assigning an attacker-controlled referrer, generating referral tokens in the same block as a cycle snapshot. The commission-redemption function counted these newly minted tokens toward the previous cycle's commission entitlement, allowing approximately $33.8K in unauthorized referral rewards to be distributed. The attacker then withdrew the deposit and repaid the flash loan",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H6271",
+   "name": "Hydration Lending",
+   "date": "2026-12-03",
+   "amount_usd": 2230000,
+   "chains": [
+    "Hydration"
+   ],
+   "technique": "Caller Impersonation",
+   "classification": "Access Control",
+   "description": "On December 3, 2026, an attacker exploited a vulnerability in Hydration's EVM runtime that allowed impersonation of address(0), gaining unauthorized administrative access to the SPY oracle receiver. The attacker authorized a malicious Wormhole price emitter and submitted a forged update valuing SPY at $2 billion per token. Using 0.01 SPY as collateral, the attacker executed 19 undercollateralized borrows across 17 assets, extracting approximately $2.23M. Hydration paused affected operations, disabled the compromised path, and initiated recovery measures for assets remaining on-chain",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H5461",
    "name": "ApeChain Bridge",
@@ -13,6 +57,28 @@
    "technique": "Unbacked Mint",
    "classification": "Token & Share Accounting",
    "description": "On December 2, 2026, an attacker exploited an apparent native APE accounting vulnerability on ApeChain, using a CREATE2/SELFDESTRUCT loop to inflate approximately 1 APE into roughly 268 million APE. The attacker transferred 138 million of the unbacked tokens through ApeCoin's LayerZero OFT bridge, causing approximately 138 million genuine APE to be released from ApeCoin Staking on Ethereum. The attacker subsequently sold part of the extracted tokens for ETH. The exact underlying vulnerability, final realized loss, and containment status remain under investigation",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H3257",
+   "name": "ICPSwap",
+   "date": "2026-12-02",
+   "amount_usd": 11700,
+   "chains": [
+    "ICP"
+   ],
+   "technique": "Swap Logic Flaw",
+   "classification": "Protocol Logic",
+   "description": "On December 2, 2026, an attacker exploited a flaw in ICPSwap's concentrated-liquidity swap implementation on the Internet Computer. The vulnerability allowed swaps producing zero output to modify pool price, tick, and fee-growth state without charging the caller the corresponding input, enabling manipulation of pool pricing and extraction of ICP from affected liquidity pools. ICPSwap reported losses of slightly over 6,000 ICP, patched the zero-output swap vulnerability, and suspended trading pending a comprehensive security audit. The team announced plans to cover losses and restore liquidity withdrawals separately",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -815,72 +881,6 @@
    "technique": "Signature Verification Flaw",
    "classification": "Input Validation",
    "description": "On November 10, 2026, an attacker exploited a signature verification flaw in Curve Finance's CowSwapBurner contract on Ethereum, stealing approximately $38,206 in accumulated DAO fee revenue. The contract's isValidSignature() function validated an order description without verifying that it matched the order hash being executed, allowing the attacker to submit 138 fraudulent CoW Protocol orders and redirect proceeds from 135 fee tokens to their own address. Curve's Emergency DAO disabled the affected burner later that day and proposed replacing it with a contract that correctly validates order hashes. No user funds were affected, and the stolen revenue has not been recovered",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H8141",
-   "name": "Arcus Perps",
-   "date": "2026-11-10",
-   "amount_usd": 2234391,
-   "chains": [
-    "Robinhood Chain"
-   ],
-   "technique": "Withdrawal Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On November 10, 2026 (UTC), an attacker exploited an accounting flaw in Arcus Perps on Robinhood Chain that allowed transfers between subaccounts to artificially inflate an account's recorded balance. The attacker used the inflated balance to withdraw 2,234,391 USDG, while an additional $3 million in withdrawal requests was blocked by the bridge's rate limit and later reversed. Arcus patched the vulnerability, restricted the exploiter's accounts, and covered the entire shortfall from its company treasury, leaving user balances unaffected",
-   "returned": 2234391,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H1207",
-   "name": "Across",
-   "date": "2026-11-10",
-   "amount_usd": null,
-   "chains": [
-    "Plasma"
-   ],
-   "technique": "DNS Hijack",
-   "classification": "Frontend & Infrastructure",
-   "description": "On November 10, 2026, an attacker compromised Across Protocol's domain through a social engineering attack targeting its registrar, Namecheap, redirecting users to a malicious website designed to steal cryptocurrency through fraudulent wallet interactions. Multiple users reported unauthorized withdrawals after interacting with the compromised interface. Across took its frontend and API offline, worked to block access to the malicious domain, and committed to compensating affected users. The total amount stolen remains undisclosed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "Hchain#initia",
-   "name": "Initia",
-   "date": "2026-11-10",
-   "amount_usd": 615000,
-   "chains": [
-    "Initia"
-   ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "On November 10, 2026, an attacker used compromised rollup infrastructure keys to fabricate IBC transfers and withdraw assets from escrow accounts on Initia's Layer 1 that held funds bridged to multiple rollups. Approximately $615,000 in assets, including 605,000 USDC, was transferred out through Noble before validators halted the Initia network at 06:18 UTC. Additional assets were moved from the affected escrow accounts but remained on the halted blockchain. Initia began investigating the compromise with security teams and exchanges, while the full scope of the incident and recovery status remained undetermined",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

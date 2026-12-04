@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:15:52.998125Z",
+ "generated": "2026-12-04T22:11:58.605828Z",
  "alerts": [
   {
    "id": "ETH:0x746f9b6c9ff4dc5ffc1894cd70b766ad41528d0171fd80eebbba4c62f6dbde07:25448907.5681",
@@ -86,6 +86,369 @@
    "cluster": "Bitfinex",
    "status": "SAFE",
    "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xec73aa7e0141f6c86831446fbca873dde1480bc3dab1fe1343616103fa5dcaaa:27073918.082",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T09:06:35Z",
+   "chain": "ETH",
+   "usd": 224713520,
+   "level": 35,
+   "message": "Binance 8 sent $224.7M (27.07M LINK) to Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xec73aa7e0141f6c86831446fbca873dde1480bc3dab1fe1343616103fa5dcaaa",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xf21ca3b961d2bf1ff8d1f50ea8e1ffa9e334c51e9572f50dbdab46f2fc79d955:37414818.949",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T09:05:59Z",
+   "chain": "ETH",
+   "usd": 154149054,
+   "level": 35,
+   "message": "Binance 8 sent $154.1M (37.41M UNI) to Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xf21ca3b961d2bf1ff8d1f50ea8e1ffa9e334c51e9572f50dbdab46f2fc79d955",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xe65d8f2cd12166ace7a26902d610dbeea5dd27f9ee998be44afcb6bd004652bc:500000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T09:05:35Z",
+   "chain": "ETH",
+   "usd": 864645000,
+   "level": 35,
+   "message": "Binance 8 sent $864.6M (500,000 WBETH) to Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xe65d8f2cd12166ace7a26902d610dbeea5dd27f9ee998be44afcb6bd004652bc",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x5d4c7cbf97242209679ea1697bf0da4c8b3fcb403addb4f0a990bffe94597c6f:200000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T09:04:35Z",
+   "chain": "ETH",
+   "usd": 300868851,
+   "level": 35,
+   "message": "Binance 8 sent $300.9M (200,000 ETH) to Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x5d4c7cbf97242209679ea1697bf0da4c8b3fcb403addb4f0a990bffe94597c6f",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x4ddaec35e13cdee2600a0cda9566b7c790ffaa97c9877408a325eb293b5031b8:1500000000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T09:03:59Z",
+   "chain": "ETH",
+   "usd": 1498267500,
+   "level": 35,
+   "message": "Binance 8 sent $1.50B (1.50B USDT) to Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x4ddaec35e13cdee2600a0cda9566b7c790ffaa97c9877408a325eb293b5031b8",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x2c92d54aeb14e65a38f53e390c245ba74f3af38256c853f0754c5e16db7fc932:33438433.44",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T07:04:35Z",
+   "chain": "ETH",
+   "usd": 137766346,
+   "level": 35,
+   "message": "Binance 8 received $137.8M (33.44M UNI) from Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x2c92d54aeb14e65a38f53e390c245ba74f3af38256c853f0754c5e16db7fc932",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x1255a2f5477787034511ac3e6f0b6db2680768061601f052749771d02412268d:665200.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T07:03:35Z",
+   "chain": "ETH",
+   "usd": 1000689799,
+   "level": 35,
+   "message": "Binance 8 received $1.00B (665,200 ETH) from Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x1255a2f5477787034511ac3e6f0b6db2680768061601f052749771d02412268d",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x3a621857233e082cc366fc9b738447f74fca06fa447bfa23ecb85ffae0ba93c0:23229344.076",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T06:59:47Z",
+   "chain": "ETH",
+   "usd": 192803556,
+   "level": 35,
+   "message": "Binance 8 received $192.8M (23.23M LINK) from Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x3a621857233e082cc366fc9b738447f74fca06fa447bfa23ecb85ffae0ba93c0",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x54c592fdc26cb0859bd573a54eed05ae39026616f330d0f55c1ed488571ab7c5:67533.499",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T06:58:35Z",
+   "chain": "ETH",
+   "usd": 253801019,
+   "level": 35,
+   "message": "Binance 8 received $253.8M (67,533 PAXG) from Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x54c592fdc26cb0859bd573a54eed05ae39026616f330d0f55c1ed488571ab7c5",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xcb1a1cce2d986dcb7bc361fb7262d6167baebe061e4b7577015ab9003ff3e937:2663048316.1824",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T06:57:35Z",
+   "chain": "ETH",
+   "usd": 2659972495,
+   "level": 35,
+   "message": "Binance 8 received $2.66B (2.66B USDT) from Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xcb1a1cce2d986dcb7bc361fb7262d6167baebe061e4b7577015ab9003ff3e937",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xd10bec7fd2e38e6dea71b273efd7e829ce1756a4c5ef71793cb5f0b8e3f909cf:1610437.631",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-04T06:57:23Z",
+   "chain": "ETH",
+   "usd": 2784913691,
+   "level": 35,
+   "message": "Binance 8 received $2.78B (1.61M WBETH) from Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xd10bec7fd2e38e6dea71b273efd7e829ce1756a4c5ef71793cb5f0b8e3f909cf",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
   },
   {
    "id": "ETH:0x58c5a9422db2616ed3f76fbb5424fa2d86e1f88dd23391aac14100a20f2b6159:7999997.8521",

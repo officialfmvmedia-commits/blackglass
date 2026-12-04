@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:15:52.799760Z",
+ "generated": "2026-12-04T22:11:58.339922Z",
  "addresses": [
   {
    "address": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
@@ -870,7 +870,8 @@
      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44718"
     }
    ],
-   "fetch_error": "The read operation timed out",
+   "balance": 0.0,
+   "tags": [],
    "cluster": "C007"
   },
   {
@@ -884,7 +885,8 @@
      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44718"
     }
    ],
-   "fetch_error": "The read operation timed out",
+   "balance": 0.0,
+   "tags": [],
    "cluster": "C007"
   },
   {
@@ -1726,7 +1728,6 @@
    ],
    "balance": 1.29203632032e-05,
    "tags": [],
-   "fetch_error": "HTTP Error 500: Internal Server Error",
    "cluster": "C002"
   },
   {
