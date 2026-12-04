@@ -5,6 +5,59 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0x746f9b6c9ff4dc5ffc1894cd70b766ad41528d0171fd80eebbba4c62f6dbde07:25448907.5681",
+   "url": "https://eth.blockscout.com/tx/0x746f9b6c9ff4dc5ffc1894cd70b766ad41528d0171fd80eebbba4c62f6dbde07",
+   "title": "[SAFE] Bitfinex: Hot Wallet sent $25.4M (25.45M USDT) to Bitfinex 2.",
+   "content_text": "Bitfinex: Hot Wallet sent $25.4M (25.45M USDT) to Bitfinex 2. Status: SAFE. Counterparty is Bitfinex 2 (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-04T13:44:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Bitfinex 2 (same exchange). Internal transfer.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x6da9a8b8fddd2abf0f1c8828949f471c12c5a5e4bd8f755549ac22fd315b9544:17488088.48",
+   "url": "https://eth.blockscout.com/tx/0x6da9a8b8fddd2abf0f1c8828949f471c12c5a5e4bd8f755549ac22fd315b9544",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $17.5M (17.49M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "content_text": "Bitfinex: Hot Wallet received $17.5M (17.49M USDT) from an unlabeled address 0x386F\u20267F03. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-04T13:40:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x756cdd13579d599bb3e496ab59f4ff8187b891d4fca0b8083944fbe0504f4ba0:8000000.0",
+   "url": "https://eth.blockscout.com/tx/0x756cdd13579d599bb3e496ab59f4ff8187b891d4fca0b8083944fbe0504f4ba0",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $8.0M (8.00M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "content_text": "Bitfinex: Hot Wallet received $8.0M (8.00M USDT) from an unlabeled address 0x386F\u20267F03. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-04T13:40:11Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
    "id": "ETH:0x58c5a9422db2616ed3f76fbb5424fa2d86e1f88dd23391aac14100a20f2b6159:7999997.8521",
    "url": "https://eth.blockscout.com/tx/0x58c5a9422db2616ed3f76fbb5424fa2d86e1f88dd23391aac14100a20f2b6159",
    "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
@@ -2574,59 +2627,6 @@
     "status": "MONITORING",
     "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
     "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0xc44aae8c6db6a23a2aee33d2f1b761b31d739d9b76bd6914ea6c1c6a4bd8f0fb:7999997.8521",
-   "url": "https://eth.blockscout.com/tx/0xc44aae8c6db6a23a2aee33d2f1b761b31d739d9b76bd6914ea6c1c6a4bd8f0fb",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
-   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-21T23:04:35Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x5df349c8095595a96c3d3ca8a870157cabe0de92b4044ca10bb5ea48d0e4e192:15000000.0",
-   "url": "https://eth.blockscout.com/tx/0x5df349c8095595a96c3d3ca8a870157cabe0de92b4044ca10bb5ea48d0e4e192",
-   "title": "[MONITORING] Binance 28 sent $15.0M (15.00M RLUSD) to an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 28 sent $15.0M (15.00M RLUSD) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-21T21:41:11Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 40
-   }
-  },
-  {
-   "id": "ETH:0x5ba18dfa11b6333d4296bf62620f076fd46181c2877ae8a41e5d60e92deab79a:213200000.0",
-   "url": "https://eth.blockscout.com/tx/0x5ba18dfa11b6333d4296bf62620f076fd46181c2877ae8a41e5d60e92deab79a",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $212.8M (213.20M USDT) to an unlabeled address 0x5754\u2026B949.",
-   "content_text": "Bitfinex: Hot Wallet sent $212.8M (213.20M USDT) to an unlabeled address 0x5754\u2026B949. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 45/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-21T18:21:11Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 45
    }
   }
  ]
