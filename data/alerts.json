@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-05T03:49:20.667707Z",
+ "generated": "2026-12-05T13:09:39.415078Z",
  "alerts": [
+  {
+   "id": "drop:ETH:0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23:2026-12-05T13",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-05T13:09:39.415078Z",
+   "chain": "ETH",
+   "usd": 8082266,
+   "level": 70,
+   "message": "KuCoin 15 (ETH) balance down 81%: $10.0M \u2192 $1.94M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
+  {
+   "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-12-05T13",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-05T13:09:39.415078Z",
+   "chain": "ETH",
+   "usd": 5621883,
+   "level": 70,
+   "message": "Coinbase 10 (ETH) balance down 58%: $9.62M \u2192 $4.00M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
   {
    "id": "ETH:0x4cfb7473258c6fb93dd27b3e60f848f92591016a80d01b441523fa5e4521a6ad:7999997.8521",
    "type": "exchange",
@@ -54,6 +110,35 @@
     }
    ],
    "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xb88c0afd46293e14ce6446496d14bcc002f10a94ab6bebe71892ed3d37bdf595:12072500.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-05T02:02:59Z",
+   "chain": "ETH",
+   "usd": 12060053,
+   "level": 40,
+   "message": "KuCoin 15 sent $12.1M (12.07M USDT) to an unlabeled address 0x83C4\u2026627e.",
+   "counterparty_label": "an unlabeled address 0x83C4\u2026627e",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xb88c0afd46293e14ce6446496d14bcc002f10a94ab6bebe71892ed3d37bdf595",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
@@ -120,6 +205,34 @@
     }
    ],
    "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0x471e939551d2c1d30dbb633d730040be86021b64f9292aacbedc8184fb296b44:8000000.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-04T17:10:47Z",
+   "chain": "ETH",
+   "usd": 7991752,
+   "level": 30,
+   "message": "KuCoin 15 sent $8.0M (8.00M USDT) to an unlabeled address 0x83C4\u2026627e.",
+   "counterparty_label": "an unlabeled address 0x83C4\u2026627e",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x471e939551d2c1d30dbb633d730040be86021b64f9292aacbedc8184fb296b44",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
@@ -754,6 +867,34 @@
    "cluster": "Bitfinex",
    "status": "SAFE",
    "basis": "Counterparty is Bitfinex: Hot Wallet (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x8c0db094407e8695a0cdad94a6b4b4dd1ebfffa93e4f06c255fcf340c5f87a59:7198700.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-03T14:10:59Z",
+   "chain": "ETH",
+   "usd": 7191278,
+   "level": 30,
+   "message": "KuCoin 15 sent $7.2M (7.20M USDT) to an unlabeled address 0x83C4\u2026627e.",
+   "counterparty_label": "an unlabeled address 0x83C4\u2026627e",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x8c0db094407e8695a0cdad94a6b4b4dd1ebfffa93e4f06c255fcf340c5f87a59",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
   {
    "id": "ETH:0x9faef525782fb941858b0ec4f0c2c51c6bb11942012d3757595ee90fd1e461ac:264635914.9703",
