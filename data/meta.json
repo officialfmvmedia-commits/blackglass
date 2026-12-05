@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-05T13:09:39.415078Z",
+ "generated": "2026-12-05T21:29:14.600778Z",
  "threat": 60,
  "counts": {
   "addresses": 221,
   "clusters": 16,
-  "alerts": 2253,
+  "alerts": 2259,
   "candidates": 1315,
   "alerts_30d": 456,
   "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 679,
+   "exchange": 685,
    "lazarus": 1552,
    "hack": 22
   },
   "registry_wallets": 457,
   "exchanges": 19,
   "incidents": 40,
-  "new_this_run": 5,
-  "flagged_hack_addresses": 65045
+  "new_this_run": 6,
+  "flagged_hack_addresses": 65054
  },
  "sources": [
   {
@@ -116,7 +116,7 @@
    "name": "Elliptic Binance-hack blocklist (CSV)",
    "url": "https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv",
    "ok": true,
-   "count": 65045
+   "count": 65054
   },
   {
    "name": "DefiLlama coin prices",
@@ -128,7 +128,7 @@
    "name": "Blockscout Ethereum (exchange + incident polling)",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 64
+   "count": 53
   },
   {
    "name": "Blockscout Optimism (exchange polling)",
