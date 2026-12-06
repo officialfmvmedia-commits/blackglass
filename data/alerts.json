@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-06T11:38:10.403410Z",
+ "generated": "2026-12-06T20:09:48.764258Z",
  "alerts": [
+  {
+   "id": "ETH:0xb3ac0360eac7bfeeb7a0d104f6b0cf00350239c9e2cda7eb9f0025f175dfc0ce:28459370.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-06T19:36:23Z",
+   "chain": "ETH",
+   "usd": 28440473,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet received $28.4M (28.46M USDT) from an unlabeled address 0x6AeA\u20265065.",
+   "counterparty_label": "an unlabeled address 0x6AeA\u20265065",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xb3ac0360eac7bfeeb7a0d104f6b0cf00350239c9e2cda7eb9f0025f175dfc0ce",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xd65fe594e8d566567b9bb64f7a388b920ecd52c2f61fcd954a36783d097662c9:21064347.5171",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Gate",
+   "time": "2026-12-06T04:28:23Z",
+   "chain": "ETH",
+   "usd": 21041071,
+   "level": 30,
+   "message": "Gate.io 5 received $21.0M (21.06M USD1) from Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xd65fe594e8d566567b9bb64f7a388b920ecd52c2f61fcd954a36783d097662c9",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
+  },
   {
    "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-12-05T21",
    "type": "exchange",
@@ -448,6 +506,35 @@
    "cluster": "Bitfinex",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xa4f5a72a746fa8e6a04330755eb3f75984f0d0ecbbeebd082331278fe476ff73:23653.2514",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Gate",
+   "time": "2026-12-05T02:19:23Z",
+   "chain": "ETH",
+   "usd": 34349231,
+   "level": 30,
+   "message": "Gate.io 5 sent $34.3M (23,653 ETH) to Gate.io.",
+   "counterparty_label": "Gate.io",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xa4f5a72a746fa8e6a04330755eb3f75984f0d0ecbbeebd082331278fe476ff73",
+   "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "address_url": "https://eth.blockscout.com/address/0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "SAFE",
+   "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
   },
   {
    "id": "ETH:0xb88c0afd46293e14ce6446496d14bcc002f10a94ab6bebe71892ed3d37bdf595:12072500.0",

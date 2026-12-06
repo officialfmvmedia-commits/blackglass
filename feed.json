@@ -5,6 +5,42 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0xb3ac0360eac7bfeeb7a0d104f6b0cf00350239c9e2cda7eb9f0025f175dfc0ce:28459370.0",
+   "url": "https://eth.blockscout.com/tx/0xb3ac0360eac7bfeeb7a0d104f6b0cf00350239c9e2cda7eb9f0025f175dfc0ce",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $28.4M (28.46M USDT) from an unlabeled address 0x6AeA\u20265065.",
+   "content_text": "Bitfinex: Hot Wallet received $28.4M (28.46M USDT) from an unlabeled address 0x6AeA\u20265065. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-06T19:36:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xd65fe594e8d566567b9bb64f7a388b920ecd52c2f61fcd954a36783d097662c9:21064347.5171",
+   "url": "https://eth.blockscout.com/tx/0xd65fe594e8d566567b9bb64f7a388b920ecd52c2f61fcd954a36783d097662c9",
+   "title": "[SAFE] Gate.io 5 received $21.0M (21.06M USD1) from Gate.io.",
+   "content_text": "Gate.io 5 received $21.0M (21.06M USD1) from Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-06T04:28:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
+    "risk": 30
+   }
+  },
+  {
    "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-12-05T21",
    "url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
    "title": "[MONITORING] Coinbase 10 (ETH) balance down 44%: $4.00M \u2192 $2.23M between checks.",
@@ -264,6 +300,24 @@
    "_hackwatch": {
     "status": "MONITORING",
     "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0xa4f5a72a746fa8e6a04330755eb3f75984f0d0ecbbeebd082331278fe476ff73:23653.2514",
+   "url": "https://eth.blockscout.com/tx/0xa4f5a72a746fa8e6a04330755eb3f75984f0d0ecbbeebd082331278fe476ff73",
+   "title": "[SAFE] Gate.io 5 sent $34.3M (23,653 ETH) to Gate.io.",
+   "content_text": "Gate.io 5 sent $34.3M (23,653 ETH) to Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-05T02:19:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
     "risk": 30
    }
   },
@@ -2578,58 +2632,6 @@
     "status": "RISK",
     "basis": "Sender is on the OFAC SDN list.",
     "risk": 55
-   }
-  },
-  {
-   "id": "ETH:0xf78fa7f7d3905561ac4589a40c942c8437598ddac6e6eb45d7d2420f746eeb9c:5551707.075",
-   "url": "https://eth.blockscout.com/tx/0xf78fa7f7d3905561ac4589a40c942c8437598ddac6e6eb45d7d2420f746eeb9c",
-   "title": "[SAFE] Binance 28 received $5.6M (5.55M USD1) from an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 28 received $5.6M (5.55M USD1) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-24T23:55:11Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 20
-   }
-  },
-  {
-   "id": "ETH:0x0c45e6c1993a40bd6e57062d8737d6f25545f1e07dfe8471f436bf9139d1dda1:11692.964",
-   "url": "https://eth.blockscout.com/tx/0x0c45e6c1993a40bd6e57062d8737d6f25545f1e07dfe8471f436bf9139d1dda1",
-   "title": "[SAFE] Binance 28 received $19.4M (11,693 ETH) from an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 28 received $19.4M (11,693 ETH) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-24T21:35:23Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x2209a78a09cd413ef582e6558f5cc76e031d3285dd0aefbe0e4f9b97de82ed67:7999997.8521",
-   "url": "https://eth.blockscout.com/tx/0x2209a78a09cd413ef582e6558f5cc76e031d3285dd0aefbe0e4f9b97de82ed67",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
-   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-24T20:07:35Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
    }
   }
  ]
