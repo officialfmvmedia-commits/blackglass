@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:05:51.828362Z",
+ "generated": "2026-12-07T11:27:00.563901Z",
  "alerts": [
   {
    "id": "ETH:0x657ccec5b407438036542cc26bf1e70a3cccc9b2171c4110f0c0c554024082b7:10000000.0",
@@ -257,6 +257,63 @@
    "cluster": "Gate",
    "status": "SAFE",
    "basis": "Counterparty is Gate.io (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0x770da9cffc27eb882967152716380e3945b18e6c3fb44435a1d4b534d94819ea:10000000.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-05T23:59:23Z",
+   "chain": "ETH",
+   "usd": 9995410,
+   "level": 20,
+   "message": "KuCoin 15 received $10.0M (10.00M USDT) from an unlabeled address 0x7491\u20266933.",
+   "counterparty_label": "an unlabeled address 0x7491\u20266933",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x770da9cffc27eb882967152716380e3945b18e6c3fb44435a1d4b534d94819ea",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xe2320e960086efa76765bd639333d135dcdcf525efc51e43cac142ae45427662:15000000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-05T23:59:23Z",
+   "chain": "ETH",
+   "usd": 14993115,
+   "level": 30,
+   "message": "KuCoin 15 received $15.0M (15.00M USDT) from an unlabeled address 0x83C4\u2026627e.",
+   "counterparty_label": "an unlabeled address 0x83C4\u2026627e",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xe2320e960086efa76765bd639333d135dcdcf525efc51e43cac142ae45427662",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
   },
   {
    "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-12-05T21",
