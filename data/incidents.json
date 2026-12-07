@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-06T20:09:48.764258Z",
+ "generated": "2026-12-07T02:05:51.828362Z",
  "incidents": [
+  {
+   "id": "HDory",
+   "name": "Dory",
+   "date": "2026-12-06",
+   "amount_usd": 2314164,
+   "chains": [
+    "Arbitrum"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "On December 6, 2026, an attacker exploited Dory on Arbitrum, transferring DORY tokens from approximately 2,250 user wallets and minting an additional 1 million unbacked DORY through the rewards distributor. The attacker consolidated the tokens and sold them through Uniswap, obtaining approximately $2.31 million USDC. The specific vulnerability that enabled the unauthorized wallet transfers and token minting remains undisclosed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H6809",
+   "name": "TokenWorks",
+   "date": "2026-12-05",
+   "amount_usd": null,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Arbitrary External Call",
+   "classification": "Access Control",
+   "description": "On December 5, 2026, an attacker exploited an arbitrary external-call vulnerability in TokenWorks' NFTStrategy contracts. The buyTargetNFT() function allowed the attacker to direct strategy contracts to OpenSea's Seaport protocol and create orders listing their own NFT inventories for 1 wei per NFT. Because the strategy contracts themselves called Seaport as the offerers, the orders bypassed the usual signature requirement, allowing the attacker to purchase the NFTs for negligible consideration. The incident affected Chimpers, Quirkies and Sweeps strategies. The Chimpers team subsequently recovered 343 stolen NFTs, while other assets had already been sold or remained unrecovered",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H235",
    "name": "PEAKDEFI",
@@ -12,6 +56,28 @@
    "technique": "Reward Logic Flaw",
    "classification": "Protocol Logic",
    "description": "On December 4, 2026, an attacker exploited a referral-reward calculation flaw in PEAKDEFI's fund contracts on Ethereum. The attacker used a 50 million USDC flash loan to make a temporary deposit while assigning an attacker-controlled referrer, generating referral tokens in the same block as a cycle snapshot. The commission-redemption function counted these newly minted tokens toward the previous cycle's commission entitlement, allowing approximately $33.8K in unauthorized referral rewards to be distributed. The attacker then withdrew the deposit and repaid the flash loan",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H489",
+   "name": "Moola Market",
+   "date": "2026-12-04",
+   "amount_usd": null,
+   "chains": [
+    "Celo"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "On December 4, 2026, Moola Market announced a security incident and temporarily paused platform activity as a precaution. The team initiated an investigation to determine whether user assets, information, or operations had been affected. No unauthorized fund extraction, attack mechanism, or financial loss has been established. Moola Market had separately announced a permanent platform wind-down, with new deposits and borrowing disabled from November 18, 2026, and a final withdrawal deadline of December 18. The relationship between this planned closure and the December 4 security incident remains unclear",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -815,72 +881,6 @@
    "technique": "Arbitrary External Call",
    "classification": "Access Control",
    "description": "On November 12, 2026, an attacker exploited an arbitrary external call vulnerability in Pennysia's Settlement contract on Ethereum, stealing approximately $5,131 from four users. The attacker deployed malicious tokens to bypass spending checks in the executeSwap() function, then abused existing ERC-20 allowances to transfer USDC, wstETH and YUNO directly from users' wallets through the vulnerable contract",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H7578",
-   "name": "Edel",
-   "date": "2026-11-12",
-   "amount_usd": 300000,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "In November 2026, Edel Finance reported that approximately $300,000 worth of EDEL tokens had been stolen and sold on the market. The team began investigating the theft and coordinating with authorities and cryptocurrency exchanges to trace the stolen assets and block the attackers. The source of the stolen tokens, initial attack method, affected blockchain and recovery status remain undisclosed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H8396",
-   "name": "Rujira AMM Strategies",
-   "date": "2026-11-11",
-   "amount_usd": 200000,
-   "chains": [
-    "THORChain"
-   ],
-   "technique": "Swap Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On November 10, 2026, an attacker exploited a flaw in the skew calculations of Rujira's Custom Concentrated Liquidity (CCL) strategy on THORChain, manipulating trading activity in the BTC/USDC orderbook and imbalancing existing liquidity positions. The exploit caused approximately $200,000 in losses, including $175,000 from Liquidy Finance's positions and $25,000 from other users. Rujira halted the CosmWasm application layer and announced plans to remove the vulnerable skew parameter and fully reimburse affected users before resuming operations",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HCurve Finance (CowSwapBurner)",
-   "name": "Curve Finance (CowSwapBurner)",
-   "date": "2026-11-10",
-   "amount_usd": 38206,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Signature Verification Flaw",
-   "classification": "Input Validation",
-   "description": "On November 10, 2026, an attacker exploited a signature verification flaw in Curve Finance's CowSwapBurner contract on Ethereum, stealing approximately $38,206 in accumulated DAO fee revenue. The contract's isValidSignature() function validated an order description without verifying that it matched the order hash being executed, allowing the attacker to submit 138 fraudulent CoW Protocol orders and redirect proceeds from 135 fee tokens to their own address. Curve's Emergency DAO disabled the affected burner later that day and proposed replacing it with a contract that correctly validates order hashes. No user funds were affected, and the stolen revenue has not been recovered",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

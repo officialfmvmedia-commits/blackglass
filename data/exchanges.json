@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:09:48.764258Z",
+ "generated": "2026-12-07T02:05:51.828362Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -22,12 +22,8 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 5108494,
-   "biggest": {
-    "usd": 3369547.9999999995,
-    "text": "52.00M SYN out to Binance 28",
-    "tx": "https://eth.blockscout.com/tx/0x27b7fd604fde871f86be7fcad021add85161235a6949065daf0f32858fd117c3"
-   },
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -65,14 +61,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 30864654,
-   "flow_out_usd": 22695123,
+   "flow_in_usd": 137276419,
+   "flow_out_usd": 69246435,
    "biggest": {
-    "usd": 28440472.97832,
-    "text": "28.46M USDT in from 0x6AeA88\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xb3ac0360eac7bfeeb7a0d104f6b0cf00350239c9e2cda7eb9f0025f175dfc0ce"
+    "usd": 89939430.0,
+    "text": "90.00M USDT in from 0x575428\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xf355fa614fdf488ec741fe1c1968c58ba1ae8e2a924044904677fa2bec97c767"
    },
-   "alerts_24h": 1,
+   "alerts_24h": 8,
    "anomaly": false
   },
   {
@@ -90,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 183398,
-   "flow_out_usd": 25053,
+   "flow_in_usd": 5569,
+   "flow_out_usd": 3661,
    "biggest": {
-    "usd": 63453.274329287015,
-    "text": "63,513 USDT0 in from 0xFED968\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0xbac00dd57468b49a42488017e69936e7a1d5e6337ed1e3162d243a59d3d11e07"
+    "usd": 2957.7145045559587,
+    "text": "2.042 ETH out to 0xF00F3f\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0xbfe7c34d06baaaef40146fbb497e43282ea56e338046ead2a676a0416e6cb571"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,15 +125,15 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 610754,
-   "flow_out_usd": 431142,
+   "flow_in_usd": 141555,
+   "flow_out_usd": 16521,
    "biggest": {
-    "usd": 250011.2145,
-    "text": "250,100 USDC in from 0xaBE04D\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xdcea7acae631f30996d6595df90a3f1011e08f13d5e46d377a038022e0570129"
+    "usd": 108634.33443068125,
+    "text": "75 ETH in from 0xAe08a1\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x5f42e730bb7eed7cb8332ddaea59678439735f76c8ccac0a86ff12df2152028c"
    },
-   "alerts_24h": 1,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Poloniex",
@@ -187,12 +183,8 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 920362,
-   "biggest": {
-    "usd": 449381.412945,
-    "text": "449,541 USDC out to 0x56d89C\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xed8db2b82dbf9edfbd77308d3056b6fb546698d0499148b849eec2f953dce299"
-   },
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -224,13 +216,9 @@
     "unspecified": 12
    },
    "monitored": true,
-   "flow_in_usd": 288,
-   "flow_out_usd": 174234,
-   "biggest": {
-    "usd": 97965.21,
-    "text": "98,000 USDC out to 0x4cbf30\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x4dd8d7477e01f2456ca36885dfa673d121b67802096fac3072cc4d10f505be38"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -268,8 +256,8 @@
    "flow_in_usd": 0,
    "flow_out_usd": 0,
    "biggest": null,
-   "alerts_24h": 1,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Bitstamp",
@@ -299,13 +287,9 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 33423640,
-   "flow_out_usd": 59015753,
-   "biggest": {
-    "usd": 34349230.9848489,
-    "text": "23,653 ETH out to Gate.io",
-    "tx": "https://eth.blockscout.com/tx/0xa4f5a72a746fa8e6a04330755eb3f75984f0d0ecbbeebd082331278fe476ff73"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 1,
    "anomaly": false
   },
