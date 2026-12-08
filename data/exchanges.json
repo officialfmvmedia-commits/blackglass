@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:46:10.661862Z",
+ "generated": "2026-12-08T11:48:01.941077Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,11 +21,15 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
-   "alerts_24h": 0,
-   "anomaly": false
+   "flow_in_usd": 692484763,
+   "flow_out_usd": 130759459,
+   "biggest": {
+    "usd": 204356317.73316348,
+    "text": "140,138 ETH in from 0x690C3E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x430af09578673a4d64c84bb8ae70e225075ed981488a57098b52fdcee3b9f01e"
+   },
+   "alerts_24h": 7,
+   "anomaly": true
   },
   {
    "entity": "HTX",
@@ -61,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 7094036,
-   "flow_out_usd": 23642895,
+   "flow_in_usd": 15751675,
+   "flow_out_usd": 3732571,
    "biggest": {
-    "usd": 7995765.8532362385,
-    "text": "8.00M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x6e7d60ddbec709f970a4a9af155def9a47708758f02a329865dbf03be5c1af5f"
+    "usd": 6917564.20824936,
+    "text": "6.92M USDT in from 0x386F6B\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x361d515477192bef365a4b00bd6951a9825925aa03db9cb56c566ca9c1b1f8cd"
    },
-   "alerts_24h": 10,
+   "alerts_24h": 4,
    "anomaly": true
   },
   {
@@ -86,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 83277,
-   "flow_out_usd": 244647,
+   "flow_in_usd": 200979,
+   "flow_out_usd": 216563,
    "biggest": {
-    "usd": 143232.0,
-    "text": "100 ETH out to ERC1967Proxy",
-    "tx": "https://optimism.blockscout.com/tx/0x937a15fc37f1b60050e117bd5b3ef6979d80a27a0aeafcb2f9bca498bc3f6dbb"
+    "usd": 87975.62444278199,
+    "text": "88,014 USDT0 out to ERC1967Proxy",
+    "tx": "https://optimism.blockscout.com/tx/0x940fc78ef1cef915a194ad6126f68d330eeacd232be2f7d1505d9ca63352de72"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -108,13 +112,9 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 3021,
-   "flow_out_usd": 3019,
-   "biggest": {
-    "usd": 3019.345606794501,
-    "text": "3,020 USDC out to ERC1967Proxy",
-    "tx": "https://eth.blockscout.com/tx/0x87f55b85752c12b2c29c6f38ad614e66483c5f536fdf70a26eec9627eb1ab296"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -354,13 +354,9 @@
     "unspecified": 1
    },
    "monitored": true,
-   "flow_in_usd": 3319,
-   "flow_out_usd": 26118,
-   "biggest": {
-    "usd": 9926.6108429952,
-    "text": "6.93 ETH out to 0xBB80F8\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x5203d2fc7793601cbd46612c42c41eb31b6be3c40073e053db4a5926f9324894"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   }

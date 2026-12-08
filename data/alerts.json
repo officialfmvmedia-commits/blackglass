@@ -1,6 +1,178 @@
 {
- "generated": "2026-12-08T00:46:10.661862Z",
+ "generated": "2026-12-08T11:48:01.941077Z",
  "alerts": [
+  {
+   "id": "drop:ETH:0x5a52e96bacdabb82fd05763e25335261b270efcb:2026-12-08T11",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-08T11:48:01.941077Z",
+   "chain": "ETH",
+   "usd": 456387243,
+   "level": 70,
+   "message": "Binance 28 (ETH) balance down 48%: $941.1M \u2192 $484.8M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
+  {
+   "id": "ETH:0xcddbbfa5f057ff22f6c10eaec5d9072dae4815643062e3b4b31db7eed19173b5:132424169.076",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-08T10:55:11Z",
+   "chain": "ETH",
+   "usd": 132382985,
+   "level": 35,
+   "message": "Binance 28 received $132.4M (132.42M USDT) from an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xcddbbfa5f057ff22f6c10eaec5d9072dae4815643062e3b4b31db7eed19173b5",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x361d515477192bef365a4b00bd6951a9825925aa03db9cb56c566ca9c1b1f8cd:6919716.24",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-08T09:39:35Z",
+   "chain": "ETH",
+   "usd": 6917564,
+   "level": 20,
+   "message": "Bitfinex: Hot Wallet received $6.9M (6.92M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "counterparty_label": "an unlabeled address 0x386F\u20267F03",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x361d515477192bef365a4b00bd6951a9825925aa03db9cb56c566ca9c1b1f8cd",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xe1a4c9e92a611469cc5864f18e69aa4186a100558efcd5a1f2ef616d280c22ee:56934392.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-08T09:03:47Z",
+   "chain": "ETH",
+   "usd": 56916685,
+   "level": 30,
+   "message": "Binance 28 received $56.9M (56.93M USDT) from an unlabeled address 0x8356\u20260007.",
+   "counterparty_label": "an unlabeled address 0x8356\u20260007",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xe1a4c9e92a611469cc5864f18e69aa4186a100558efcd5a1f2ef616d280c22ee",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x6770a9f2ba3867cb2d3ef19c5d6db27ddc01e1d78fcb537ac04aba7f7c92fbb1:25102.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-08T08:59:35Z",
+   "chain": "ETH",
+   "usd": 36605017,
+   "level": 40,
+   "message": "Binance 28 sent $36.6M (25,102 ETH) to an unlabeled address 0x8356\u20260007.",
+   "counterparty_label": "an unlabeled address 0x8356\u20260007",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x6770a9f2ba3867cb2d3ef19c5d6db27ddc01e1d78fcb537ac04aba7f7c92fbb1",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0x15d125f455dcb1a9943e5e6d4c624bfab8ef6c76f751c5f2129b16daa3994848:79963645.817",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-08T08:59:35Z",
+   "chain": "ETH",
+   "usd": 79938777,
+   "level": 30,
+   "message": "Binance 28 received $79.9M (79.96M USDT) from an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x15d125f455dcb1a9943e5e6d4c624bfab8ef6c76f751c5f2129b16daa3994848",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
   {
    "id": "drop:ETH:0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec:2026-12-08T00",
    "type": "exchange",
@@ -82,6 +254,208 @@
     }
    ],
    "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0x8d20c8e8242b419720f275312bead593cad0368d9bd0ad0f89d8c5493c3228bf:75681417.175",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T19:32:59Z",
+   "chain": "ETH",
+   "usd": 75657880,
+   "level": 30,
+   "message": "Binance 28 received $75.7M (75.68M USDT) from an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x8d20c8e8242b419720f275312bead593cad0368d9bd0ad0f89d8c5493c3228bf",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xe6e173bd7d7f1b533d17f9f0cf0f446abf86e74ebcc6974c3c150a85fab95e3d:87459066.883",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T15:44:11Z",
+   "chain": "ETH",
+   "usd": 87431867,
+   "level": 30,
+   "message": "Binance 28 received $87.4M (87.46M USDT) from an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xe6e173bd7d7f1b533d17f9f0cf0f446abf86e74ebcc6974c3c150a85fab95e3d",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xf56007ddeb710895f0e4bd1b2ff54647527129f33b83af68a2cb883910a4c940:1500.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T11:39:47Z",
+   "chain": "ETH",
+   "usd": 5645025,
+   "level": 30,
+   "message": "Binance 28 sent $5.6M (1,500 XAUT) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xf56007ddeb710895f0e4bd1b2ff54647527129f33b83af68a2cb883910a4c940",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0x5ded4a45e55813142ac25e14124f154831a4b5647316b27273a0c2ad3ff33bb0:10000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T11:38:59Z",
+   "chain": "ETH",
+   "usd": 14582510,
+   "level": 40,
+   "message": "Binance 28 sent $14.6M (10,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x5ded4a45e55813142ac25e14124f154831a4b5647316b27273a0c2ad3ff33bb0",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xd5943da5473f7419a2e74d87f55820606eb24804bfc1f7506963c1b9e625ee63:30433.841",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T10:04:35Z",
+   "chain": "ETH",
+   "usd": 44380180,
+   "level": 30,
+   "message": "Binance 28 received $44.4M (30,434 ETH) from an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xd5943da5473f7419a2e74d87f55820606eb24804bfc1f7506963c1b9e625ee63",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xc15d7baf99a5d6b4b20a731623c9a3fbe5d58e29de01b41fedc560554dd2f5a0:18000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T05:48:59Z",
+   "chain": "ETH",
+   "usd": 26248518,
+   "level": 40,
+   "message": "Binance 28 sent $26.2M (18,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xc15d7baf99a5d6b4b20a731623c9a3fbe5d58e29de01b41fedc560554dd2f5a0",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xdc3f61758165fc162ae8b7e7368d95497dd4128f7c9b02c223d89ee6c9d4b60a:15000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T05:05:23Z",
+   "chain": "ETH",
+   "usd": 21873765,
+   "level": 40,
+   "message": "Binance 28 sent $21.9M (15,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xdc3f61758165fc162ae8b7e7368d95497dd4128f7c9b02c223d89ee6c9d4b60a",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
@@ -229,6 +603,34 @@
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
   {
+   "id": "ETH:0x6bdb517e061c28af7bdb6cf19c5e51a7e24a836fe54876814fe1b70990457d5e:5000.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-07T01:18:59Z",
+   "chain": "ETH",
+   "usd": 7291255,
+   "level": 30,
+   "message": "Binance 28 sent $7.3M (5,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x6bdb517e061c28af7bdb6cf19c5e51a7e24a836fe54876814fe1b70990457d5e",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
    "id": "ETH:0xa4cd38c2067fef857c30764d70c26ac2221e86de35459ffded671c3b8541c6b9:7006576.7609",
    "type": "exchange",
    "tags": [
@@ -310,6 +712,35 @@
     }
    ],
    "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x430af09578673a4d64c84bb8ae70e225075ed981488a57098b52fdcee3b9f01e:140137.956",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-06T14:53:23Z",
+   "chain": "ETH",
+   "usd": 204356318,
+   "level": 35,
+   "message": "Binance 28 received $204.4M (140,138 ETH) from an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x430af09578673a4d64c84bb8ae70e225075ed981488a57098b52fdcee3b9f01e",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
    "status": "SAFE",
    "basis": "Inbound deposit. Funds entered exchange custody."
   },
