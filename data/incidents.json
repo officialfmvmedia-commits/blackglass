@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-09T23:18:18.708007Z",
+ "generated": "2026-12-10T11:33:18.903753Z",
  "incidents": [
+  {
+   "id": "H3117",
+   "name": "Astroport",
+   "date": "2026-12-08",
+   "amount_usd": 6850,
+   "chains": [
+    "Terra2"
+   ],
+   "technique": "Spot Price Manipulation",
+   "classification": "Oracle Manipulation",
+   "description": "On December 8, 2026, two Astroport concentrated-liquidity pools on Terra experienced an exploit involving their internal price oracles. A series of deposits and withdrawals introduced artificial price observations that were later incorporated into the pools' oracle calculations, causing liquidity to be repositioned around inaccurate valuations. Subsequent trades resulted in approximately $6,850 in reported liquidity-provider losses. Astroport upgraded its 166 Terra concentrated-liquidity pools on December 9 and announced plans to compensate affected liquidity providers",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H6246",
+   "name": "Skate AMM",
+   "date": "2026-12-08",
+   "amount_usd": null,
+   "chains": [
+    "Skate"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "On December 8, 2026, Skate disclosed a security incident involving a configuration issue in Skate AMM's periphery infrastructure. The team reported that the issue had been resolved, affected liquidity pools had been replenished, and normal operations had resumed without losses to users. The precise technical cause, affected networks, and financial impact have not been publicly established",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H7531",
    "name": "DorkFi",
@@ -46,16 +90,16 @@
    "addresses": []
   },
   {
-   "id": "HIOTA EVM",
-   "name": "IOTA EVM",
+   "id": "HDory",
+   "name": "Dory",
    "date": "2026-12-06",
-   "amount_usd": null,
+   "amount_usd": 2314164,
    "chains": [
-    "IOTA EVM"
+    "Arbitrum"
    ],
-   "technique": null,
-   "classification": null,
-   "description": "On December 6, 2026, IOTA EVM experienced a security incident involving cross-chain USDT transfers, with an estimated financial impact of approximately $300K. IOTA paused IOTA EVM and coordinated with bridge partners to suspend cross-chain messaging in both directions while investigating the issue. The team stated that user funds on IOTA L1 and IOTA EVM were unaffected. The underlying vulnerability, affected bridge route, and whether any funds were stolen remain unconfirmed",
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "On December 6, 2026, an attacker exploited Dory on Arbitrum, transferring DORY tokens from approximately 2,250 user wallets and minting an additional 1 million unbacked DORY through the rewards distributor. The attacker consolidated the tokens and sold them through Uniswap, obtaining approximately $2.31 million USDC. The specific vulnerability that enabled the unauthorized wallet transfers and token minting remains undisclosed",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -90,16 +134,36 @@
    "addresses": []
   },
   {
-   "id": "HDory",
-   "name": "Dory",
+   "id": "HIOTA EVM",
+   "name": "IOTA EVM",
    "date": "2026-12-06",
-   "amount_usd": 2314164,
+   "amount_usd": null,
    "chains": [
-    "Arbitrum"
+    "IOTA EVM"
    ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On December 6, 2026, an attacker exploited Dory on Arbitrum, transferring DORY tokens from approximately 2,250 user wallets and minting an additional 1 million unbacked DORY through the rewards distributor. The attacker consolidated the tokens and sold them through Uniswap, obtaining approximately $2.31 million USDC. The specific vulnerability that enabled the unauthorized wallet transfers and token minting remains undisclosed",
+   "technique": null,
+   "classification": null,
+   "description": "On December 6, 2026, IOTA EVM experienced a security incident involving cross-chain USDT transfers, with an estimated financial impact of approximately $300K. IOTA paused IOTA EVM and coordinated with bridge partners to suspend cross-chain messaging in both directions while investigating the issue. The team stated that user funds on IOTA L1 and IOTA EVM were unaffected. The underlying vulnerability, affected bridge route, and whether any funds were stolen remain unconfirmed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HBebop",
+   "name": "Bebop",
+   "date": "2026-12-05",
+   "amount_usd": 5300000,
+   "chains": [],
+   "technique": "Signature Verification Flaw",
+   "classification": "Input Validation",
+   "description": "On December 5, 2026, an attacker exploited a flaw in Bebop's settlement contract signature-validation mechanism, enabling unauthorized transfers of approximately $5.3 million in assets belonging to two market makers. Bebop stated that ordinary user wallets and approvals were not exposed and that Bebop Options, RFQA, and bopAMM were unaffected. The team suspended all services within 20 minutes of the first report and coordinated with affected market makers and SEAL 911. Approximately $5.24 million of the stolen funds was subsequently frozen, although no completed recovery has been confirmed",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -134,14 +198,16 @@
    "addresses": []
   },
   {
-   "id": "HBebop",
-   "name": "Bebop",
-   "date": "2026-12-05",
-   "amount_usd": 5300000,
-   "chains": [],
-   "technique": "Signature Verification Flaw",
-   "classification": "Input Validation",
-   "description": "On December 5, 2026, an attacker exploited a flaw in Bebop's settlement contract signature-validation mechanism, enabling unauthorized transfers of approximately $5.3 million in assets belonging to two market makers. Bebop stated that ordinary user wallets and approvals were not exposed and that Bebop Options, RFQA, and bopAMM were unaffected. The team suspended all services within 20 minutes of the first report and coordinated with affected market makers and SEAL 911. Approximately $5.24 million of the stolen funds was subsequently frozen, although no completed recovery has been confirmed",
+   "id": "H489",
+   "name": "Moola Market",
+   "date": "2026-12-04",
+   "amount_usd": null,
+   "chains": [
+    "Celo"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "On December 4, 2026, Moola Market announced a security incident and temporarily paused platform activity as a precaution. The team initiated an investigation to determine whether user assets, information, or operations had been affected. No unauthorized fund extraction, attack mechanism, or financial loss has been established. Moola Market had separately announced a permanent platform wind-down, with new deposits and borrowing disabled from November 18, 2026, and a final withdrawal deadline of December 18. The relationship between this planned closure and the December 4 security incident remains unclear",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -164,28 +230,6 @@
    "technique": "Reward Logic Flaw",
    "classification": "Protocol Logic",
    "description": "On December 4, 2026, an attacker exploited a referral-reward calculation flaw in PEAKDEFI's fund contracts on Ethereum. The attacker used a 50 million USDC flash loan to make a temporary deposit while assigning an attacker-controlled referrer, generating referral tokens in the same block as a cycle snapshot. The commission-redemption function counted these newly minted tokens toward the previous cycle's commission entitlement, allowing approximately $33.8K in unauthorized referral rewards to be distributed. The attacker then withdrew the deposit and repaid the flash loan",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H489",
-   "name": "Moola Market",
-   "date": "2026-12-04",
-   "amount_usd": null,
-   "chains": [
-    "Celo"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "On December 4, 2026, Moola Market announced a security incident and temporarily paused platform activity as a precaution. The team initiated an investigation to determine whether user assets, information, or operations had been affected. No unauthorized fund extraction, attack mechanism, or financial loss has been established. Moola Market had separately announced a permanent platform wind-down, with new deposits and borrowing disabled from November 18, 2026, and a final withdrawal deadline of December 18. The relationship between this planned closure and the December 4 security incident remains unclear",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -265,16 +309,16 @@
    "addresses": []
   },
   {
-   "id": "H6945",
-   "name": "Unlock Protocol",
+   "id": "HElectrum-LTC",
+   "name": "Electrum-LTC",
    "date": "2026-12-01",
-   "amount_usd": 19196,
+   "amount_usd": null,
    "chains": [
-    "Base"
+    "Litecoin"
    ],
-   "technique": "Malicious Proposal",
-   "classification": "Governance",
-   "description": "An attacker passed a deceptive Unlock DAO proposal presented as an AI and automation initiative, granting their wallet ownership of three ProxyAdmin contracts controlling protocol governance and upgrade authority. After executing the proposal on Base, the attacker upgraded DAO-controlled contracts and withdrew ETH, USDC and other tokens from DAO assets. The attacker also modified membership Lock contracts to extract USDC from four users, resulting in approximately $19.2K in reported losses",
+   "technique": "Signature Verification Flaw",
+   "classification": "Input Validation",
+   "description": "Malicious Electrum-LTC servers intercepted users' newly broadcast transactions and substituted conflicting, invalid transactions directing funds to attacker-controlled addresses. Vulnerable wallet clients failed to verify signatures on unconfirmed transactions, displaying the substituted transactions as legitimate. When users attempted to increase their fees using Replace-By-Fee, their wallets signed valid transactions paying the attacker, resulting in LTC theft",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -287,16 +331,16 @@
    "addresses": []
   },
   {
-   "id": "HElectrum-LTC",
-   "name": "Electrum-LTC",
+   "id": "H6945",
+   "name": "Unlock Protocol",
    "date": "2026-12-01",
-   "amount_usd": null,
+   "amount_usd": 19196,
    "chains": [
-    "Litecoin"
+    "Base"
    ],
-   "technique": "Signature Verification Flaw",
-   "classification": "Input Validation",
-   "description": "Malicious Electrum-LTC servers intercepted users' newly broadcast transactions and substituted conflicting, invalid transactions directing funds to attacker-controlled addresses. Vulnerable wallet clients failed to verify signatures on unconfirmed transactions, displaying the substituted transactions as legitimate. When users attempted to increase their fees using Replace-By-Fee, their wallets signed valid transactions paying the attacker, resulting in LTC theft",
+   "technique": "Malicious Proposal",
+   "classification": "Governance",
+   "description": "An attacker passed a deceptive Unlock DAO proposal presented as an AI and automation initiative, granting their wallet ownership of three ProxyAdmin contracts controlling protocol governance and upgrade authority. After executing the proposal on Base, the attacker upgraded DAO-controlled contracts and withdrew ETH, USDC and other tokens from DAO assets. The attacker also modified membership Lock contracts to extract USDC from four users, resulting in approximately $19.2K in reported losses",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -331,28 +375,6 @@
    "addresses": []
   },
   {
-   "id": "HPOTS Money",
-   "name": "POTS Money",
-   "date": "2026-11-29",
-   "amount_usd": 5724519,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "An attacker used POTS Money's privileged governance account to exploit its IBS stabilization system on BSC, minting approximately 101 billion IBS tokens and selling them into the IBS/USDT PancakeSwap pool. Two mint-and-sell transactions drained approximately $5.72M in USDT, leaving the pool almost entirely depleted. The governance account's signing authority may have been compromised, but whether the activity resulted from stolen credentials or malicious use of legitimate privileges remains unconfirmed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
    "id": "HEYEONTHESKY (EOS)",
    "name": "EYEONTHESKY (EOS)",
    "date": "2026-11-29",
@@ -375,16 +397,16 @@
    "addresses": []
   },
   {
-   "id": "H8273",
-   "name": "DiversiFi",
-   "date": "2026-11-27",
-   "amount_usd": 353000,
+   "id": "HPOTS Money",
+   "name": "POTS Money",
+   "date": "2026-11-29",
+   "amount_usd": 5724519,
    "chains": [
-    "Solana"
+    "BSC"
    ],
-   "technique": "Supply Chain Attack",
-   "classification": "Frontend & Infrastructure",
-   "description": "An attacker exploited an outdated third-party dependency to gain unauthorized access to DiversiFi's off-chain price-update infrastructure. The compromise enabled unauthorized activity that drained approximately $353K from Solana portfolio vaults between 03:41 and 07:46 UTC on November 27. The stolen proceeds were bridged and converted into ETH, with 191 ETH subsequently deposited into Tornado Cash. DiversiFi fixed the infrastructure vulnerability, paused the protocol, and offered the attacker a 40% bounty in exchange for returning the remaining funds",
+   "technique": "Private Key Compromised",
+   "classification": "Key Compromise",
+   "description": "An attacker used POTS Money's privileged governance account to exploit its IBS stabilization system on BSC, minting approximately 101 billion IBS tokens and selling them into the IBS/USDT PancakeSwap pool. Two mint-and-sell transactions drained approximately $5.72M in USDT, leaving the pool almost entirely depleted. The governance account's signing authority may have been compromised, but whether the activity resulted from stolen credentials or malicious use of legitimate privileges remains unconfirmed",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -407,6 +429,28 @@
    "technique": "Deployer Key Compromised",
    "classification": "Key Compromise",
    "description": "An attacker reportedly compromised Atoshi's deployer signing key and used its upgrade authority to replace the Ethereum bridge router proxy's implementation with a malicious contract. The replacement implementation transferred approximately 201.05M ATOS from the bridge to an attacker-controlled wallet, which sold the tokens through KyberSwap for approximately $60.3K in stablecoins. The original method of obtaining control over the deployer account remains unconfirmed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H8273",
+   "name": "DiversiFi",
+   "date": "2026-11-27",
+   "amount_usd": 353000,
+   "chains": [
+    "Solana"
+   ],
+   "technique": "Supply Chain Attack",
+   "classification": "Frontend & Infrastructure",
+   "description": "An attacker exploited an outdated third-party dependency to gain unauthorized access to DiversiFi's off-chain price-update infrastructure. The compromise enabled unauthorized activity that drained approximately $353K from Solana portfolio vaults between 03:41 and 07:46 UTC on November 27. The stolen proceeds were bridged and converted into ETH, with 191 ETH subsequently deposited into Tornado Cash. DiversiFi fixed the infrastructure vulnerability, paused the protocol, and offered the attacker a 40% bounty in exchange for returning the remaining funds",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -463,16 +507,16 @@
    "addresses": []
   },
   {
-   "id": "HBullpen",
-   "name": "Bullpen",
+   "id": "H3188",
+   "name": "Biswap V3",
    "date": "2026-11-24",
-   "amount_usd": 2570000,
+   "amount_usd": 51000,
    "chains": [
-    "Solana"
+    "BSC"
    ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "Bullpen disclosed unauthorized transfers affecting approximately 18\u201319 accounts created during its April\u2013June 2024 early beta. One affected user, Ansem, reported that his Solana wallet had been compromised, potentially through unauthorized access to his Bullpen profile, where its private key had been imported. Approximately $2.57M in assets was transferred or liquidated from the wallet and moved to Arbitrum through Relay. Bullpen disabled the affected test service while investigating the access vector and determining the full extent of user losses",
+   "technique": "Incorrect Share Accounting",
+   "classification": "Token & Share Accounting",
+   "description": "An attacker exploited a liquidity accounting flaw in Biswap V3's burn() function on BSC. When both withdrawal components at the current price point evaluated to zero due to rounding, the function skipped decrementing active liquidity. By repeatedly burning their position, the attacker removed the underlying liquidity while leaving phantom liquidity recorded in the pool, which was then exploited through a subsequent swap to extract approximately $51K",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -485,16 +529,16 @@
    "addresses": []
   },
   {
-   "id": "H3188",
-   "name": "Biswap V3",
+   "id": "HBullpen",
+   "name": "Bullpen",
    "date": "2026-11-24",
-   "amount_usd": 51000,
+   "amount_usd": 2570000,
    "chains": [
-    "BSC"
+    "Solana"
    ],
-   "technique": "Incorrect Share Accounting",
-   "classification": "Token & Share Accounting",
-   "description": "An attacker exploited a liquidity accounting flaw in Biswap V3's burn() function on BSC. When both withdrawal components at the current price point evaluated to zero due to rounding, the function skipped decrementing active liquidity. By repeatedly burning their position, the attacker removed the underlying liquidity while leaving phantom liquidity recorded in the pool, which was then exploited through a subsequent swap to extract approximately $51K",
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "Bullpen disclosed unauthorized transfers affecting approximately 18\u201319 accounts created during its April\u2013June 2024 early beta. One affected user, Ansem, reported that his Solana wallet had been compromised, potentially through unauthorized access to his Bullpen profile, where its private key had been imported. Approximately $2.57M in assets was transferred or liquidated from the wallet and moved to Arbitrum through Relay. Bullpen disabled the affected test service while investigating the access vector and determining the full extent of user losses",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -529,16 +573,17 @@
    "addresses": []
   },
   {
-   "id": "H3702",
-   "name": "CyberConnect",
+   "id": "H3853",
+   "name": "Chainflip AMM",
    "date": "2026-11-21",
-   "amount_usd": 968000,
+   "amount_usd": 12600000,
    "chains": [
-    "Solana"
+    "Ethereum",
+    "Bitcoin"
    ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "An attacker used compromised LayerZero route-verifier signing authority to authorize fraudulent cross-chain messages, minting 5.213M unbacked CYBER on Solana. The tokens were subsequently burned and redeemed for CYBER held in the Ethereum bridge lockbox, with most proceeds sold for approximately 575 ETH. Cyber stopped the exploit and announced that its treasury would cover all unauthorized CYBER minting, while keeping the bridge paused for a security review",
+   "technique": "Key Leaked via Infrastructure",
+   "classification": "Frontend & Infrastructure",
+   "description": "On November 21, 2026, Chainflip experienced an exploit affecting its Bitcoin and Ethereum vaults. According to Chainflip's investigation, the incident involved a vulnerability in the ZeroMQ networking library used for validator communications, which enabled unauthorized access to validator processes and the extraction of vault signing-key shares. The compromised signing authority was subsequently used to withdraw assets valued at approximately $12.6 million from the vaults. Chainflip paused network operations, rotated signing keys, deployed a software update addressing the vulnerability, and initiated recovery and security-hardening measures",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -551,17 +596,16 @@
    "addresses": []
   },
   {
-   "id": "H3853",
-   "name": "Chainflip AMM",
+   "id": "H3702",
+   "name": "CyberConnect",
    "date": "2026-11-21",
-   "amount_usd": 12600000,
+   "amount_usd": 968000,
    "chains": [
-    "Ethereum",
-    "Bitcoin"
+    "Solana"
    ],
-   "technique": "Key Leaked via Infrastructure",
-   "classification": "Frontend & Infrastructure",
-   "description": "On November 21, 2026, Chainflip experienced an exploit affecting its Bitcoin and Ethereum vaults. According to Chainflip's investigation, the incident involved a vulnerability in the ZeroMQ networking library used for validator communications, which enabled unauthorized access to validator processes and the extraction of vault signing-key shares. The compromised signing authority was subsequently used to withdraw assets valued at approximately $12.6 million from the vaults. Chainflip paused network operations, rotated signing keys, deployed a software update addressing the vulnerability, and initiated recovery and security-hardening measures",
+   "technique": "Private Key Compromised",
+   "classification": "Key Compromise",
+   "description": "An attacker used compromised LayerZero route-verifier signing authority to authorize fraudulent cross-chain messages, minting 5.213M unbacked CYBER on Solana. The tokens were subsequently burned and redeemed for CYBER held in the Ethereum bridge lockbox, with most proceeds sold for approximately 575 ETH. Cyber stopped the exploit and announced that its treasury would cover all unauthorized CYBER minting, while keeping the bridge paused for a security review",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -618,6 +662,29 @@
    "addresses": []
   },
   {
+   "id": "H2439",
+   "name": "CALC",
+   "date": "2026-11-19",
+   "amount_usd": 26900,
+   "chains": [
+    "Ethereum",
+    "Hyperliquid L1"
+   ],
+   "technique": "Key Leaked via Infrastructure",
+   "classification": "Frontend & Infrastructure",
+   "description": "CALC reported that its operational treasury was almost entirely drained during the Web3Auth/Keplr social-login wallet compromise. A vulnerability in Web3Auth's legacy infrastructure exposed wallet signing credentials, enabling unauthorized withdrawals from affected accounts. CALC used a Keplr hot wallet to fund its off-chain infrastructure expenses and reported losing 99.9888% of its treasury, with only a small amount identified by the recovery operation",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
    "id": "HFluidkey",
    "name": "Fluidkey",
    "date": "2026-11-19",
@@ -633,29 +700,6 @@
    "technique": "Database Breach",
    "classification": "Frontend & Infrastructure",
    "description": "An attacker exploited two vulnerabilities in Fluidkey's self-hosted SigNoz logging infrastructure to access internal logs containing user session tokens. Using those tokens, the attacker created and approved fraudulent transfer requests and increased two-factor spending limits. When affected users unlocked their applications, the apps signed the prepared transfers, allowing approximately $1.6M to be stolen from 52 accounts across six chains. Users' private spending keys were not compromised",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H2439",
-   "name": "CALC",
-   "date": "2026-11-19",
-   "amount_usd": 26900,
-   "chains": [
-    "Ethereum",
-    "Hyperliquid L1"
-   ],
-   "technique": "Key Leaked via Infrastructure",
-   "classification": "Frontend & Infrastructure",
-   "description": "CALC reported that its operational treasury was almost entirely drained during the Web3Auth/Keplr social-login wallet compromise. A vulnerability in Web3Auth's legacy infrastructure exposed wallet signing credentials, enabling unauthorized withdrawals from affected accounts. CALC used a Keplr hot wallet to fund its off-chain infrastructure expenses and reported losing 99.9888% of its treasury, with only a small amount identified by the recovery operation",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -713,16 +757,16 @@
    "addresses": []
   },
   {
-   "id": "H9188",
-   "name": "RNT Lend",
+   "id": "H6205",
+   "name": "K3 Capital",
    "date": "2026-11-18",
-   "amount_usd": 954703,
+   "amount_usd": 3428800,
    "chains": [
-    "Polygon"
+    "Ethereum"
    ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "An attacker used a privileged Reental administrator account to upgrade RNT Lend's USDT0 and USDC aToken proxies to malicious implementations permitting unrestricted withdrawals. Two MEV bots exploited the upgraded contracts to drain approximately $454.8K in stablecoin reserves, while the administrator account extracted another $499.9K from Reental-associated wallets and Safes. Approximately $49.34M in property tokens was also transferred but subsequently reclaimed by Reental using its token manager",
+   "technique": "Missing Input Validation",
+   "classification": "Input Validation",
+   "description": "Attackers exploited missing input validation in K3 Capital's sBOLD vault swap function, which accepted caller-supplied 1inch swap calldata without verifying that the approved collateral was actually spent. By supplying fraudulent swap instructions, attackers increased the vault's share price, redeemed sBOLD for excess BOLD, and used leftover router approvals to reclaim their collateral. Repeated across 99 transactions, the exploit drained approximately $3.43M from the vault",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -735,16 +779,16 @@
    "addresses": []
   },
   {
-   "id": "H6205",
-   "name": "K3 Capital",
+   "id": "HLUKSO",
+   "name": "LUKSO",
    "date": "2026-11-18",
-   "amount_usd": 3428800,
+   "amount_usd": 496000,
    "chains": [
-    "Ethereum"
+    "LUKSO"
    ],
-   "technique": "Missing Input Validation",
-   "classification": "Input Validation",
-   "description": "Attackers exploited missing input validation in K3 Capital's sBOLD vault swap function, which accepted caller-supplied 1inch swap calldata without verifying that the approved collateral was actually spent. By supplying fraudulent swap instructions, attackers increased the vault's share price, redeemed sBOLD for excess BOLD, and used leftover router approvals to reclaim their collateral. Repeated across 99 transactions, the exploit drained approximately $3.43M from the vault",
+   "technique": "Improper Access Control",
+   "classification": "Access Control",
+   "description": "Between November 17 and 18, 2026, an attacker exploited a security vulnerability in the backend of LUKSO's email-based Universal Profile recovery service, gaining unauthorized control over approximately 300 user accounts. The attacker abused the recovery service's permissions to add a malicious controller key to affected profiles and withdraw approximately 1.4 million LYX. The stolen tokens were subsequently bridged to Ethereum and exchanged for approximately 50 ETH ($95,000). LUKSO disabled the compromised recovery service, confirmed that its blockchain and Universal Profile smart contracts were unaffected, and began developing a reimbursement solution for affected users",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -777,16 +821,16 @@
    "addresses": []
   },
   {
-   "id": "HLUKSO",
-   "name": "LUKSO",
+   "id": "H9188",
+   "name": "RNT Lend",
    "date": "2026-11-18",
-   "amount_usd": 496000,
+   "amount_usd": 954703,
    "chains": [
-    "LUKSO"
+    "Polygon"
    ],
-   "technique": "Improper Access Control",
-   "classification": "Access Control",
-   "description": "Between November 17 and 18, 2026, an attacker exploited a security vulnerability in the backend of LUKSO's email-based Universal Profile recovery service, gaining unauthorized control over approximately 300 user accounts. The attacker abused the recovery service's permissions to add a malicious controller key to affected profiles and withdraw approximately 1.4 million LYX. The stolen tokens were subsequently bridged to Ethereum and exchanged for approximately 50 ETH ($95,000). LUKSO disabled the compromised recovery service, confirmed that its blockchain and Universal Profile smart contracts were unaffected, and began developing a reimbursement solution for affected users",
+   "technique": "Private Key Compromised",
+   "classification": "Key Compromise",
+   "description": "An attacker used a privileged Reental administrator account to upgrade RNT Lend's USDT0 and USDC aToken proxies to malicious implementations permitting unrestricted withdrawals. Two MEV bots exploited the upgraded contracts to drain approximately $454.8K in stablecoin reserves, while the administrator account extracted another $499.9K from Reental-associated wallets and Safes. Approximately $49.34M in property tokens was also transferred but subsequently reclaimed by Reental using its token manager",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -831,50 +875,6 @@
    "technique": "Oracle Misconfiguration",
    "classification": "Oracle Manipulation",
    "description": "An attacker exploited incorrect prices supplied by Hegic's off-chain pricing module on November 17, 2026, to purchase mispriced ETH put options with a profit zone below $1,600. The malicious positions generated more than $1M in payouts from the operational pool, while some options remained active. Hegic suspended options trading, reported no smart-contract vulnerabilities, and committed to fully compensating affected Stake & Cover participants",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HLighter user Key Compromise",
-   "name": "Lighter user Key Compromise",
-   "date": "2026-11-16",
-   "amount_usd": 10393057,
-   "chains": [
-    "zkLighter"
-   ],
-   "technique": "API Key Compromised",
-   "classification": "Frontend & Infrastructure",
-   "description": "On November 16, 2026, an attacker obtained API private keys belonging to an external trading entity using Lighter after its custom signing implementation reused cryptographic nonces, allowing the keys to be recovered from publicly available signatures. Although Lighter's API keys could not directly withdraw to another wallet, its authorization design permitted transfers into public pools without a separate wallet signature. The attacker exploited this functionality by creating a public pool, acquiring shares through an attacker-controlled account, transferring the victim's funds into the pool, and redeeming those shares to withdraw approximately $10.39M USDC. Lighter stated that its protocol, smart contracts, infrastructure, and official SDKs were not compromised, but subsequently changed public-pool transfers to require wallet signatures and made API-key signatures non-public",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H5320",
-   "name": "MORE Markets",
-   "date": "2026-11-16",
-   "amount_usd": 308000,
-   "chains": [
-    "Flow"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On November 16, 2026, an attacker exploited MORE Markets on Flow EVM, draining approximately $308,000 in WFLOW from its lending reserve. The attacker used flash loans to establish e-mode positions involving ankrFLOW and WFLOW, then repeatedly self-liquidated those positions, leaving unbacked WFLOW debt in the protocol",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

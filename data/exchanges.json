@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:18:18.708007Z",
+ "generated": "2026-12-10T11:33:18.903753Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,13 +21,9 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 100,
+   "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": {
-    "usd": 99.95100359999999,
-    "text": "99.96 USDT in from 0x2f13d3\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x9d13068b541672cf6c1024d194aa9ece3416369b68d399376b0366dade1016ae"
-   },
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -65,14 +61,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 9217193,
-   "flow_out_usd": 2569959,
+   "flow_in_usd": 20758354,
+   "flow_out_usd": 37789361,
    "biggest": {
-    "usd": 4999335.0,
-    "text": "5.00M USDT in from 0xf28E79\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x18965ee4fd8c4652916ff1cf901bb972f0078e11c24519d9503eceed54f47502"
+    "usd": 7997861.852673489,
+    "text": "8.00M USDT out to 0x14681E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x9659417d39d9bc9f60c3550a0b43745931741fe5e73dc1bd7f13024805a28829"
    },
-   "alerts_24h": 0,
+   "alerts_24h": 2,
    "anomaly": false
   },
   {
@@ -90,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 11243,
-   "flow_out_usd": 81612,
+   "flow_in_usd": 542530,
+   "flow_out_usd": 234515,
    "biggest": {
-    "usd": 59977.86,
-    "text": "60,000 USDT0 out to 0x07527f\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x9bf1ce30ea183f6ebf38bee0d3ca73bae908ac58ffb0ddd7c267ec503cfd5f0e"
+    "usd": 464655.9275,
+    "text": "464,900 USDT0 in from ERC1967Proxy",
+    "tx": "https://optimism.blockscout.com/tx/0x083c24c2a4aae5dda482a2425e6d661ee0275b072d02f848bb5f2fe99a052dac"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,15 +125,15 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 236560,
-   "flow_out_usd": 279209,
+   "flow_in_usd": 516118,
+   "flow_out_usd": 49763,
    "biggest": {
-    "usd": 216600.0,
-    "text": "200,000 EURC out to 0x5F886C\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x399b8af4dbf4b1bf2868e6214f7ee303867e0ce35609d75764d0f877bc74ef3d"
+    "usd": 301672.014025096,
+    "text": "205 ETH in from 0xEDc700\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x9561b72172755ec1379f3765d4c710d113bf3a3555d98897e53c5d345e987663"
    },
-   "alerts_24h": 2,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Poloniex",
@@ -291,13 +287,9 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 10016756,
-   "flow_out_usd": 23922490,
-   "biggest": {
-    "usd": 3133573.35372,
-    "text": "2,082 ETH out to Gate.io",
-    "tx": "https://eth.blockscout.com/tx/0x816a2f6ed2636f448e81f7f90aed5e06bf5ac43ac5e96c05f996b95ddc943255"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
