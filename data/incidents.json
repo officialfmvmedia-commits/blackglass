@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:33:18.903753Z",
+ "generated": "2026-12-11T04:46:18.301377Z",
  "incidents": [
   {
    "id": "H3117",
@@ -71,13 +71,13 @@
    "id": "HMSTFinance",
    "name": "MSTFinance",
    "date": "2026-12-07",
-   "amount_usd": 2600000,
+   "amount_usd": 1185474,
    "chains": [
     "BSC"
    ],
-   "technique": "Swap Logic Flaw",
+   "technique": "Reward Logic Flaw",
    "classification": "Protocol Logic",
-   "description": "On December 7, 2026, MSTFinance experienced an exploit on BNB Chain involving its subscription mechanism and the MST/USDT liquidity pool on PancakeSwap. A flash-loan-funded transaction triggered the subscription process, altering the pool's token balances and reserves and enabling subsequent swaps at distorted prices. Security researchers initially estimated approximately $2.6 million in losses, although the final amount remains unconfirmed",
+   "description": "On December 7, 2026, MSTFinance, associated with Mobius, experienced an exploit involving its subscription rewards and the MST/USDT liquidity pool on BNB Chain. A flash-loan-funded transaction altered the pool's token reserves before triggering a subscription reward calculated using an earlier average price. The reward-replenishment process removed additional MST from the pool and updated its reserves, enabling subsequent swaps against the distorted liquidity balance. Security researchers estimated approximately $1.37 million in net pool outflows",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
