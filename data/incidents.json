@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-11T04:46:18.301377Z",
+ "generated": "2026-12-13T04:11:29.661781Z",
  "incidents": [
+  {
+   "id": "H6493",
+   "name": "Hylo Protocol",
+   "date": "2026-12-11",
+   "amount_usd": 5190000,
+   "chains": [
+    "Solana"
+   ],
+   "technique": "Spot Price Manipulation",
+   "classification": "Oracle Manipulation",
+   "description": "On December 11, 2026, Hylo experienced an exploit on Solana involving a discrepancy between the live hyloSOL exchange rate and the rate periodically stored by the protocol. The attacker manipulated the underlying staking pool's exchange rate by approximately 13%, then executed eleven flash-loan-funded selling rounds over about 12 seconds to exchange hyloSOL at inflated valuations. The resulting rebalancing losses caused approximately 9.86 million hyUSD to be burned from the Earn Pool, with Hylo estimating approximately $5.19 million in net attacker proceeds. The protocol activated its emergency pause mechanism and began tracing the funds with security firms.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H3117",
    "name": "Astroport",
@@ -144,6 +166,28 @@
    "technique": null,
    "classification": null,
    "description": "On December 6, 2026, IOTA EVM experienced a security incident involving cross-chain USDT transfers, with an estimated financial impact of approximately $300K. IOTA paused IOTA EVM and coordinated with bridge partners to suspend cross-chain messaging in both directions while investigating the issue. The team stated that user funds on IOTA L1 and IOTA EVM were unaffected. The underlying vulnerability, affected bridge route, and whether any funds were stolen remain unconfirmed",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H5035",
+   "name": "Aquarius Stellar",
+   "date": "2026-12-06",
+   "amount_usd": 119600,
+   "chains": [
+    "Stellar"
+   ],
+   "technique": "Missing Input Validation",
+   "classification": "Input Validation",
+   "description": "On December 6, 2026, six Aquarius pools containing Ultra Stellar yield tokens were exploited through a combination of missing swap input validation and incorrect token transfer handling. An oversized maximum payment in an exact-output swap was converted into a negative amount, which Ultra Token yield tokens accepted without transferring assets. Aquarius consequently treated the transactions as paid and released approximately $119,600 in pool assets. Ultra Stellar confirmed that all affected liquidity belonged to its own liquidity provider accounts, with no losses to other users or liquidity providers.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -831,50 +875,6 @@
    "technique": "Private Key Compromised",
    "classification": "Key Compromise",
    "description": "An attacker used a privileged Reental administrator account to upgrade RNT Lend's USDT0 and USDC aToken proxies to malicious implementations permitting unrestricted withdrawals. Two MEV bots exploited the upgraded contracts to drain approximately $454.8K in stablecoin reserves, while the administrator account extracted another $499.9K from Reental-associated wallets and Safes. Approximately $49.34M in property tokens was also transferred but subsequently reclaimed by Reental using its token manager",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HB18 TimeBank",
-   "name": "B18 TimeBank",
-   "date": "2026-11-17",
-   "amount_usd": 404540,
-   "chains": [
-    "Base"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On November 17, 2026, an attacker exploited B18 TimeBank's level-reward voucher redemption mechanism on Base, withdrawing approximately $404,540 in USDC from the protocol's settlement contract. The attacker redeemed signed reward vouchers to trigger the unauthorized withdrawal in a single identified transaction",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H128",
-   "name": "Hegic",
-   "date": "2026-11-17",
-   "amount_usd": 1000000,
-   "chains": [
-    "Arbitrum"
-   ],
-   "technique": "Oracle Misconfiguration",
-   "classification": "Oracle Manipulation",
-   "description": "An attacker exploited incorrect prices supplied by Hegic's off-chain pricing module on November 17, 2026, to purchase mispriced ETH put options with a profit zone below $1,600. The malicious positions generated more than $1M in payouts from the operational pool, while some options remained active. Hegic suspended options trading, reported no smart-contract vulnerabilities, and committed to fully compensating affected Stake & Cover participants",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
