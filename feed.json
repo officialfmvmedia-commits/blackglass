@@ -5,6 +5,40 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0xa9158c916b845efe8e7f15cb8a83b9ff6b54a53d0d8b6976065e4a67aa14a29d:5051516.1",
+   "url": "https://eth.blockscout.com/tx/0xa9158c916b845efe8e7f15cb8a83b9ff6b54a53d0d8b6976065e4a67aa14a29d",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $5.0M (5.05M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "content_text": "Bitfinex: Hot Wallet received $5.0M (5.05M USDT) from an unlabeled address 0x386F\u20267F03. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-14T08:08:35Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0x066b66a044523930db1de46db6f7c9e27aa8ab9c1a453df0b40c419c9e9c4124:8656634.8521",
+   "url": "https://eth.blockscout.com/tx/0x066b66a044523930db1de46db6f7c9e27aa8ab9c1a453df0b40c419c9e9c4124",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.7M (8.66M USDT) to an unlabeled address 0xea6D\u2026aE1c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.7M (8.66M USDT) to an unlabeled address 0xea6D\u2026aE1c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-14T05:31:35Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
    "id": "drop:ETH:0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec:2026-12-13T04",
    "url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
    "title": "[MONITORING] Bitfinex: Hot Wallet (ETH) balance down 56%: $21.1M \u2192 $9.29M between checks.",
@@ -2599,41 +2633,6 @@
     "status": "MONITORING",
     "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
     "risk": 40
-   }
-  },
-  {
-   "id": "ETH:0xaad76a4d2b5b9e53290555032c3b0211fffe7eecd1a62ca7c75444d938fdaf48:400000000.0",
-   "url": "https://eth.blockscout.com/tx/0xaad76a4d2b5b9e53290555032c3b0211fffe7eecd1a62ca7c75444d938fdaf48",
-   "title": "[MONITORING] Binance 28 sent $6.7M (400.00M WLFI) to an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 28 sent $6.7M (400.00M WLFI) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-28T07:40:35Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0xc20e954d6ccd91a5672f1f9c869d8a677c5773695b72490000d229da20b02e88:12671809.3845",
-   "url": "https://eth.blockscout.com/tx/0xc20e954d6ccd91a5672f1f9c869d8a677c5773695b72490000d229da20b02e88",
-   "title": "[SAFE] Gate.io 5 sent $12.6M (12.67M USD1) to Gate.io.",
-   "content_text": "Gate.io 5 sent $12.6M (12.67M USD1) to Gate.io. Status: SAFE. Counterparty is Gate.io (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-11-28T07:18:35Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Gate.io (same exchange). Internal transfer.",
-    "risk": 30
    }
   }
  ]

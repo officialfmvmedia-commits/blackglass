@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-13T19:31:34.408788Z",
+ "generated": "2026-12-14T08:49:30.833115Z",
  "alerts": [
+  {
+   "id": "ETH:0xa9158c916b845efe8e7f15cb8a83b9ff6b54a53d0d8b6976065e4a67aa14a29d:5051516.1",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-14T08:08:35Z",
+   "chain": "ETH",
+   "usd": 5049248,
+   "level": 20,
+   "message": "Bitfinex: Hot Wallet received $5.0M (5.05M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "counterparty_label": "an unlabeled address 0x386F\u20267F03",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xa9158c916b845efe8e7f15cb8a83b9ff6b54a53d0d8b6976065e4a67aa14a29d",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x066b66a044523930db1de46db6f7c9e27aa8ab9c1a453df0b40c419c9e9c4124:8656634.8521",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-14T05:31:35Z",
+   "chain": "ETH",
+   "usd": 8652748,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet sent $8.7M (8.66M USDT) to an unlabeled address 0xea6D\u2026aE1c.",
+   "counterparty_label": "an unlabeled address 0xea6D\u2026aE1c",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x066b66a044523930db1de46db6f7c9e27aa8ab9c1a453df0b40c419c9e9c4124",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
   {
    "id": "drop:ETH:0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec:2026-12-13T04",
    "type": "exchange",
