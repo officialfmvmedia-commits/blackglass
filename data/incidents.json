@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-14T08:49:30.833115Z",
+ "generated": "2026-12-15T06:29:06.810834Z",
  "incidents": [
+  {
+   "id": "Hchain#dymension",
+   "name": "Dymension",
+   "date": "2026-12-14",
+   "amount_usd": 379000,
+   "chains": [
+    "Dymension"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "On December 14, 2026, Dymension Hub experienced an exploit that resulted in unauthorized withdrawals of bridged assets from selected liquidity pools and Hub accounts. Approximately $379,000 in USDC, USDT and WETH was stolen. Dymension reported identifying the attack path and activating an eIBC circuit breaker to prevent further exploitation. The team confirmed that DYM tokens, staked assets and RollApp funds were unaffected, with a technical postmortem and remediation plan pending.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H9216",
+   "name": "Choice Exchange CLMM",
+   "date": "2026-12-13",
+   "amount_usd": 36800,
+   "chains": [
+    "Injective"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "On December 13, 2026, Choice Exchange experienced an exploit affecting 15 v1 concentrated-liquidity pools on Injective. An attacker exploited a vulnerability shared by the v1 CLMM pool contracts, withdrawing approximately $36,800 in assets over a 19-minute period. Choice advised liquidity providers to withdraw from all v1 CLMM pools while the vulnerability remained unresolved. The team reported that Choice v2 uses separate contracts and was unaffected, with no evidence of exploitation involving its standard v1 XYK pools.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H6493",
    "name": "Hylo Protocol",
@@ -833,48 +877,6 @@
    "technique": "Improper Access Control",
    "classification": "Access Control",
    "description": "Between November 17 and 18, 2026, an attacker exploited a security vulnerability in the backend of LUKSO's email-based Universal Profile recovery service, gaining unauthorized control over approximately 300 user accounts. The attacker abused the recovery service's permissions to add a malicious controller key to affected profiles and withdraw approximately 1.4 million LYX. The stolen tokens were subsequently bridged to Ethereum and exchanged for approximately 50 ETH ($95,000). LUKSO disabled the compromised recovery service, confirmed that its blockchain and Universal Profile smart contracts were unaffected, and began developing a reimbursement solution for affected users",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H4063",
-   "name": "Peapods Finance",
-   "date": "2026-11-18",
-   "amount_usd": null,
-   "chains": [],
-   "technique": "Deployer Key Compromised",
-   "classification": "Key Compromise",
-   "description": "Peapods Finance reported a suspected compromise of its deployer key, which was used to assign minting permissions on L2 PEAS contracts. The attacker minted unauthorized PEAS, bridged the tokens to Ethereum mainnet, and sold them into market liquidity. The team removed approximately 98\u201399% of L2 liquidity to limit further losses and warned users to withdraw LP and leveraged yield farming positions while investigating the compromise",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H9188",
-   "name": "RNT Lend",
-   "date": "2026-11-18",
-   "amount_usd": 954703,
-   "chains": [
-    "Polygon"
-   ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "An attacker used a privileged Reental administrator account to upgrade RNT Lend's USDT0 and USDC aToken proxies to malicious implementations permitting unrestricted withdrawals. Two MEV bots exploited the upgraded contracts to drain approximately $454.8K in stablecoin reserves, while the administrator account extracted another $499.9K from Reental-associated wallets and Safes. Approximately $49.34M in property tokens was also transferred but subsequently reclaimed by Reental using its token manager",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
