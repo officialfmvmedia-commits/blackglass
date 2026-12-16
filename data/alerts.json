@@ -1,6 +1,92 @@
 {
- "generated": "2026-12-16T02:44:18.196588Z",
+ "generated": "2026-12-16T14:14:02.464997Z",
  "alerts": [
+  {
+   "id": "ETH:0x3a42a11e8e7d9aa5309e4c36169468116c5ee0958996f7728cf572b21e1eeacc:57634547.5291",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-16T12:39:23Z",
+   "chain": "ETH",
+   "usd": 57580486,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet sent $57.6M (57.63M USDT) to Bitfinex 2.",
+   "counterparty_label": "Bitfinex 2",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x3a42a11e8e7d9aa5309e4c36169468116c5ee0958996f7728cf572b21e1eeacc",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Counterparty is Bitfinex 2 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xe153baabfb66063e13ce4d7f0092e519af9e00a6616202ce317cf3e738ef16fb:117000000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-16T12:38:47Z",
+   "chain": "ETH",
+   "usd": 116890254,
+   "level": 35,
+   "message": "Bitfinex: Hot Wallet received $116.9M (117.00M USDT) from an unlabeled address 0x1897\u2026754a.",
+   "counterparty_label": "an unlabeled address 0x1897\u2026754a",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xe153baabfb66063e13ce4d7f0092e519af9e00a6616202ce317cf3e738ef16fb",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x125b96936981f19a2e9bbd4453d624c21a41f92f062dc7338cd42cfc97a2ff03:8225100.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "KuCoin",
+   "time": "2026-12-16T01:39:11Z",
+   "chain": "ETH",
+   "usd": 8217385,
+   "level": 30,
+   "message": "KuCoin 15 sent $8.2M (8.23M USDT) to an unlabeled address 0x83C4\u2026627e.",
+   "counterparty_label": "an unlabeled address 0x83C4\u2026627e",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x125b96936981f19a2e9bbd4453d624c21a41f92f062dc7338cd42cfc97a2ff03",
+   "address": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "address_url": "https://eth.blockscout.com/address/0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "KuCoin",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
   {
    "id": "ETH:0x8f11a80571646e498179ca427e2c8e8d3faf3e4f10e61590644ceafdfeb8ce02:18953849.8521",
    "type": "exchange",

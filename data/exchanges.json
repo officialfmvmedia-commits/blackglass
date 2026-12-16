@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:44:18.196588Z",
+ "generated": "2026-12-16T14:14:02.464997Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,12 +21,12 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 11,
-   "flow_out_usd": 1114060,
+   "flow_in_usd": 90,
+   "flow_out_usd": 66407,
    "biggest": {
-    "usd": 1114060.0,
-    "text": "20.00M EDEN out to 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa1d1940843d306cf38b4a23be2718050b6d8b4f5ebca26d9a893046d96d90fab"
+    "usd": 66406.66188122399,
+    "text": "179,427 FRAX out to 0x690C3E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x8021a99cf6c1ea0c26fb53a8ccdfe69b3333e18525ed9582c90e1c9190dfa419"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -65,15 +65,15 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 73988178,
-   "flow_out_usd": 23534654,
+   "flow_in_usd": 123762901,
+   "flow_out_usd": 70984757,
    "biggest": {
-    "usd": 39958040.0,
-    "text": "40.00M USDT in from 0x575428\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x4680a2d88d952b618c26afe514ab00491c1022cec02d0128ac0a0cf344a8b871"
+    "usd": 116890254.0,
+    "text": "117.00M USDT in from 0x189736\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xe153baabfb66063e13ce4d7f0092e519af9e00a6616202ce317cf3e738ef16fb"
    },
-   "alerts_24h": 6,
-   "anomaly": true
+   "alerts_24h": 5,
+   "anomaly": false
   },
   {
    "entity": "KuCoin",
@@ -90,14 +90,14 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 117552,
-   "flow_out_usd": 185253,
+   "flow_in_usd": 16713399,
+   "flow_out_usd": 16490858,
    "biggest": {
-    "usd": 80809.87753557108,
-    "text": "80,910 USDT0 out to ERC1967Proxy",
-    "tx": "https://optimism.blockscout.com/tx/0x99e8c75873b76cb0ba40e1e929aa85eb3d3b76b119caf69a89358e22edb8616b"
+    "usd": 8217384.8562,
+    "text": "8.23M USDT out to 0x83C413\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x125b96936981f19a2e9bbd4453d624c21a41f92f062dc7338cd42cfc97a2ff03"
    },
-   "alerts_24h": 0,
+   "alerts_24h": 1,
    "anomaly": false
   },
   {
@@ -129,12 +129,12 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 80839,
-   "flow_out_usd": 28643,
+   "flow_in_usd": 14152,
+   "flow_out_usd": 589402,
    "biggest": {
-    "usd": 72625.22403028,
-    "text": "4.88M FORT in from 0xA88eC1\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa84a98687b23b56c3335013e0cc2cfa168dd1d3cc5deca789291a67b46298534"
+    "usd": 250000.0,
+    "text": "250,000 PYUSD out to 0x9a1aD5\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x68b75d4c170753ed627b347fe20b64b4db419376fc456b556cc5c4d13698da60"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -294,8 +294,8 @@
    "flow_in_usd": 0,
    "flow_out_usd": 0,
    "biggest": null,
-   "alerts_24h": 1,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Bittrex",

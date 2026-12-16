@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-16T02:44:18.196588Z",
+ "generated": "2026-12-16T14:14:02.464997Z",
  "incidents": [
+  {
+   "id": "H239",
+   "name": "PoolTogether V3",
+   "date": "2026-12-15",
+   "amount_usd": 157000,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Improper Access Control",
+   "classification": "Access Control",
+   "description": "On December 15, 2026, legacy PoolTogether v2 Pod contracts on Ethereum were exploited through an access-control failure involving an EIP-7702 authorization associated with an old deployer account. The authorization delegated the account to Multicall3, enabling unauthorized callers to exercise its remaining ProxyAdmin privileges and upgrade the Pod implementations. The modified contracts then used historical USDC and DAI allowances to transfer assets from users' wallets, with Revoke.cash reporting approximately $157,000 stolen from 478 wallets. The incident affected legacy Pod contracts rather than the current PoolTogether prize-pool implementation.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "Hchain#dymension",
    "name": "Dymension",
@@ -849,33 +871,6 @@
    "technique": "Key Leaked via Infrastructure",
    "classification": "Frontend & Infrastructure",
    "description": "CALC reported that its operational treasury was almost entirely drained during the Web3Auth/Keplr social-login wallet compromise. A vulnerability in Web3Auth's legacy infrastructure exposed wallet signing credentials, enabling unauthorized withdrawals from affected accounts. CALC used a Keplr hot wallet to fund its off-chain infrastructure expenses and reported losing 99.9888% of its treasury, with only a small amount identified by the recovery operation",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HFluidkey",
-   "name": "Fluidkey",
-   "date": "2026-11-19",
-   "amount_usd": 1600000,
-   "chains": [
-    "Ethereum",
-    "Base",
-    "Binance",
-    "Polygon",
-    "Optimism",
-    "Arbitrum"
-   ],
-   "technique": "Database Breach",
-   "classification": "Frontend & Infrastructure",
-   "description": "An attacker exploited two vulnerabilities in Fluidkey's self-hosted SigNoz logging infrastructure to access internal logs containing user session tokens. Using those tokens, the attacker created and approved fraudulent transfer requests and increased two-factor spending limits. When affected users unlocked their applications, the apps signed the prepared transfers, allowing approximately $1.6M to be stolen from 52 accounts across six chains. Users' private spending keys were not compromised",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

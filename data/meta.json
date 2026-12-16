@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T02:44:18.196588Z",
+ "generated": "2026-12-16T14:14:02.464997Z",
  "threat": 61,
  "counts": {
   "addresses": 221,
   "clusters": 16,
-  "alerts": 2326,
+  "alerts": 2329,
   "candidates": 1315,
-  "alerts_30d": 347,
+  "alerts_30d": 345,
   "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 752,
+   "exchange": 755,
    "lazarus": 1552,
    "hack": 22
   },
@@ -17,7 +17,7 @@
   "exchanges": 19,
   "incidents": 40,
   "new_this_run": 3,
-  "flagged_hack_addresses": 49422
+  "flagged_hack_addresses": 51496
  },
  "sources": [
   {
@@ -110,13 +110,13 @@
    "name": "DefiLlama hacks API",
    "url": "https://api.llama.fi/hacks",
    "ok": true,
-   "count": 1411
+   "count": 1412
   },
   {
    "name": "Elliptic Binance-hack blocklist (CSV)",
    "url": "https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv",
    "ok": true,
-   "count": 49422
+   "count": 51496
   },
   {
    "name": "DefiLlama coin prices",
