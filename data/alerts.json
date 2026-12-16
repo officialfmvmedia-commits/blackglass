@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-16T14:14:02.464997Z",
+ "generated": "2026-12-16T22:25:01.403458Z",
  "alerts": [
+  {
+   "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-12-16T22",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-16T22:25:01.403458Z",
+   "chain": "ETH",
+   "usd": 22686787,
+   "level": 70,
+   "message": "Coinbase 10 (ETH) balance down 87%: $26.0M \u2192 $3.30M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
   {
    "id": "ETH:0x3a42a11e8e7d9aa5309e4c36169468116c5ee0958996f7728cf572b21e1eeacc:57634547.5291",
    "type": "exchange",

@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-16T14:14:02.464997Z",
+ "generated": "2026-12-16T22:25:01.403458Z",
  "incidents": [
+  {
+   "id": "HInitia",
+   "name": "Initia",
+   "date": "2026-12-16",
+   "amount_usd": 3500000,
+   "chains": [
+    "Initia"
+   ],
+   "technique": "Caller Impersonation",
+   "classification": "Access Control",
+   "description": "On December 16, 2026, Initia experienced an exploit involving a vulnerability in its MoveVM that allowed unauthorized transactions to impersonate arbitrary on-chain addresses. The attacker used this capability to withdraw approximately 3.5 million USDC and impersonate the governance address to remove outbound transfer limits on the affected USDC route. The assets were subsequently transferred to Ethereum and converted into DAI. Initia halted its L1 and several rollups while coordinating an investigation with validators, security teams and exchanges.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H239",
    "name": "PoolTogether V3",
@@ -12,6 +34,28 @@
    "technique": "Improper Access Control",
    "classification": "Access Control",
    "description": "On December 15, 2026, legacy PoolTogether v2 Pod contracts on Ethereum were exploited through an access-control failure involving an EIP-7702 authorization associated with an old deployer account. The authorization delegated the account to Multicall3, enabling unauthorized callers to exercise its remaining ProxyAdmin privileges and upgrade the Pod implementations. The modified contracts then used historical USDC and DAI allowances to transfer assets from users' wallets, with Revoke.cash reporting approximately $157,000 stolen from 478 wallets. The incident affected legacy Pod contracts rather than the current PoolTogether prize-pool implementation.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HYYDS",
+   "name": "YYDS",
+   "date": "2026-12-15",
+   "amount_usd": 69121.66,
+   "chains": [
+    "BSC"
+   ],
+   "technique": "Spot Price Manipulation",
+   "classification": "Oracle Manipulation",
+   "description": "On December 15, 2026, a trading proxy associated with the YYDS token on BNB Chain was exploited through manipulation of the YYDS/USDT spot price. The proxy executed opposing trades using assets held by an authorized Gnosis Safe, with trade amounts calculated from the liquidity pool's current reserves without an independent reference-price check. Using a flash loan, the attacker repeatedly traded through the proxy, altered the pool price through direct swaps, and subsequently executed additional proxy trades at distorted valuations. The transaction resulted in approximately $69,100 in extracted USDT.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -826,51 +870,6 @@
    "technique": "Unknown",
    "classification": "Frontend & Infrastructure",
    "description": "An attacker compromised an internal service operated by Krystal and modified automated orders to redirect execution through a malicious contract. The unauthorized transactions drained approximately $310K from affected automated positions on Ethereum. Krystal reported that the vulnerability has been fixed, that its Vaults and other products were unaffected, and that impacted users will be fully compensated",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HWagyu (XMR1)",
-   "name": "Wagyu (XMR1)",
-   "date": "2026-11-20",
-   "amount_usd": 13510000,
-   "chains": [
-    "Hyperliquid L1"
-   ],
-   "technique": "Key Leaked via Infrastructure",
-   "classification": "Frontend & Infrastructure",
-   "description": "An attacker reportedly obtained Wagyu's XMR1 deployer signing key through a breach of third-party hosting infrastructure that retained files from a previously deleted server. The attacker transferred 5.2M XMR1 from the deployer account to a newly created wallet and sold approximately 369,623 tokens into Hyperliquid's spot order book for $13.51M USDC, causing XMR1 to lose approximately 99.8% of its market value. The proceeds were converted into ETH and transferred across Arbitrum and Ethereum",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H2439",
-   "name": "CALC",
-   "date": "2026-11-19",
-   "amount_usd": 26900,
-   "chains": [
-    "Ethereum",
-    "Hyperliquid L1"
-   ],
-   "technique": "Key Leaked via Infrastructure",
-   "classification": "Frontend & Infrastructure",
-   "description": "CALC reported that its operational treasury was almost entirely drained during the Web3Auth/Keplr social-login wallet compromise. A vulnerability in Web3Auth's legacy infrastructure exposed wallet signing credentials, enabling unauthorized withdrawals from affected accounts. CALC used a Keplr hot wallet to fund its off-chain infrastructure expenses and reported losing 99.9888% of its treasury, with only a small amount identified by the recovery operation",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
