@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:38:42.511306Z",
+ "generated": "2026-12-17T23:54:54.518998Z",
  "incidents": [
   {
    "id": "HCosmicSignatureGame",
@@ -34,6 +34,28 @@
    "technique": null,
    "classification": null,
    "description": "On December 17, 2026, Telos disclosed a security incident affecting its EVM environment. Block producers temporarily suspended certain EVM-related services and liquidity provision while security patches and remediation measures were prepared. Block production continued normally and Telos Zero services remained operational. The underlying cause, extent of the incident and any financial losses have not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H970",
+   "name": "Drift Trade",
+   "date": "2026-12-17",
+   "amount_usd": 540096,
+   "chains": [
+    "Solana"
+   ],
+   "technique": "Withdrawal Logic Flaw",
+   "classification": "Protocol Logic",
+   "description": "In December 2026, Drift's discontinued v1 program on Solana was exploited through a flaw in its legacy refund mechanism. The program reportedly allowed a refund to be withdrawn without clearing the associated account balance, enabling repeated claims against the same entitlement. Approximately 540,096 USDC was withdrawn from reserves designated for unclaimed refunds owed to former Drift v1 users, leaving around 162 USDC. The affected program had remained deployed after Drift v1 ceased operations in May 2022.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -847,28 +869,6 @@
    "technique": "Unknown",
    "classification": "Protocol Logic",
    "description": "Bullpen disclosed unauthorized transfers affecting approximately 18\u201319 accounts created during its April\u2013June 2024 early beta. One affected user, Ansem, reported that his Solana wallet had been compromised, potentially through unauthorized access to his Bullpen profile, where its private key had been imported. Approximately $2.57M in assets was transferred or liquidated from the wallet and moved to Arbitrum through Relay. Bullpen disabled the affected test service while investigating the access vector and determining the full extent of user losses",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H4585",
-   "name": "Endurance Bridge",
-   "date": "2026-11-22",
-   "amount_usd": 1040000,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Unbacked Cross-Chain Mint",
-   "classification": "Bridge & Cross-Chain",
-   "description": "An attacker exploited privileged minting authority associated with Fusionist's Endurance Bridge to create unbacked ACE tokens on BSC. The attacker sold the unauthorized tokens through decentralized exchanges, extracting approximately $1.04M in stablecoins across dozens of transactions. The origin of the unauthorized minting authority remains unknown, and Fusionist advised users to suspend ACE transfers, trading and bridging on BSC while investigating",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
