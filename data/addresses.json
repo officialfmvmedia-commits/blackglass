@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:11:37.831091Z",
+ "generated": "2026-12-20T02:19:54.783323Z",
  "addresses": [
   {
    "address": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
@@ -885,7 +885,8 @@
      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44718"
     }
    ],
-   "fetch_error": "HTTP Error 500: Internal Server Error",
+   "balance": 0.0,
+   "tags": [],
    "cluster": "C007"
   },
   {

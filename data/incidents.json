@@ -1,6 +1,138 @@
 {
- "generated": "2026-12-18T11:11:37.959753Z",
+ "generated": "2026-12-20T02:19:54.979533Z",
  "incidents": [
+  {
+   "id": "H4198",
+   "name": "EVAA Protocol",
+   "date": "2026-12-19",
+   "amount_usd": 1171793,
+   "chains": [
+    "TON"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "EVAA Protocol reported a security incident involving approximately 796,299 USDT and 494,071 GRAM (formerly TON). The protocol was temporarily frozen while the team investigated the root cause and assessed the full extent of the losses.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H8039",
+   "name": "Panoptic V2",
+   "date": "2026-12-19",
+   "amount_usd": 404500,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Incorrect Fee Accounting",
+   "classification": "Token & Share Accounting",
+   "description": "Panoptic V2 was exploited through a discrepancy between estimated and collected trading fees in its options settlement mechanism. According to SlowMist, the inconsistent fee accounting resulted in an arithmetic underflow that inflated the collateral attributed to short option premiums, allowing the attacker to bypass solvency checks and withdraw assets from the protocol's vaults. Panoptic paused its V2 markets and temporarily disabled its trading interface following the incident.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HAuric Network",
+   "name": "Auric Network",
+   "date": "2026-12-18",
+   "amount_usd": null,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Improper Access Control",
+   "classification": "Access Control",
+   "description": "On December 18, 2026, Auric Network's AUSC token contract on Ethereum was exploited through an initialization vulnerability. The attacker repeatedly triggered rebases until the token's scaling factor reached zero, allowing the contract to be reinitialized and its governance authority reassigned. The attacker then modified the total supply and scaling factor to increase their effective token holdings before extracting AUSC from a liquidity pool and withdrawing WETH through liquidity operations. SlowMist reported approximately 26.2 million AUSC and 1.464 WETH involved in the exploit.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HstBNB",
+   "name": "stBNB",
+   "date": "2026-12-18",
+   "amount_usd": 43166,
+   "chains": [
+    "BSC"
+   ],
+   "technique": "Unbacked Mint",
+   "classification": "Token & Share Accounting",
+   "description": "The stBNB contract allowed its token supply and liquidity pool balance to be adjusted based on the pool's WBNB reserves without independently verifying backing. An attacker used a flash loan to inflate the reserves, trigger the minting of unbacked stBNB, and extract WBNB from the liquidity pool through the withdrawal function.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H6809",
+   "name": "TokenWorks",
+   "date": "2026-12-18",
+   "amount_usd": null,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Arbitrary External Call",
+   "classification": "Access Control",
+   "description": "On December 18, 2026, TokenWorks' FwogStrategy was exploited through the same arbitrary external call vulnerability in the buyTargetNFT() function used against its NFTStrategy contracts on December 5, 2026. Previously authorized Seaport orders allowed the attacker to bypass existing transfer restrictions and sell the strategy's NFT inventory. Approximately 335-336 Fwog NFTs were taken, five of which were sold before the remaining NFTs were permanently frozen in the attacker's wallet. The strategy was subsequently discontinued.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H9705",
+   "name": "Gala Bridge",
+   "date": "2026-12-18",
+   "amount_usd": 4630000,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Gala Games' cross-chain bridge on Ethereum was exploited, resulting in the unauthorized minting of 3.5 billion GALA and the extraction of approximately $1.82 million in other assets held by the bridge. PeckShield reported that exploit-associated wallets subsequently deposited 2,974 ETH into Tornado Cash. The bridge was paused following the incident. The underlying vulnerability remains unconfirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "HCosmicSignatureGame",
    "name": "CosmicSignatureGame",
@@ -56,6 +188,50 @@
    "technique": "Withdrawal Logic Flaw",
    "classification": "Protocol Logic",
    "description": "In December 2026, Drift's discontinued v1 program on Solana was exploited through a flaw in its legacy refund mechanism. The program reportedly allowed a refund to be withdrawn without clearing the associated account balance, enabling repeated claims against the same entitlement. Approximately 540,096 USDC was withdrawn from reserves designated for unclaimed refunds owed to former Drift v1 users, leaving around 162 USDC. The affected program had remained deployed after Drift v1 ceased operations in May 2022.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H7889",
+   "name": "Flex",
+   "date": "2026-12-17",
+   "amount_usd": 1180.53,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Missing Input Validation",
+   "classification": "Input Validation",
+   "description": "A missing validation check in Flex's exit router allowed an MEV bot to bypass the curator vault's liquidity buffer and trigger collateral redemptions in the ysyBOLD/USDC lending market. The redeemed collateral was sold above its capped oracle valuation, resulting in losses across 13 borrowing positions. Lenders were unaffected.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HBFZ",
+   "name": "BFZ",
+   "date": "2026-12-17",
+   "amount_usd": 127300,
+   "chains": [
+    "BSC"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "The BFZ (Blooming Future Zenith) token on BNB Chain was exploited in two reported attack transactions involving liquidity pools, resulting in approximately $127,300 in losses. Security monitoring identified flash loan activity associated with the exploit, although the underlying contract vulnerability remains unconfirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -693,182 +869,6 @@
    "technique": "Unknown",
    "classification": "Protocol Logic",
    "description": "Permapod reported an exploit affecting its lending protocol on ZIGChain on November 30, 2026. ZIG Finance subsequently halted block production on ZIGChain to contain the incident while investigating its cause and financial impact. The vulnerability, affected contracts, stolen assets, and realized losses remain undisclosed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HEYEONTHESKY (EOS)",
-   "name": "EYEONTHESKY (EOS)",
-   "date": "2026-11-29",
-   "amount_usd": 68700,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Arithmetic Error",
-   "classification": "Token & Share Accounting",
-   "description": "An attacker exploited an arithmetic error in EYEONTHESKY's reflection-token burn function, which deducted raw token amounts from reflection-scaled balances and total supply without correctly adjusting the reflection supply. By manipulating the token's balance calculations and synchronizing the PancakeSwap pool's reserves, the attacker created an artificial increase in the pool's reported EOS balance without transferring additional tokens. The pool's swap function treated this increase as legitimate input, allowing approximately 124.7 WBNB ($68.7K) to be withdrawn",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HPOTS Money",
-   "name": "POTS Money",
-   "date": "2026-11-29",
-   "amount_usd": 5724519,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "An attacker used POTS Money's privileged governance account to exploit its IBS stabilization system on BSC, minting approximately 101 billion IBS tokens and selling them into the IBS/USDT PancakeSwap pool. Two mint-and-sell transactions drained approximately $5.72M in USDT, leaving the pool almost entirely depleted. The governance account's signing authority may have been compromised, but whether the activity resulted from stolen credentials or malicious use of legitimate privileges remains unconfirmed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HAtoshi Bridge",
-   "name": "Atoshi Bridge",
-   "date": "2026-11-27",
-   "amount_usd": 60300,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Deployer Key Compromised",
-   "classification": "Key Compromise",
-   "description": "An attacker reportedly compromised Atoshi's deployer signing key and used its upgrade authority to replace the Ethereum bridge router proxy's implementation with a malicious contract. The replacement implementation transferred approximately 201.05M ATOS from the bridge to an attacker-controlled wallet, which sold the tokens through KyberSwap for approximately $60.3K in stablecoins. The original method of obtaining control over the deployer account remains unconfirmed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H8273",
-   "name": "DiversiFi",
-   "date": "2026-11-27",
-   "amount_usd": 353000,
-   "chains": [
-    "Solana"
-   ],
-   "technique": "Supply Chain Attack",
-   "classification": "Frontend & Infrastructure",
-   "description": "An attacker exploited an outdated third-party dependency to gain unauthorized access to DiversiFi's off-chain price-update infrastructure. The compromise enabled unauthorized activity that drained approximately $353K from Solana portfolio vaults between 03:41 and 07:46 UTC on November 27. The stolen proceeds were bridged and converted into ETH, with 191 ETH subsequently deposited into Tornado Cash. DiversiFi fixed the infrastructure vulnerability, paused the protocol, and offered the attacker a 40% bounty in exchange for returning the remaining funds. On December 2, DiversiFi refilled 14 of the 15 affected vaults from its treasury, so every share is backed by the same tokens it held before the incident. The 15th vault was retired, and its holders can claim through a DiversiFi-funded claims process live since December 10",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H693",
-   "name": "Superfluid",
-   "date": "2026-11-26",
-   "amount_usd": 950000,
-   "chains": [
-    "Optimism"
-   ],
-   "technique": "Impersonation Scam",
-   "classification": "Social Engineering",
-   "description": "An attacker used social engineering through a GitHub issue to obtain Superfluid's approval for registering a malicious Super App factory on Optimism on November 20, 2026. The attacker subsequently registered malicious applications that exploited weaknesses in protocol callback and balance validation, draining reserves backing nine Super Tokens starting November 26, with additional withdrawals on December 3\u20134. Approximately $950K was lost through reserve withdrawals and sales of unbacked tokens. Superfluid revoked the factory's registration permissions on December 4 and announced plans to strengthen callback balance checks and address affected token balances",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HSVT",
-   "name": "SVT",
-   "date": "2026-11-26",
-   "amount_usd": 56800,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Swap Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "An attacker exploited SVT's deflationary token logic, which burned tokens directly from its PancakeSwap liquidity pool on sells and synchronized the reduced reserves. By routing transfers through PancakeSwap's router to bypass buy restrictions, the attacker repeatedly triggered the burn mechanism across 185 iterations, reducing the pool's SVT reserves while preserving its WBNB reserves. The resulting price distortion allowed the attacker to sell accumulated SVT and extract approximately 102.44 WBNB ($56.8K)",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H3188",
-   "name": "Biswap V3",
-   "date": "2026-11-24",
-   "amount_usd": 51000,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Incorrect Share Accounting",
-   "classification": "Token & Share Accounting",
-   "description": "An attacker exploited a liquidity accounting flaw in Biswap V3's burn() function on BSC. When both withdrawal components at the current price point evaluated to zero due to rounding, the function skipped decrementing active liquidity. By repeatedly burning their position, the attacker removed the underlying liquidity while leaving phantom liquidity recorded in the pool, which was then exploited through a subsequent swap to extract approximately $51K",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HBullpen",
-   "name": "Bullpen",
-   "date": "2026-11-24",
-   "amount_usd": 2570000,
-   "chains": [
-    "Solana"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "Bullpen disclosed unauthorized transfers affecting approximately 18\u201319 accounts created during its April\u2013June 2024 early beta. One affected user, Ansem, reported that his Solana wallet had been compromised, potentially through unauthorized access to his Bullpen profile, where its private key had been imported. Approximately $2.57M in assets was transferred or liquidated from the wallet and moved to Arbitrum through Relay. Bullpen disabled the affected test service while investigating the access vector and determining the full extent of user losses",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

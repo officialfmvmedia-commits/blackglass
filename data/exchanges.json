@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:11:37.959753Z",
+ "generated": "2026-12-20T02:19:54.979533Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,10 +21,14 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
-   "alerts_24h": 0,
+   "flow_in_usd": 441248042,
+   "flow_out_usd": 86420303,
+   "biggest": {
+    "usd": 88469088.2633317,
+    "text": "88.52M USDT in from 0x690C3E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xaa7f088df28ee27c6391fdd360aa40b41e9fc5cb50b8fd62bdb04957bd3b83da"
+   },
+   "alerts_24h": 3,
    "anomaly": false
   },
   {
@@ -61,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 14283767,
-   "flow_out_usd": 6871792,
+   "flow_in_usd": 1188053,
+   "flow_out_usd": 22210472,
    "biggest": {
-    "usd": 6638690.602412189,
-    "text": "6.65M USDT in from 0x386F6B\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xc720202ce6e57d993bc15b9157fdb57f00244e1b6592b416fba48c4839768a67"
+    "usd": 7995333.853352225,
+    "text": "8.00M USDT out to 0x14681E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x85303149efd72b38e393d9ef0d5650f06f1b3d6e08b87d43788462247e76c9f1"
    },
-   "alerts_24h": 9,
+   "alerts_24h": 2,
    "anomaly": false
   },
   {
@@ -86,15 +90,15 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 125,
-   "flow_out_usd": 3264,
+   "flow_in_usd": 29118,
+   "flow_out_usd": 52941,
    "biggest": {
-    "usd": 2265.874128242718,
-    "text": "2,267 USDC out to 0xcA0503\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x693cfa35aebad57f323aa14ee69ce21d5b25a4c403ddc947d4577cb3851a40de"
+    "usd": 24980.100756,
+    "text": "24,999 USDT0 out to BeaconProxy",
+    "tx": "https://optimism.blockscout.com/tx/0x1325c07e331800295e90e859ae88a050804d9fa70ce77d17f30f304da6386afd"
    },
-   "alerts_24h": 2,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "OKX",
@@ -108,13 +112,9 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 17473,
-   "flow_out_usd": 17473,
-   "biggest": {
-    "usd": 17472.636422294927,
-    "text": "17,490 USDT out to 0x559432\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x600987c6e8b959cf16152aa4a2a4c82169dacc0f2e49dc56a06e2f0e3e5a2801"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -129,15 +129,15 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 34430993,
-   "flow_out_usd": 13311,
+   "flow_in_usd": 307862,
+   "flow_out_usd": 8309,
    "biggest": {
-    "usd": 24128775.967736576,
-    "text": "24.14M USDC in from 0x5435BC\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x99e7df27db2a67082f8f7eb23ac02bcd90df038d6afd9f40055b6d7df901f83c"
+    "usd": 155411.0011771831,
+    "text": "100 ETH in from 0x00C8E5\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x617d9075e3d6385cce0791be9bf2fc541c7f8af58920d49d6b899d23b4a70b83"
    },
-   "alerts_24h": 5,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Poloniex",
@@ -257,9 +257,13 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 1785512,
+   "flow_out_usd": 6744,
+   "biggest": {
+    "usd": 1499125.5,
+    "text": "1.50M USDT in from 0xd1f6a0\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x92ae341ca02b3ea54cfb8ecfd8de3526937bed9c039a014aae8bffa4c1e64ebe"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -358,9 +362,13 @@
     "unspecified": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 140,
+   "flow_out_usd": 172086,
+   "biggest": {
+    "usd": 149912.55,
+    "text": "150,000 USDT out to 0x8f8A3f\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xcb99589900888930626751215f257b957cf6bfede3b80e48b42f48ea0563f58f"
+   },
    "alerts_24h": 0,
    "anomaly": false
   }
