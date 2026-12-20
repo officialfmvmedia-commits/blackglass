@@ -5,6 +5,24 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0x68cc40e7c66ab529eea0ad40e142b2133c0cf916a545a207205666f5ae568eab:19110763.2",
+   "url": "https://eth.blockscout.com/tx/0x68cc40e7c66ab529eea0ad40e142b2133c0cf916a545a207205666f5ae568eab",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $19.1M (19.11M USDT) from an unlabeled address 0x8Bb5\u20261105.",
+   "content_text": "Bitfinex: Hot Wallet received $19.1M (19.11M USDT) from an unlabeled address 0x8Bb5\u20261105. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-20T22:13:35Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 30
+   }
+  },
+  {
    "id": "drop:ETH:0x0d0707963952f2fba59dd06f2b425ace40b492fe:2026-12-20T19",
    "url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "title": "[MONITORING] Gate.io (ETH) balance down 79%: $7.98M \u2192 $1.64M between checks.",
@@ -2614,24 +2632,6 @@
    "title": "[SAFE] Binance 8 received $192.8M (23.23M LINK) from Binance 28.",
    "content_text": "Binance 8 received $192.8M (23.23M LINK) from Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
    "date_published": "2026-12-04T06:59:47Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 35
-   }
-  },
-  {
-   "id": "ETH:0x54c592fdc26cb0859bd573a54eed05ae39026616f330d0f55c1ed488571ab7c5:67533.499",
-   "url": "https://eth.blockscout.com/tx/0x54c592fdc26cb0859bd573a54eed05ae39026616f330d0f55c1ed488571ab7c5",
-   "title": "[SAFE] Binance 8 received $253.8M (67,533 PAXG) from Binance 28.",
-   "content_text": "Binance 8 received $253.8M (67,533 PAXG) from Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-04T06:58:35Z",
    "tags": [
     "exchange",
     "SAFE",
