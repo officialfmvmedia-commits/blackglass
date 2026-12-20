@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-20T15:11:58.634500Z",
+ "generated": "2026-12-20T19:33:07.271869Z",
  "alerts": [
+  {
+   "id": "drop:ETH:0x0d0707963952f2fba59dd06f2b425ace40b492fe:2026-12-20T19",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Gate",
+   "time": "2026-12-20T19:33:07.271869Z",
+   "chain": "ETH",
+   "usd": 6336447,
+   "level": 70,
+   "message": "Gate.io (ETH) balance down 79%: $7.98M \u2192 $1.64M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "address_url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Gate",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
+  {
+   "id": "ETH:0x3ad09e84687cec1f7b072ca7ff9f7b3f67c076c565c3938d4e0c0754a7e00402:19110663.2",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-20T16:30:11Z",
+   "chain": "ETH",
+   "usd": 19101165,
+   "level": 40,
+   "message": "Bitfinex: Hot Wallet sent $19.1M (19.11M USDT) to an unlabeled address 0xf04f\u2026C21c.",
+   "counterparty_label": "an unlabeled address 0xf04f\u2026C21c",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x3ad09e84687cec1f7b072ca7ff9f7b3f67c076c565c3938d4e0c0754a7e00402",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
   {
    "id": "ETH:0x5eb8f849410ea289a4b8d386694d2f7d534badd21ee4b2965ab5befff1dcbbdf:12042332.02",
    "type": "exchange",
