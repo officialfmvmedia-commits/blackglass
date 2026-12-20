@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T08:42:38.169988Z",
+ "generated": "2026-12-20T15:11:58.634500Z",
  "threat": 62,
  "counts": {
   "addresses": 221,
   "clusters": 16,
-  "alerts": 2377,
+  "alerts": 2381,
   "candidates": 1315,
-  "alerts_30d": 326,
+  "alerts_30d": 329,
   "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 803,
+   "exchange": 807,
    "lazarus": 1552,
    "hack": 22
   },
@@ -128,7 +128,7 @@
    "name": "Blockscout Ethereum (exchange + incident polling)",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 70
+   "count": 59
   },
   {
    "name": "Blockscout Optimism (exchange polling)",
