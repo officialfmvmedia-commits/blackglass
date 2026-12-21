@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:48:09.822459Z",
+ "generated": "2026-12-21T01:57:23.953963Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -61,12 +61,12 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 20820049,
-   "flow_out_usd": 1668889,
+   "flow_in_usd": 3187188,
+   "flow_out_usd": 4159519,
    "biggest": {
-    "usd": 19102182.4673232,
-    "text": "19.11M USDT in from 0x8Bb571\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x68cc40e7c66ab529eea0ad40e142b2133c0cf916a545a207205666f5ae568eab"
+    "usd": 2758646.3817532435,
+    "text": "2.76M USDT out to 0xea6DF8\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xb1a9ac63ca0c412345b9e836ed86c2e9143aa6197737f08b79eb770828a89bcb"
    },
    "alerts_24h": 6,
    "anomaly": false
@@ -86,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 481,
-   "flow_out_usd": 438,
+   "flow_in_usd": 239,
+   "flow_out_usd": 284719,
    "biggest": {
-    "usd": 370.8687389544,
-    "text": "6,225 OP in from 0x5ed517\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x97cfd78fa4c74928f867fed69997d7944563f377182c705f877fc8a01240b242"
+    "usd": 211563.99806444804,
+    "text": "1.13M ONDO out to 0x58edF7\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x172f5e1540adc9db854e42c49840fd9d4f15379d23f24389f551b7ce3abc7ab1"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -108,9 +108,13 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 507922,
+   "flow_out_usd": 507921,
+   "biggest": {
+    "usd": 310523.72751951276,
+    "text": "204.5 ETH in from 0xf2FbEC\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x34c896a3b78d213c2172b5052be33a141d96405e311741705bd087e71bd5e2a1"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -125,9 +129,13 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 109501,
+   "flow_out_usd": 43222,
+   "biggest": {
+    "usd": 24295.19031472884,
+    "text": "16 ETH in from 0xFCBfdc\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x7d002099876c93ed60828dba471ff11135a13a26125c6cc511645cffaff9ecb4"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
