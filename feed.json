@@ -5,6 +5,24 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0xc1a36feed1aedd7cb31b98edb2ec1087f492c31836c71187d74bd835a0e32493:30000.0",
+   "url": "https://eth.blockscout.com/tx/0xc1a36feed1aedd7cb31b98edb2ec1087f492c31836c71187d74bd835a0e32493",
+   "title": "[MONITORING] Binance 28 sent $45.2M (30,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $45.2M (30,000 ETH) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-21T01:13:23Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
    "id": "ETH:0x68cc40e7c66ab529eea0ad40e142b2133c0cf916a545a207205666f5ae568eab:19110763.2",
    "url": "https://eth.blockscout.com/tx/0x68cc40e7c66ab529eea0ad40e142b2133c0cf916a545a207205666f5ae568eab",
    "title": "[SAFE] Bitfinex: Hot Wallet received $19.1M (19.11M USDT) from an unlabeled address 0x8Bb5\u20261105.",
@@ -37,6 +55,42 @@
     "status": "MONITORING",
     "basis": "No matching internal transfer found in logged activity. Destination not identified.",
     "risk": 70
+   }
+  },
+  {
+   "id": "ETH:0xb8702b57aa41d7a7aeb9ccd442d63fda0b31adf07236109dc23e2af7eaa13678:100000000.0",
+   "url": "https://eth.blockscout.com/tx/0xb8702b57aa41d7a7aeb9ccd442d63fda0b31adf07236109dc23e2af7eaa13678",
+   "title": "[MONITORING] Binance 28 sent $100.0M (100.00M USDT) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $100.0M (100.00M USDT) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-20T18:49:47Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
+   "id": "ETH:0xc0fb564b4488ba589e81a02bebc21ef81996ca46e687e317fe875cf05ba6db22:100000000.0",
+   "url": "https://eth.blockscout.com/tx/0xc0fb564b4488ba589e81a02bebc21ef81996ca46e687e317fe875cf05ba6db22",
+   "title": "[MONITORING] Binance 28 sent $100.0M (100.00M USDT) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $100.0M (100.00M USDT) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-20T18:25:11Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
    }
   },
   {
@@ -125,6 +179,24 @@
     "status": "SAFE",
     "basis": "Inbound deposit. Funds entered exchange custody.",
     "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0x96119ecba985fae33dc4512d61cc07c6aa77b3103f4100fb10b07e44d8909912:10000.0",
+   "url": "https://eth.blockscout.com/tx/0x96119ecba985fae33dc4512d61cc07c6aa77b3103f4100fb10b07e44d8909912",
+   "title": "[MONITORING] Binance 28 sent $15.1M (10,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $15.1M (10,000 ETH) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-20T03:12:23Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
    }
   },
   {
@@ -2560,78 +2632,6 @@
    "title": "[SAFE] Binance 8 sent $300.9M (200,000 ETH) to Binance 28.",
    "content_text": "Binance 8 sent $300.9M (200,000 ETH) to Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
    "date_published": "2026-12-04T09:04:35Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 35
-   }
-  },
-  {
-   "id": "ETH:0x4ddaec35e13cdee2600a0cda9566b7c790ffaa97c9877408a325eb293b5031b8:1500000000.0",
-   "url": "https://eth.blockscout.com/tx/0x4ddaec35e13cdee2600a0cda9566b7c790ffaa97c9877408a325eb293b5031b8",
-   "title": "[SAFE] Binance 8 sent $1.50B (1.50B USDT) to Binance 28.",
-   "content_text": "Binance 8 sent $1.50B (1.50B USDT) to Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-04T09:03:59Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 35
-   }
-  },
-  {
-   "id": "ETH:0x2c92d54aeb14e65a38f53e390c245ba74f3af38256c853f0754c5e16db7fc932:33438433.44",
-   "url": "https://eth.blockscout.com/tx/0x2c92d54aeb14e65a38f53e390c245ba74f3af38256c853f0754c5e16db7fc932",
-   "title": "[SAFE] Binance 8 received $137.8M (33.44M UNI) from Binance 28.",
-   "content_text": "Binance 8 received $137.8M (33.44M UNI) from Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-04T07:04:35Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 35
-   }
-  },
-  {
-   "id": "ETH:0x1255a2f5477787034511ac3e6f0b6db2680768061601f052749771d02412268d:665200.0",
-   "url": "https://eth.blockscout.com/tx/0x1255a2f5477787034511ac3e6f0b6db2680768061601f052749771d02412268d",
-   "title": "[SAFE] Binance 8 received $1.00B (665,200 ETH) from Binance 28.",
-   "content_text": "Binance 8 received $1.00B (665,200 ETH) from Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-04T07:03:35Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 35
-   }
-  },
-  {
-   "id": "ETH:0x3a621857233e082cc366fc9b738447f74fca06fa447bfa23ecb85ffae0ba93c0:23229344.076",
-   "url": "https://eth.blockscout.com/tx/0x3a621857233e082cc366fc9b738447f74fca06fa447bfa23ecb85ffae0ba93c0",
-   "title": "[SAFE] Binance 8 received $192.8M (23.23M LINK) from Binance 28.",
-   "content_text": "Binance 8 received $192.8M (23.23M LINK) from Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-04T06:59:47Z",
    "tags": [
     "exchange",
     "SAFE",

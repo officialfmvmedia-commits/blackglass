@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-21T01:57:23.953963Z",
+ "generated": "2026-12-21T08:39:25.003880Z",
  "threat": 62,
  "counts": {
-  "addresses": 135,
-  "clusters": 15,
-  "alerts": 2384,
-  "candidates": 1279,
-  "alerts_30d": 320,
-  "txs_scanned": 2139,
+  "addresses": 221,
+  "clusters": 16,
+  "alerts": 2388,
+  "candidates": 1315,
+  "alerts_30d": 314,
+  "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 810,
+   "exchange": 814,
    "lazarus": 1552,
    "hack": 22
   },
   "registry_wallets": 457,
   "exchanges": 19,
   "incidents": 40,
-  "new_this_run": 0,
-  "flagged_hack_addresses": 54967
+  "new_this_run": 4,
+  "flagged_hack_addresses": 54968
  },
  "sources": [
   {
@@ -35,8 +35,8 @@
   {
    "name": "FBI Harmony Horizon attribution (Jan 2023)",
    "url": "https://www.fbi.gov/news/press-releases/fbi-confirms-lazarus-group-cyber-actors-responsible-for-harmonys-horizon-bridge-currency-theft",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 86
   },
   {
    "name": "FBI Atomic Wallet / 2023 heists PSA",
@@ -55,7 +55,7 @@
    "name": "Blockscout Ethereum API",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 77,
+   "count": 163,
    "failed": 0
   },
   {
@@ -116,7 +116,7 @@
    "name": "Elliptic Binance-hack blocklist (CSV)",
    "url": "https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv",
    "ok": true,
-   "count": 54967
+   "count": 54968
   },
   {
    "name": "DefiLlama coin prices",
@@ -128,7 +128,7 @@
    "name": "Blockscout Ethereum (exchange + incident polling)",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 70
+   "count": 67
   },
   {
    "name": "Blockscout Optimism (exchange polling)",

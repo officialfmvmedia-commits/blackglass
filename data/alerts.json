@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-21T01:57:23.953963Z",
+ "generated": "2026-12-21T08:39:25.003880Z",
  "alerts": [
+  {
+   "id": "ETH:0xc1a36feed1aedd7cb31b98edb2ec1087f492c31836c71187d74bd835a0e32493:30000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-21T01:13:23Z",
+   "chain": "ETH",
+   "usd": 45172313,
+   "level": 40,
+   "message": "Binance 28 sent $45.2M (30,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xc1a36feed1aedd7cb31b98edb2ec1087f492c31836c71187d74bd835a0e32493",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
   {
    "id": "ETH:0x68cc40e7c66ab529eea0ad40e142b2133c0cf916a545a207205666f5ae568eab:19110763.2",
    "type": "exchange",
@@ -61,6 +90,64 @@
    "cluster": "Gate",
    "status": "MONITORING",
    "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
+  {
+   "id": "ETH:0xb8702b57aa41d7a7aeb9ccd442d63fda0b31adf07236109dc23e2af7eaa13678:100000000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-20T18:49:47Z",
+   "chain": "ETH",
+   "usd": 99951900,
+   "level": 40,
+   "message": "Binance 28 sent $100.0M (100.00M USDT) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xb8702b57aa41d7a7aeb9ccd442d63fda0b31adf07236109dc23e2af7eaa13678",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xc0fb564b4488ba589e81a02bebc21ef81996ca46e687e317fe875cf05ba6db22:100000000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-20T18:25:11Z",
+   "chain": "ETH",
+   "usd": 99951900,
+   "level": 40,
+   "message": "Binance 28 sent $100.0M (100.00M USDT) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xc0fb564b4488ba589e81a02bebc21ef81996ca46e687e317fe875cf05ba6db22",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
   {
    "id": "ETH:0x3ad09e84687cec1f7b072ca7ff9f7b3f67c076c565c3938d4e0c0754a7e00402:19110663.2",
@@ -204,6 +291,35 @@
    "cluster": "Bitfinex",
    "status": "SAFE",
    "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x96119ecba985fae33dc4512d61cc07c6aa77b3103f4100fb10b07e44d8909912:10000.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-20T03:12:23Z",
+   "chain": "ETH",
+   "usd": 15057438,
+   "level": 40,
+   "message": "Binance 28 sent $15.1M (10,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "counterparty_label": "an unlabeled address 0x690C\u202691cC",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x96119ecba985fae33dc4512d61cc07c6aa77b3103f4100fb10b07e44d8909912",
+   "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "address_url": "https://eth.blockscout.com/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
   },
   {
    "id": "ETH:0x85303149efd72b38e393d9ef0d5650f06f1b3d6e08b87d43788462247e76c9f1:7999997.8521",
