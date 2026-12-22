@@ -1,6 +1,120 @@
 {
- "generated": "2026-12-21T18:47:56.286214Z",
+ "generated": "2026-12-22T01:18:26.404708Z",
  "incidents": [
+  {
+   "id": "H6637",
+   "name": "TAC Cross Chain Layer",
+   "date": "2026-12-21",
+   "amount_usd": 4970000,
+   "chains": [
+    "TAC"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "The TON\u2013TAC cross-chain bridge suffered a security incident involving the unauthorized extraction of TAC, USDT, cbBTC, WETH and Re7 vault tokens. According to PeckShield, a portion of the stolen assets was converted into 698.2 ETH and transferred to Ethereum. TAC suspended its bridge and cross-chain routing services while investigating the incident. The underlying vulnerability remains unconfirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H4215",
+   "name": "SynFutures V3",
+   "date": "2026-12-21",
+   "amount_usd": 610000,
+   "chains": [
+    "Base"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "SynFutures V3 was exploited on Base through manipulation of a perpetual market's price using a flash loan of approximately 116.5 million USDC. According to Blockaid, the attacker subsequently used 17 helper contracts, each depositing 25,000 USDC and withdrawing approximately 45,500 USDC. Approximately 610,000 USDC was extracted across two transactions. The exploit remained ongoing at the time of disclosure, and the underlying vulnerability has not been confirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HDoge.gay Bridge",
+   "name": "Doge.gay Bridge",
+   "date": "2026-12-20",
+   "amount_usd": 4900000,
+   "chains": [
+    "Ethereum",
+    "BSC",
+    "Dogecoin"
+   ],
+   "technique": "Unbacked Cross-Chain Mint",
+   "classification": "Bridge & Cross-Chain",
+   "description": "The Doge.gay cross-chain bridge was exploited through its mint authorization mechanism, resulting in the issuance of unbacked wrapped DOGE across Ethereum and BNB Chain. The attacker sold a portion of the unauthorized supply for ETH and BNB and reportedly redeemed additional tokens for 40 million native DOGE held in the bridge's reserves. SlowMist identified the joinParty function as the minting mechanism and suggested a possible compromise of the authorized signing key or signing service. The exact root cause remains under investigation.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H3740",
+   "name": "Kai Finance",
+   "date": "2026-12-20",
+   "amount_usd": 448000,
+   "chains": [
+    "Sui"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Kai Finance suffered an exploit involving a vulnerability in its lending contracts, resulting in losses across five vaults holding USDC, USDSUI, SUI, DEEP and wBTC. The protocol was paused at 17:05 UTC on December 20, suspending deposits, withdrawals, liquidity position management and liquidations. Kai Finance reported no losses in its remaining vaults and began developing a fix and assessing how to address the losses.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H7649",
+   "name": "DexFi Aggregator",
+   "date": "2026-12-20",
+   "amount_usd": 1200000,
+   "chains": [
+    "Base",
+    "Arbitrum",
+    "Robinhood Chain"
+   ],
+   "technique": "Proxy Upgrade Hijack",
+   "classification": "Access Control",
+   "description": "DexFinance was exploited across Base, Arbitrum and Robinhood Chain through unauthorized upgrades to the beacon contracts controlling its user vault implementations. According to Blockaid, the upgraded implementations enabled the withdrawal of users' Uniswap V3 and Aerodrome liquidity positions to an attacker-controlled wallet. The exploit remained ongoing at the time of disclosure.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H4198",
    "name": "EVAA Protocol",
@@ -34,6 +148,48 @@
    "technique": "Incorrect Fee Accounting",
    "classification": "Token & Share Accounting",
    "description": "Panoptic V2 was exploited through a discrepancy between estimated and collected trading fees in its options settlement mechanism. According to SlowMist, the inconsistent fee accounting resulted in an arithmetic underflow that inflated the collateral attributed to short option premiums, allowing the attacker to bypass solvency checks and withdraw assets from the protocol's vaults. Panoptic paused its V2 markets and temporarily disabled its trading interface following the incident.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HGate Web3",
+   "name": "Gate Web3",
+   "date": "2026-12-19",
+   "amount_usd": 50000,
+   "chains": [],
+   "technique": "Token Approval Abuse",
+   "classification": "Access Control",
+   "description": "Gate Web3 users suffered losses involving outstanding token approvals granted to a deprecated router contract. Gate reported that its wallet infrastructure, users' private keys and currently active router contracts were unaffected. The company committed to fully compensating affected users through direct token distributions to their addresses.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H3071",
+   "name": "QuipuSwap V3",
+   "date": "2026-12-19",
+   "amount_usd": null,
+   "chains": [
+    "Tezos"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "QuipuSwap V3 suffered an exploit affecting its tzBTC/USDt liquidity pool. The protocol reported that losses were limited to the affected pool and that it was working with exchanges and Tether to freeze stolen funds. Trading across all V3 pools was temporarily paused as a precaution, while liquidity withdrawals remained available.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -122,6 +278,28 @@
    "technique": null,
    "classification": null,
    "description": "Gala Games' cross-chain bridge on Ethereum was exploited, resulting in the unauthorized minting of 3.5 billion GALA and the extraction of approximately $1.82 million in other assets held by the bridge. PeckShield reported that exploit-associated wallets subsequently deposited 2,974 ETH into Tornado Cash. The bridge was paused following the incident. The underlying vulnerability remains unconfirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "Hchain#supra",
+   "name": "Supra",
+   "date": "2026-12-18",
+   "amount_usd": 200000,
+   "chains": [
+    "Supra"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Supra suffered a security incident involving a vulnerability in its mainnet's Native Automation functionality, allowing attackers to extract tokens from 25 accounts. Supra disabled Native Automation, suspended its cross-chain bridge and blocked the identified attacker accounts. The mainnet continued processing transactions normally. The specific underlying vulnerability has not been established.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -692,183 +870,6 @@
    "technique": "Arbitrary External Call",
    "classification": "Access Control",
    "description": "On December 5, 2026, an attacker exploited an arbitrary external-call vulnerability in TokenWorks' NFTStrategy contracts. The buyTargetNFT() function allowed the attacker to direct strategy contracts to OpenSea's Seaport protocol and create orders listing their own NFT inventories for 1 wei per NFT. Because the strategy contracts themselves called Seaport as the offerers, the orders bypassed the usual signature requirement, allowing the attacker to purchase the NFTs for negligible consideration. The incident affected Chimpers, Quirkies and Sweeps strategies. The Chimpers team subsequently recovered 343 stolen NFTs, while other assets had already been sold or remained unrecovered",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H489",
-   "name": "Moola Market",
-   "date": "2026-12-04",
-   "amount_usd": null,
-   "chains": [
-    "Celo"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "On December 4, 2026, Moola Market announced a security incident and temporarily paused platform activity as a precaution. The team initiated an investigation to determine whether user assets, information, or operations had been affected. No unauthorized fund extraction, attack mechanism, or financial loss has been established. Moola Market had separately announced a permanent platform wind-down, with new deposits and borrowing disabled from November 18, 2026, and a final withdrawal deadline of December 18. The relationship between this planned closure and the December 4 security incident remains unclear",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H235",
-   "name": "PEAKDEFI",
-   "date": "2026-12-04",
-   "amount_usd": 33820,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Reward Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On December 4, 2026, an attacker exploited a referral-reward calculation flaw in PEAKDEFI's fund contracts on Ethereum. The attacker used a 50 million USDC flash loan to make a temporary deposit while assigning an attacker-controlled referrer, generating referral tokens in the same block as a cycle snapshot. The commission-redemption function counted these newly minted tokens toward the previous cycle's commission entitlement, allowing approximately $33.8K in unauthorized referral rewards to be distributed. The attacker then withdrew the deposit and repaid the flash loan",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6271",
-   "name": "Hydration Lending",
-   "date": "2026-12-03",
-   "amount_usd": 2230000,
-   "chains": [
-    "Hydration"
-   ],
-   "technique": "Caller Impersonation",
-   "classification": "Access Control",
-   "description": "On December 3, 2026, an attacker exploited a vulnerability in Hydration's EVM runtime that allowed impersonation of address(0), gaining unauthorized administrative access to the SPY oracle receiver. The attacker authorized a malicious Wormhole price emitter and submitted a forged update valuing SPY at $2 billion per token. Using 0.01 SPY as collateral, the attacker executed 19 undercollateralized borrows across 17 assets, extracting approximately $2.23M. Hydration paused affected operations, disabled the compromised path, and initiated recovery measures for assets remaining on-chain",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H5461",
-   "name": "ApeChain Bridge",
-   "date": "2026-12-02",
-   "amount_usd": 9870000,
-   "chains": [
-    "ApeChain",
-    "Ethereum"
-   ],
-   "technique": "Unbacked Mint",
-   "classification": "Token & Share Accounting",
-   "description": "On December 2, 2026, an attacker exploited an apparent native APE accounting vulnerability on ApeChain, using a CREATE2/SELFDESTRUCT loop to inflate approximately 1 APE into roughly 268 million APE. The attacker transferred 138 million of the unbacked tokens through ApeCoin's LayerZero OFT bridge, causing approximately 138 million genuine APE to be released from ApeCoin Staking on Ethereum. The attacker subsequently sold part of the extracted tokens for ETH. The exact underlying vulnerability, final realized loss, and containment status remain under investigation",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H3257",
-   "name": "ICPSwap",
-   "date": "2026-12-02",
-   "amount_usd": 11700,
-   "chains": [
-    "ICP"
-   ],
-   "technique": "Swap Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On December 2, 2026, an attacker exploited a flaw in ICPSwap's concentrated-liquidity swap implementation on the Internet Computer. The vulnerability allowed swaps producing zero output to modify pool price, tick, and fee-growth state without charging the caller the corresponding input, enabling manipulation of pool pricing and extraction of ICP from affected liquidity pools. ICPSwap reported losses of slightly over 6,000 ICP, patched the zero-output swap vulnerability, and suspended trading pending a comprehensive security audit. The team announced plans to cover losses and restore liquidity withdrawals separately",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HElectrum-LTC",
-   "name": "Electrum-LTC",
-   "date": "2026-12-01",
-   "amount_usd": null,
-   "chains": [
-    "Litecoin"
-   ],
-   "technique": "Signature Verification Flaw",
-   "classification": "Input Validation",
-   "description": "Malicious Electrum-LTC servers intercepted users' newly broadcast transactions and substituted conflicting, invalid transactions directing funds to attacker-controlled addresses. Vulnerable wallet clients failed to verify signatures on unconfirmed transactions, displaying the substituted transactions as legitimate. When users attempted to increase their fees using Replace-By-Fee, their wallets signed valid transactions paying the attacker, resulting in LTC theft",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6945",
-   "name": "Unlock Protocol",
-   "date": "2026-12-01",
-   "amount_usd": 19196,
-   "chains": [
-    "Base"
-   ],
-   "technique": "Malicious Proposal",
-   "classification": "Governance",
-   "description": "An attacker passed a deceptive Unlock DAO proposal presented as an AI and automation initiative, granting their wallet ownership of three ProxyAdmin contracts controlling protocol governance and upgrade authority. After executing the proposal on Base, the attacker upgraded DAO-controlled contracts and withdrew ETH, USDC and other tokens from DAO assets. The attacker also modified membership Lock contracts to extract USDC from four users, resulting in approximately $19.2K in reported losses",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H7205",
-   "name": "Permapod",
-   "date": "2026-11-30",
-   "amount_usd": null,
-   "chains": [
-    "ZIGChain"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "Permapod reported an exploit affecting its lending protocol on ZIGChain on November 30, 2026. ZIG Finance subsequently halted block production on ZIGChain to contain the incident while investigating its cause and financial impact. The vulnerability, affected contracts, stolen assets, and realized losses remain undisclosed",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
