@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-22T15:43:58.207793Z",
+ "generated": "2026-12-22T21:20:39.559060Z",
  "incidents": [
+  {
+   "id": "HCoTrader (Bancor LM fund)",
+   "name": "CoTrader (Bancor LM fund)",
+   "date": "2026-12-22",
+   "amount_usd": 13976.79,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Spot Price Manipulation",
+   "classification": "Oracle Manipulation",
+   "description": "The Bancor LM fund (FND), a CoTrader smart fund and not the Bancor protocol itself, calculated deposit share issuance using asset valuations obtained through ExchangePortal and 1inch's getExpectedReturn function, which relied on manipulable Uniswap V2 spot reserves. The attacker used a Morpho flash loan to artificially reduce the valuation of an asset representing 99.99% of the fund's value, then deposited 0.002 ETH to acquire a disproportionate share of the fund and withdraw approximately 80% of its assets.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H9714",
+   "name": "Jasper Vault PPO",
+   "date": "2026-12-22",
+   "amount_usd": 21000,
+   "chains": [
+    "Jasper Vault"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "An apparent pricing discrepancy in Jasper Vault's PPO options allowed four accounts to purchase BTC call options with a $1 strike at approximately 56% of their reported fair value and subsequently close them at higher valuations. Across 54 trades, the accounts generated approximately $21,000 in net proceeds by repeatedly reinvesting their returns. Approximately $15,500 in USDC was subsequently bridged to Base through Hyperlane. The incident and underlying pricing vulnerability have not been publicly confirmed by Jasper Vault.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H6637",
    "name": "TAC Cross Chain Layer",
@@ -828,48 +872,6 @@
    "technique": "Missing Input Validation",
    "classification": "Input Validation",
    "description": "On December 6, 2026, six Aquarius pools containing Ultra Stellar yield tokens were exploited through a combination of missing swap input validation and incorrect token transfer handling. An oversized maximum payment in an exact-output swap was converted into a negative amount, which Ultra Token yield tokens accepted without transferring assets. Aquarius consequently treated the transactions as paid and released approximately $119,600 in pool assets. Ultra Stellar confirmed that all affected liquidity belonged to its own liquidity provider accounts, with no losses to other users or liquidity providers.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HBebop",
-   "name": "Bebop",
-   "date": "2026-12-05",
-   "amount_usd": 5300000,
-   "chains": [],
-   "technique": "Signature Verification Flaw",
-   "classification": "Input Validation",
-   "description": "On December 5, 2026, an attacker exploited a flaw in Bebop's settlement contract signature-validation mechanism, enabling unauthorized transfers of approximately $5.3 million in assets belonging to two market makers. Bebop stated that ordinary user wallets and approvals were not exposed and that Bebop Options, RFQA, and bopAMM were unaffected. The team suspended all services within 20 minutes of the first report and coordinated with affected market makers and SEAL 911. Approximately $5.24 million of the stolen funds was subsequently frozen, although no completed recovery has been confirmed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6809",
-   "name": "TokenWorks",
-   "date": "2026-12-05",
-   "amount_usd": null,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Arbitrary External Call",
-   "classification": "Access Control",
-   "description": "On December 5, 2026, an attacker exploited an arbitrary external-call vulnerability in TokenWorks' NFTStrategy contracts. The buyTargetNFT() function allowed the attacker to direct strategy contracts to OpenSea's Seaport protocol and create orders listing their own NFT inventories for 1 wei per NFT. Because the strategy contracts themselves called Seaport as the offerers, the orders bypassed the usual signature requirement, allowing the attacker to purchase the NFTs for negligible consideration. The incident affected Chimpers, Quirkies and Sweeps strategies. The Chimpers team subsequently recovered 343 stolen NFTs, while other assets had already been sold or remained unrecovered",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
