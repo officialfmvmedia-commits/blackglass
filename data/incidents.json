@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:39:42.355723Z",
+ "generated": "2026-12-23T08:35:09.735646Z",
  "incidents": [
   {
    "id": "HCoTrader (Bancor LM fund)",
@@ -54,6 +54,28 @@
    "technique": null,
    "classification": null,
    "description": "Turkish cryptocurrency exchange Paribu reported a security incident involving a limited amount of funds held in a hot wallet. According to founder and CEO Yasin Oral, Paribu Custody's security mechanisms contained the incident, and user funds remained safe. The exchange identified the underlying cause and temporarily suspended deposits and withdrawals as a precaution. The technical details of the incident have not been publicly disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H1594",
+   "name": "Symbiosis",
+   "date": "2026-12-22",
+   "amount_usd": 124993,
+   "chains": [
+    "TON"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Symbiosis experienced a security incident affecting its contracts on TON, resulting in the extraction of 124,993 USDT. The protocol activated Safe Mode and subsequently reported the full recovery of the affected funds. Swap users were unaffected, and Symbiosis committed to compensating all affected liquidity providers. Swap services resumed on other networks, while native Symbiosis routing on TON remained suspended pending remediation and a security review.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -848,28 +870,6 @@
    "technique": "Private Key Compromised",
    "classification": "Key Compromise",
    "description": "On December 6, 2026, an attacker compromised the private key associated with Hegic's operational administrator, manager.hegic.eth. The attacker used the account's existing administrative privileges to grant control of Hegic's OperationalTreasury and CoverPool contracts to a malicious contract, then invoked privileged functions to withdraw approximately $1.88M from protocol-controlled funds on Arbitrum. The stolen stablecoins were subsequently transferred to Ethereum and converted into DAI. Hegic confirmed the operational key compromise, stated that its main treasury address remained secure, and announced plans to compensate affected Stake'n'Cover participants and token holders",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HIOTA EVM",
-   "name": "IOTA EVM",
-   "date": "2026-12-06",
-   "amount_usd": null,
-   "chains": [
-    "IOTA EVM"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "On December 6, 2026, IOTA EVM experienced a security incident involving cross-chain USDT transfers, with an estimated financial impact of approximately $300K. IOTA paused IOTA EVM and coordinated with bridge partners to suspend cross-chain messaging in both directions while investigating the issue. The team stated that user funds on IOTA L1 and IOTA EVM were unaffected. The underlying vulnerability, affected bridge route, and whether any funds were stolen remain unconfirmed",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
