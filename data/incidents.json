@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:20:39.559060Z",
+ "generated": "2026-12-23T01:39:42.355723Z",
  "incidents": [
   {
    "id": "HCoTrader (Bancor LM fund)",
@@ -34,6 +34,26 @@
    "technique": "Unknown",
    "classification": "Protocol Logic",
    "description": "An apparent pricing discrepancy in Jasper Vault's PPO options allowed four accounts to purchase BTC call options with a $1 strike at approximately 56% of their reported fair value and subsequently close them at higher valuations. Across 54 trades, the accounts generated approximately $21,000 in net proceeds by repeatedly reinvesting their returns. Approximately $15,500 in USDC was subsequently bridged to Base through Hyperlane. The incident and underlying pricing vulnerability have not been publicly confirmed by Jasper Vault.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HParibu",
+   "name": "Paribu",
+   "date": "2026-12-22",
+   "amount_usd": null,
+   "chains": [],
+   "technique": null,
+   "classification": null,
+   "description": "Turkish cryptocurrency exchange Paribu reported a security incident involving a limited amount of funds held in a hot wallet. According to founder and CEO Yasin Oral, Paribu Custody's security mechanisms contained the incident, and user funds remained safe. The exchange identified the underlying cause and temporarily suspended deposits and withdrawals as a precaution. The technical details of the incident have not been publicly disclosed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -850,28 +870,6 @@
    "technique": null,
    "classification": null,
    "description": "On December 6, 2026, IOTA EVM experienced a security incident involving cross-chain USDT transfers, with an estimated financial impact of approximately $300K. IOTA paused IOTA EVM and coordinated with bridge partners to suspend cross-chain messaging in both directions while investigating the issue. The team stated that user funds on IOTA L1 and IOTA EVM were unaffected. The underlying vulnerability, affected bridge route, and whether any funds were stolen remain unconfirmed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H5035",
-   "name": "Aquarius Stellar",
-   "date": "2026-12-06",
-   "amount_usd": 119600,
-   "chains": [
-    "Stellar"
-   ],
-   "technique": "Missing Input Validation",
-   "classification": "Input Validation",
-   "description": "On December 6, 2026, six Aquarius pools containing Ultra Stellar yield tokens were exploited through a combination of missing swap input validation and incorrect token transfer handling. An oversized maximum payment in an exact-output swap was converted into a negative amount, which Ultra Token yield tokens accepted without transferring assets. Aquarius consequently treated the transactions as paid and released approximately $119,600 in pool assets. Ultra Stellar confirmed that all affected liquidity belonged to its own liquidity provider accounts, with no losses to other users or liquidity providers.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

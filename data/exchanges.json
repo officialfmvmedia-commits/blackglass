@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:20:39.559060Z",
+ "generated": "2026-12-23T01:39:42.355723Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -61,14 +61,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 85726407,
-   "flow_out_usd": 3703229,
+   "flow_in_usd": 41827615,
+   "flow_out_usd": 51214276,
    "biggest": {
-    "usd": 81635048.5,
-    "text": "81.70M USDT in from 0x189736\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa8e22dbd2b6698695e4000c2f1287bea6ec43182eb3315176c7484887d922a62"
+    "usd": 49949247.85428012,
+    "text": "50.00M USDT out to 0xea6DF8\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xe9c828bc39df64a90b6371150e9005e03f9fc0fabead8d610bf9f8f4cb3ebebe"
    },
-   "alerts_24h": 2,
+   "alerts_24h": 6,
    "anomaly": false
   },
   {
@@ -86,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 101539,
-   "flow_out_usd": 124124,
+   "flow_in_usd": 88,
+   "flow_out_usd": 4729,
    "biggest": {
-    "usd": 97899.69605115,
-    "text": "98,000 USDT0 in from 0x6E274c\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x50f9c0ec6a05e5f6c84f60eec3ebdbca48e34f7b2b985582aa89aec35d5f9055"
+    "usd": 3280.136705024445,
+    "text": "3,282 USDC out to 0x47FF00\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0x21a3fbb61663080d96a6774c938879de99caed735356cc17e16fd30c268095d4"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -108,9 +108,13 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 421847,
+   "flow_out_usd": 421847,
+   "biggest": {
+    "usd": 354503.99403662165,
+    "text": "233.4 ETH in from 0xf2FbEC\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x9403328db1a098b33f479429b34f66736c6ce2f507c070c14b7cfd1dad5a825a"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -125,14 +129,14 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 788585,
-   "flow_out_usd": 0,
+   "flow_in_usd": 40455116,
+   "flow_out_usd": 64546,
    "biggest": {
-    "usd": 454038.69037812215,
-    "text": "297.5 ETH in from 0x240543\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xecac7d79b8114f8f7117f20ad20c529ddb0c7e8953f883f15de82e48d99ab045"
+    "usd": 24673532.93611882,
+    "text": "24.69M USDC in from 0xC0dbe4\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x89099b749b67563d1d4c6f73941f76894ace327ca4834c4d46a4e79f1aabb0bc"
    },
-   "alerts_24h": 0,
+   "alerts_24h": 2,
    "anomaly": false
   },
   {
@@ -253,9 +257,13 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 974790,
+   "flow_out_usd": 240874,
+   "biggest": {
+    "usd": 911402.6430088474,
+    "text": "600 ETH in from 0xd1f6a0\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x9f9be6d77c76dee74917086896ee8a0fc4e87fd7e2ff5d80a1159c965621272d"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
