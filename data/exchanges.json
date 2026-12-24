@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:38:58.286941Z",
+ "generated": "2026-12-24T15:57:17.962729Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -22,9 +22,13 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
-   "alerts_24h": 0,
+   "flow_out_usd": 11028469,
+   "biggest": {
+    "usd": 5952100.0,
+    "text": "100.00M STRK out to Binance 28",
+    "tx": "https://eth.blockscout.com/tx/0x7e5dff8f77db1dcb984a715d9d902f5230add6101d2f2c4ab800dc348bfff3cc"
+   },
+   "alerts_24h": 1,
    "anomaly": false
   },
   {
@@ -61,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 18008660,
-   "flow_out_usd": 14842491,
+   "flow_in_usd": 19962030,
+   "flow_out_usd": 2995950,
    "biggest": {
-    "usd": 4995750.0,
-    "text": "5.00M USDT in from 0xf28E79\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x35d01cdde0288e21c4dab692ccd83431fe06054621b2ad2e72c9dcea78e0b774"
+    "usd": 14752367.878506,
+    "text": "14.76M USDT in from 0x386F6B\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xd4bc5fbb47345e98a9a87ac5bcf3bf8deff94b1366981b3ac8ba50cbc13ef2c0"
    },
-   "alerts_24h": 4,
+   "alerts_24h": 5,
    "anomaly": false
   },
   {
@@ -86,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 1205,
-   "flow_out_usd": 1167,
+   "flow_in_usd": 22,
+   "flow_out_usd": 44017,
    "biggest": {
-    "usd": 1205.4284767499998,
-    "text": "7,467 CYBER in from 0x5ed517\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x7689fa5c4a9bb95c529f85998976986872af03a30fe4bf2b4a2885770cbda58c"
+    "usd": 32738.690000000002,
+    "text": "1.00M CRO out to 0x58edF7\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x7ae28b107f9aab1ad572912e72e6f7a70ecf508a6c5214c4436a1567791fc46b"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -125,10 +129,14 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
-   "alerts_24h": 0,
+   "flow_in_usd": 90862481,
+   "flow_out_usd": 506237,
+   "biggest": {
+    "usd": 45334685.80689477,
+    "text": "28,722 ETH in from Coinbase 5",
+    "tx": "https://eth.blockscout.com/tx/0xed0c5757f260f597c2029d5ebe7d1fb7087368b91052ac9223ca7e848cf416d6"
+   },
+   "alerts_24h": 2,
    "anomaly": false
   },
   {

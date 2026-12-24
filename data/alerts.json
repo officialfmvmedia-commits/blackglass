@@ -1,6 +1,125 @@
 {
- "generated": "2026-12-24T08:38:58.286941Z",
+ "generated": "2026-12-24T15:57:17.962729Z",
  "alerts": [
+  {
+   "id": "ETH:0xed0c5757f260f597c2029d5ebe7d1fb7087368b91052ac9223ca7e848cf416d6:28721.5607",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-24T15:50:35Z",
+   "chain": "ETH",
+   "usd": 45334686,
+   "level": 30,
+   "message": "Coinbase 10 received $45.3M (28,722 ETH) from Coinbase 5.",
+   "counterparty_label": "Coinbase 5",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xed0c5757f260f597c2029d5ebe7d1fb7087368b91052ac9223ca7e848cf416d6",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "SAFE",
+   "basis": "Counterparty is Coinbase 5 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xdcdb3731de7e00e9a7eeddee4364552063c19e7ec932933d20b01354019c880d:28690.6061",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-24T15:50:11Z",
+   "chain": "ETH",
+   "usd": 45285827,
+   "level": 30,
+   "message": "Coinbase 10 received $45.3M (28,691 ETH) from an unlabeled address 0xAae3\u20261Cfe.",
+   "counterparty_label": "an unlabeled address 0xAae3\u20261Cfe",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xdcdb3731de7e00e9a7eeddee4364552063c19e7ec932933d20b01354019c880d",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x7e5dff8f77db1dcb984a715d9d902f5230add6101d2f2c4ab800dc348bfff3cc:100000000.0",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Binance",
+   "time": "2026-12-24T14:16:23Z",
+   "chain": "ETH",
+   "usd": 5952100,
+   "level": 20,
+   "message": "Binance 8 sent $6.0M (100.00M STRK) to Binance 28.",
+   "counterparty_label": "Binance 28",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x7e5dff8f77db1dcb984a715d9d902f5230add6101d2f2c4ab800dc348bfff3cc",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "address_url": "https://eth.blockscout.com/address/0xf977814e90da44bfa03b6295a0616a897441acec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Binance",
+   "status": "SAFE",
+   "basis": "Counterparty is Binance 28 (same exchange). Internal transfer."
+  },
+  {
+   "id": "ETH:0xd4bc5fbb47345e98a9a87ac5bcf3bf8deff94b1366981b3ac8ba50cbc13ef2c0:14764696.4",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-24T14:08:35Z",
+   "chain": "ETH",
+   "usd": 14752368,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet received $14.8M (14.76M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "counterparty_label": "an unlabeled address 0x386F\u20267F03",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xd4bc5fbb47345e98a9a87ac5bcf3bf8deff94b1366981b3ac8ba50cbc13ef2c0",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
   {
    "id": "ETH:0xa11a7ca96c763b71766876cb6a86a7ddab5c7512b5cea124b2b5356067310cc3:15226534.8521",
    "type": "exchange",

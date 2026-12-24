@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-24T08:38:58.286941Z",
+ "generated": "2026-12-24T15:57:17.962729Z",
  "threat": 60,
  "counts": {
-  "addresses": 137,
-  "clusters": 2,
-  "alerts": 2416,
-  "candidates": 218,
-  "alerts_30d": 306,
-  "txs_scanned": 1919,
+  "addresses": 221,
+  "clusters": 16,
+  "alerts": 2420,
+  "candidates": 1315,
+  "alerts_30d": 301,
+  "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 842,
+   "exchange": 846,
    "lazarus": 1552,
    "hack": 22
   },
   "registry_wallets": 457,
   "exchanges": 19,
   "incidents": 40,
-  "new_this_run": 0,
-  "flagged_hack_addresses": 60310
+  "new_this_run": 4,
+  "flagged_hack_addresses": 60316
  },
  "sources": [
   {
-   "name": "OFAC SDN list",
+   "name": "OFAC SDN list (DPRK programs)",
    "url": "https://www.treasury.gov/ofac/downloads/sdn.csv",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "count": 87
   },
   {
    "name": "FBI IC3 PSA250226 \u2014 Bybit attribution",
@@ -47,15 +47,15 @@
   {
    "name": "Blockstream Esplora (BTC)",
    "url": "https://blockstream.info/api/",
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 39,
    "failed": 0
   },
   {
    "name": "Blockscout Ethereum API",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 137,
+   "count": 163,
    "failed": 0
   },
   {
@@ -116,7 +116,7 @@
    "name": "Elliptic Binance-hack blocklist (CSV)",
    "url": "https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv",
    "ok": true,
-   "count": 60310
+   "count": 60316
   },
   {
    "name": "DefiLlama coin prices",
@@ -128,7 +128,7 @@
    "name": "Blockscout Ethereum (exchange + incident polling)",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 58
+   "count": 64
   },
   {
    "name": "Blockscout Optimism (exchange polling)",
