@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:49:23.386656Z",
+ "generated": "2026-12-24T08:38:58.286941Z",
  "incidents": [
   {
    "id": "HCoTrader (Bancor LM fund)",
@@ -90,6 +90,28 @@
    "addresses": []
   },
   {
+   "id": "HEvernode",
+   "name": "Evernode",
+   "date": "2026-12-22",
+   "amount_usd": 48000,
+   "chains": [
+    "Xahau"
+   ],
+   "technique": "Key Leaked via Infrastructure",
+   "classification": "Frontend & Infrastructure",
+   "description": "An attacker exploited a reported command injection vulnerability in Evernode's Sashimono host software through malicious lease requests, gaining access to private keys stored on host servers. The compromised credentials were used to withdraw EVR and XAH from approximately 2,049 accounts between December 21 and 23, 2026, and to deregister 335 hosts to collect their registration deposits. The attacker subsequently exploited Evernode's registry to trigger unauthorized payouts of approximately 2.68 million additional EVR within four hours. Evernode announced that it would shut down the current network and relaunch with a new token based on balances from before the first attack.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
    "id": "H6637",
    "name": "TAC Cross Chain Layer",
    "date": "2026-12-21",
@@ -122,6 +144,28 @@
    "technique": null,
    "classification": null,
    "description": "SynFutures V3 was exploited on Base through manipulation of a perpetual market's price using a flash loan of approximately 116.5 million USDC. According to Blockaid, the attacker subsequently used 17 helper contracts, each depositing 25,000 USDC and withdrawing approximately 45,500 USDC. Approximately 610,000 USDC was extracted across two transactions. The exploit remained ongoing at the time of disclosure, and the underlying vulnerability has not been confirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HReflecto USD (RUSD)",
+   "name": "Reflecto USD (RUSD)",
+   "date": "2026-12-21",
+   "amount_usd": 50000,
+   "chains": [
+    "BSC"
+   ],
+   "technique": "Spot Price Manipulation",
+   "classification": "Oracle Manipulation",
+   "description": "An attacker manipulated the price reference used by RUSD's stabilization mechanism, triggering the issuance of approximately 648,000 RUSD into a liquidity pool through the publicly accessible stabilizeOnly function of the Handler contract. The attacker withdrew a portion of the newly minted RUSD and exchanged it for BNB and USDT, draining the liquidity from RUSD trading pools. Reflecto reported that the affected liquidity was team-owned and that RUSD would not be relaunched in its current form. A non-cash compensation proposal for affected holders was announced, subject to DAO approval.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -278,6 +322,28 @@
    "technique": null,
    "classification": null,
    "description": "QuipuSwap V3 suffered an exploit affecting its tzBTC/USDt liquidity pool. The protocol reported that losses were limited to the affected pool and that it was working with exchanges and Tether to freeze stolen funds. Trading across all V3 pools was temporarily paused as a precaution, while liquidity withdrawals remained available.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H2858",
+   "name": "GLIF",
+   "date": "2026-12-19",
+   "amount_usd": null,
+   "chains": [
+    "Filecoin"
+   ],
+   "technique": "Frontend Compromise",
+   "classification": "Frontend & Infrastructure",
+   "description": "GLIF's website was compromised between December 19 and December 20, 2026. Malicious code targeted burner wallet credentials and redirected certain deposit and staking transactions. GLIF removed the malicious code and advised users who created, imported or used burner wallets during the affected period to replace their wallet credentials and transfer remaining assets. The protocol reported that its smart contracts were unaffected.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -806,72 +872,6 @@
    "technique": "Key Leaked via Infrastructure",
    "classification": "Frontend & Infrastructure",
    "description": "On December 7, 2026, DorkFi experienced a security incident involving unauthorized access to its off-chain infrastructure and price-feed operations. According to the team's investigation, an externally accessible administrative service was compromised, allowing an operational key to be used to publish inaccurate ALGO prices. The altered valuations enabled borrowing against overstated collateral in two Algorand lending pools, resulting in approximately $9,250 in reported losses. DorkFi paused its lending pools, restored the correct price feed, rotated affected keys, and announced plans to cover the resulting bad debt",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HMSTFinance",
-   "name": "MSTFinance",
-   "date": "2026-12-07",
-   "amount_usd": 1185474,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Reward Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On December 7, 2026, MSTFinance, associated with Mobius, experienced an exploit involving its subscription rewards and the MST/USDT liquidity pool on BNB Chain. A flash-loan-funded transaction altered the pool's token reserves before triggering a subscription reward calculated using an earlier average price. The reward-replenishment process removed additional MST from the pool and updated its reserves, enabling subsequent swaps against the distorted liquidity balance. Security researchers estimated approximately $1.37 million in net pool outflows",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HDory",
-   "name": "Dory",
-   "date": "2026-12-06",
-   "amount_usd": 2314164,
-   "chains": [
-    "Arbitrum"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On December 6, 2026, an attacker exploited Dory on Arbitrum, transferring DORY tokens from approximately 2,250 user wallets and minting an additional 1 million unbacked DORY through the rewards distributor. The attacker consolidated the tokens and sold them through Uniswap, obtaining approximately $2.31 million USDC. The specific vulnerability that enabled the unauthorized wallet transfers and token minting remains undisclosed",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H128",
-   "name": "Hegic",
-   "date": "2026-12-06",
-   "amount_usd": 1880000,
-   "chains": [
-    "Arbitrum"
-   ],
-   "technique": "Private Key Compromised",
-   "classification": "Key Compromise",
-   "description": "On December 6, 2026, an attacker compromised the private key associated with Hegic's operational administrator, manager.hegic.eth. The attacker used the account's existing administrative privileges to grant control of Hegic's OperationalTreasury and CoverPool contracts to a malicious contract, then invoked privileged functions to withdraw approximately $1.88M from protocol-controlled funds on Arbitrum. The stolen stablecoins were subsequently transferred to Ethereum and converted into DAI. Hegic confirmed the operational key compromise, stated that its main treasury address remained secure, and announced plans to compensate affected Stake'n'Cover participants and token holders",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
