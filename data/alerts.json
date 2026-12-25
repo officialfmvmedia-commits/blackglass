@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:13:18.231820Z",
+ "generated": "2026-12-25T01:40:41.440969Z",
  "alerts": [
   {
    "id": "ETH:0x4bb20d29488c0c6174fdb957fa12e5e4d3322eb3264d54a17c2f42a7328581ba:20000.0",
@@ -376,6 +376,39 @@
    "cluster": "Bitfinex",
    "status": "MONITORING",
    "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0xc32e528d6be7a99a046ee1c9b0a20521b16d8cd24617c1312a7bbe2c7fad94c3:19291451.8179",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-23T22:34:59Z",
+   "chain": "ETH",
+   "usd": 19283253,
+   "level": 30,
+   "message": "Bitfinex 2 sent $19.3M (19.29M USDT) to Bitfinex: Hot Wallet.",
+   "counterparty_label": "Bitfinex: Hot Wallet",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xc32e528d6be7a99a046ee1c9b0a20521b16d8cd24617c1312a7bbe2c7fad94c3",
+   "address": "0x742d35cc6634c0532925a3b844bc454e4438f44e",
+   "address_url": "https://eth.blockscout.com/address/0x742d35cc6634c0532925a3b844bc454e4438f44e",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Counterparty is Bitfinex: Hot Wallet (same exchange). Internal transfer."
   },
   {
    "id": "ETH:0x1ba5518b10328a0e16cee256e9b694679f25b119b351e15628a8460b8f8a0597:90000000.0",

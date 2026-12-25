@@ -234,6 +234,24 @@
    }
   },
   {
+   "id": "ETH:0xc32e528d6be7a99a046ee1c9b0a20521b16d8cd24617c1312a7bbe2c7fad94c3:19291451.8179",
+   "url": "https://eth.blockscout.com/tx/0xc32e528d6be7a99a046ee1c9b0a20521b16d8cd24617c1312a7bbe2c7fad94c3",
+   "title": "[SAFE] Bitfinex 2 sent $19.3M (19.29M USDT) to Bitfinex: Hot Wallet.",
+   "content_text": "Bitfinex 2 sent $19.3M (19.29M USDT) to Bitfinex: Hot Wallet. Status: SAFE. Counterparty is Bitfinex: Hot Wallet (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
+   "date_published": "2026-12-23T22:34:59Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Counterparty is Bitfinex: Hot Wallet (same exchange). Internal transfer.",
+    "risk": 30
+   }
+  },
+  {
    "id": "ETH:0x1ba5518b10328a0e16cee256e9b694679f25b119b351e15628a8460b8f8a0597:90000000.0",
    "url": "https://eth.blockscout.com/tx/0x1ba5518b10328a0e16cee256e9b694679f25b119b351e15628a8460b8f8a0597",
    "title": "[MONITORING] Binance 28 sent $90.0M (90.00M USDT) to an unlabeled address 0x690C\u202691cC.",
@@ -2627,24 +2645,6 @@
     "status": "SAFE",
     "basis": "Inbound deposit. Funds entered exchange custody.",
     "risk": 20
-   }
-  },
-  {
-   "id": "ETH:0xf355fa614fdf488ec741fe1c1968c58ba1ae8e2a924044904677fa2bec97c767:90000000.0",
-   "url": "https://eth.blockscout.com/tx/0xf355fa614fdf488ec741fe1c1968c58ba1ae8e2a924044904677fa2bec97c767",
-   "title": "[SAFE] Bitfinex: Hot Wallet received $89.9M (90.00M USDT) from an unlabeled address 0x5754\u2026B949.",
-   "content_text": "Bitfinex: Hot Wallet received $89.9M (90.00M USDT) from an unlabeled address 0x5754\u2026B949. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-07T01:35:35Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 30
    }
   }
  ]
