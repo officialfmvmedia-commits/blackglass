@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-25T01:40:41.440969Z",
+ "generated": "2026-12-25T08:49:06.109782Z",
  "threat": 60,
  "counts": {
   "addresses": 221,
   "clusters": 16,
-  "alerts": 2432,
+  "alerts": 2435,
   "candidates": 1315,
-  "alerts_30d": 308,
+  "alerts_30d": 306,
   "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 858,
+   "exchange": 861,
    "lazarus": 1552,
    "hack": 22
   },
-  "registry_wallets": 457,
+  "registry_wallets": 419,
   "exchanges": 19,
   "incidents": 40,
-  "new_this_run": 1,
+  "new_this_run": 3,
   "flagged_hack_addresses": 60329
  },
  "sources": [
@@ -67,8 +67,9 @@
   {
    "name": "etherscan-labels: arbiscan",
    "url": "https://raw.githubusercontent.com/brianleect/etherscan-labels/main/data/arbiscan/combined/combinedAccountLabels.json",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": null,
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   {
    "name": "etherscan-labels: optimism",
@@ -85,8 +86,9 @@
   {
    "name": "etherscan-labels: bscscan",
    "url": "https://raw.githubusercontent.com/brianleect/etherscan-labels/main/data/bscscan/combined/combinedAccountLabels.json",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "count": null,
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   {
    "name": "etherscan-labels: avalanche",
@@ -128,7 +130,7 @@
    "name": "Blockscout Ethereum (exchange + incident polling)",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 64
+   "count": 70
   },
   {
    "name": "Blockscout Optimism (exchange polling)",
