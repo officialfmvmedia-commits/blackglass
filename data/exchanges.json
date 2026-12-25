@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:24:49.730238Z",
+ "generated": "2026-12-25T21:31:52.983813Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -22,13 +22,13 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 3354112,
+   "flow_out_usd": 0,
    "biggest": {
-    "usd": 3144480.0,
-    "text": "30.00M SUPER out to Binance 28",
-    "tx": "https://eth.blockscout.com/tx/0xb968ee53dc1ddcee6382876c7aac70208cd181e793729d77b046e9648c5a2a6d"
+    "usd": 0.358548,
+    "text": "6 ARKM in from 0x10A87e\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x593e8b61f22be68379be318977bbe47f6e6166f92b6509df2b30823587e64972"
    },
-   "alerts_24h": 1,
+   "alerts_24h": 0,
    "anomaly": false
   },
   {
@@ -65,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 176547492,
-   "flow_out_usd": 130500580,
+   "flow_in_usd": 241422767,
+   "flow_out_usd": 331298140,
    "biggest": {
-    "usd": 159921440.0,
-    "text": "160.00M USDT in from 0x575428\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xf4f2ba60a147515e7a1c39382a11a89744387bf137f91e7a22a81d866da83226"
+    "usd": 208498550.784,
+    "text": "208.59M USDT out to 0x575428\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xb1ae1b571cd80bc1740bf0eb0acd5fbee20fb24aee2c69754d17ab085d9d056d"
    },
-   "alerts_24h": 6,
+   "alerts_24h": 10,
    "anomaly": false
   },
   {
@@ -90,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 119,
-   "flow_out_usd": 1125,
+   "flow_in_usd": 604,
+   "flow_out_usd": 1143,
    "biggest": {
-    "usd": 482.10997047328,
-    "text": "482.4 USDT0 out to 0x4472Cd\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x656f3f3227c999578403aa727ecba5347e9c0ac1ca971720524ca7319ab59033"
+    "usd": 850.472890939,
+    "text": "851 USDT0 out to 0x04029c\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0x8878bf76c897a88d692aa008a77c3f9633490f058897d6c9d928b47e93f53535"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,12 +129,12 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 74718,
-   "flow_out_usd": 145565,
+   "flow_in_usd": 1299469,
+   "flow_out_usd": 71422,
    "biggest": {
-    "usd": 26608.74438173529,
-    "text": "192,509 CRV out to 0xf7E6C6\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x15d90cfc61a486757bbaf0c705b1ea30f590db55e743f52142d2735b179dd3f6"
+    "usd": 1131095.042304,
+    "text": "1.13M USDT in from 0x5f2d3A\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xd1704989eb55a49ade48d3cba3c4c7ff40d4a3d894a0ead8d368614a3fea8192"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -186,13 +186,9 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 2158884,
-   "flow_out_usd": 1031554,
-   "biggest": {
-    "usd": 2158883.913654,
-    "text": "1,371 ETH in from Crypto.com 5",
-    "tx": "https://eth.blockscout.com/tx/0x51bccda5d1824f66afce021a43cfae676945d7fd2a6d9148987a36b8a3b50792"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -224,13 +220,9 @@
     "unspecified": 12
    },
    "monitored": true,
-   "flow_in_usd": 5086,
-   "flow_out_usd": 164213,
-   "biggest": {
-    "usd": 41963.08298097934,
-    "text": "41,975 USDC out to 0x062ED4\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x656598b791f02a7f074c93e3492f22312b070b5985ece42d42aa1a646e799332"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -299,13 +291,9 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 2416974,
-   "flow_out_usd": 6820563,
-   "biggest": {
-    "usd": 3018658.251258,
-    "text": "1,917 ETH out to Gate.io",
-    "tx": "https://eth.blockscout.com/tx/0x261047217e14d421f26180e39b776a2d7bb2c25582d8b6f082bc001c3b9bd1d0"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },

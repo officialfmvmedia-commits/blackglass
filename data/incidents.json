@@ -1,6 +1,144 @@
 {
- "generated": "2026-12-25T16:24:49.730238Z",
+ "generated": "2026-12-25T21:31:52.983813Z",
  "incidents": [
+  {
+   "id": "H9291",
+   "name": "Coinbase",
+   "date": "2026-12-25",
+   "amount_usd": null,
+   "chains": [],
+   "technique": "Deposit Logic Flaw",
+   "classification": "Protocol Logic",
+   "description": "An attacker exploited a deposit processing bug in Coinbase's platform to take an undisclosed amount of corporate funds. On-chain analysts estimated related withdrawals at $80-86 million, which Coinbase has not confirmed. Coinbase reported that its systems and accounts were not breached and that customer funds and business operations were unaffected. The company patched the vulnerability and initiated efforts to recover the stolen funds.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HSifi",
+   "name": "Sifi",
+   "date": "2026-12-25",
+   "amount_usd": 234000,
+   "chains": [
+    "Polygon",
+    "Ethereum",
+    "Optimism"
+   ],
+   "technique": "Missing Input Validation",
+   "classification": "Input Validation",
+   "description": "A vulnerability in Sifi's WarpLink contract allowed attackers to overwrite internal memory through an insufficiently validated caller-supplied amountOffset parameter. According to SlowMist, the attackers manipulated the payer and amount values stored in TransientState, enabling unauthorized ERC-20 transfers from wallets with existing token approvals. The exploit affected multiple networks.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H7790",
+   "name": "HypeZion Finance",
+   "date": "2026-12-25",
+   "amount_usd": 37900,
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "HypeZion Finance suffered a series of flash loan attacks that depleted the protocol's available liquidity. The team reported bearing approximately 99.8503% of the total losses, as it provided most of the liquidity during the protocol's public beta. The incident rendered withdrawals and redemptions unavailable. HypeZion Finance announced its permanent shutdown and stated that it was unable to compensate affected users. The underlying vulnerability has not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H2364",
+   "name": "Butter Network",
+   "date": "2026-12-24",
+   "amount_usd": 3300000,
+   "chains": [
+    "Ethereum",
+    "BSC",
+    "Arbitrum",
+    "Base",
+    "Polygon",
+    "Optimism",
+    "Tron"
+   ],
+   "technique": "Missing Input Validation",
+   "classification": "Input Validation",
+   "description": "Butter Network's legacy Router V3 contract was exploited across multiple networks, allowing unauthorized transfers from wallets with existing token approvals. According to Defimon's technical analysis, insufficient bounds validation of a caller-controlled memory offset in the swapAndCall function allowed manipulation of call data after security checks had been performed, bypassing restrictions on token transfers. Multiple addresses subsequently exploited the vulnerable contract. Butter Network advised users to revoke outstanding approvals across all affected networks.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HOnyx",
+   "name": "Onyx",
+   "date": "2026-12-24",
+   "amount_usd": 29200,
+   "chains": [
+    "Onyx"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "An attacker exploited a vulnerability in Onyx's validator software, enabling unauthorized transfers from 11 smart contracts, including its staking and wXCN contracts. Preliminary findings identified the NFT royalty fee mechanism inherited from Hedera Token Service as the source of the vulnerability. Bridge safeguards contained approximately 99.85% of the affected XCN, while a portion of the assets reached Ethereum. Onyx suspended public transaction processing, bridge payouts and staking withdrawals, and committed to reimbursing confirmed losses.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "Hchain#gnoland",
+   "name": "Gno.land (wugnot)",
+   "date": "2026-12-24",
+   "amount_usd": 28800,
+   "chains": [
+    "Gno.land"
+   ],
+   "technique": "Caller Impersonation",
+   "classification": "Access Control",
+   "description": "An attacker exploited a software vulnerability affecting Gno.land's wrapped GNOT (wugnot) contract, impersonating a GnoSwap pool address to obtain an unbacked wugnot balance. The attacker redeemed the balance for 1,000,000 GNOT from the contract's reserve and transferred the assets to MEXC. Gno.land temporarily disabled GNOT transfers and new package approvals (GPAS) while developing a fix, and froze an address used in the attack. MEXC restricted the associated user account, and the Gno.land team committed to restoring the affected reserve. GnoSwap's own contracts were not exploited.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "HCoTrader (Bancor LM fund)",
    "name": "CoTrader (Bancor LM fund)",
@@ -100,6 +238,28 @@
    "technique": "Key Leaked via Infrastructure",
    "classification": "Frontend & Infrastructure",
    "description": "An attacker exploited a reported command injection vulnerability in Evernode's Sashimono host software through malicious lease requests, gaining access to private keys stored on host servers. The compromised credentials were used to withdraw EVR and XAH from approximately 2,049 accounts between December 21 and 23, 2026, and to deregister 335 hosts to collect their registration deposits. The attacker subsequently exploited Evernode's registry to trigger unauthorized payouts of approximately 2.68 million additional EVR within four hours. Evernode announced that it would shut down the current network and relaunch with a new token based on balances from before the first attack.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H4946",
+   "name": "Saturn Swap",
+   "date": "2026-12-22",
+   "amount_usd": null,
+   "chains": [
+    "Cardano"
+   ],
+   "technique": "Key Leaked via Infrastructure",
+   "classification": "Frontend & Infrastructure",
+   "description": "Saturn Swap suspended operations following a breach of its server provider that exposed secondary keys associated with liquidity contracts. On December 24, the protocol introduced a self-service withdrawal interface allowing users to withdraw outstanding orders and liquidity using their own wallets. Users with liquidity contracts were advised to withdraw their assets immediately. No unauthorized asset transfers or financial losses have been publicly confirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -718,160 +878,6 @@
    "technique": "Unknown",
    "classification": "Protocol Logic",
    "description": "On December 14, 2026, Lavarage experienced an exploit affecting the lending portions of its SOL and USDC staking pools on Solana. Approximately $262,000 in assets was reportedly withdrawn through unauthorized transactions, although the underlying vulnerability has not yet been disclosed. Lavarage paused the protocol while keeping selling and loan repayments available, and began investigating with the Solana Incident Response Network. The team subsequently traced stolen assets to Ethereum, where portions were transferred through Tornado Cash and to centralized exchanges.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HNiftyConnect",
-   "name": "NiftyConnect",
-   "date": "2026-12-14",
-   "amount_usd": 12900,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Signature Verification Flaw",
-   "classification": "Input Validation",
-   "description": "On December 14, 2026, NiftyConnect's legacy NFT marketplace contract on Ethereum was exploited through an order authorization vulnerability. The contract permitted orders to execute without verifying that the NFT owner had authorized the sale, allowing attackers to transfer assets using collection-wide approvals granted by users several years earlier. Anceta initially identified 372 NFTs transferred from 78 owners, while subsequent research identified additional activity involving the marketplace and an older contract. Some NFTs were sold, while the purpose of a separate wallet's large-scale transfers remained unconfirmed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H9216",
-   "name": "Choice Exchange CLMM",
-   "date": "2026-12-13",
-   "amount_usd": 36800,
-   "chains": [
-    "Injective"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On December 13, 2026, Choice Exchange experienced an exploit affecting 15 v1 concentrated-liquidity pools on Injective. An attacker exploited a vulnerability shared by the v1 CLMM pool contracts, withdrawing approximately $36,800 in assets over a 19-minute period. Choice advised liquidity providers to withdraw from all v1 CLMM pools while the vulnerability remained unresolved. The team reported that Choice v2 uses separate contracts and was unaffected, with no evidence of exploitation involving its standard v1 XYK pools.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HBitpanda",
-   "name": "Bitpanda",
-   "date": "2026-12-12",
-   "amount_usd": 37000000,
-   "chains": [
-    "Kaspa"
-   ],
-   "technique": "Weak Key Generation",
-   "classification": "Key Compromise",
-   "description": "On December 12, 2026, approximately 1.586 billion KAS was transferred without authorization from a Bitpanda custodial wallet on Kaspa in four transactions. Bitpanda attributed the transfer to the signing vulnerability in older Ledger applications, whose biased signing nonces allowed the wallet's private key to be reconstructed from previously published signatures; Bitpanda stated that its own custody systems and the Kaspa protocol were not compromised. The recipient publicly described the transfer as a protective rescue and said the assets would be returned after ownership verification. Bitpanda said customer KAS balances were unaffected and remained redeemable 1:1.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6493",
-   "name": "Hylo Protocol",
-   "date": "2026-12-11",
-   "amount_usd": 5190000,
-   "chains": [
-    "Solana"
-   ],
-   "technique": "Spot Price Manipulation",
-   "classification": "Oracle Manipulation",
-   "description": "On December 11, 2026, Hylo experienced an exploit on Solana involving a discrepancy between the live hyloSOL exchange rate and the rate periodically stored by the protocol. The attacker manipulated the underlying staking pool's exchange rate by approximately 13%, then executed eleven flash-loan-funded selling rounds over about 12 seconds to exchange hyloSOL at inflated valuations. The resulting rebalancing losses caused approximately 9.86 million hyUSD to be burned from the Earn Pool, with Hylo estimating approximately $5.19 million in net attacker proceeds. The protocol activated its emergency pause mechanism and began tracing the funds with security firms.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H3117",
-   "name": "Astroport",
-   "date": "2026-12-08",
-   "amount_usd": 6850,
-   "chains": [
-    "Terra2"
-   ],
-   "technique": "Spot Price Manipulation",
-   "classification": "Oracle Manipulation",
-   "description": "On December 8, 2026, two Astroport concentrated-liquidity pools on Terra experienced an exploit involving their internal price oracles. A series of deposits and withdrawals introduced artificial price observations that were later incorporated into the pools' oracle calculations, causing liquidity to be repositioned around inaccurate valuations. Subsequent trades resulted in approximately $6,850 in reported liquidity-provider losses. Astroport upgraded its 166 Terra concentrated-liquidity pools on December 9 and announced plans to compensate affected liquidity providers",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6246",
-   "name": "Skate AMM",
-   "date": "2026-12-08",
-   "amount_usd": null,
-   "chains": [
-    "Skate"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "On December 8, 2026, Skate disclosed a security incident involving a configuration issue in Skate AMM's periphery infrastructure. The team reported that the issue had been resolved, affected liquidity pools had been replenished, and normal operations had resumed without losses to users. The precise technical cause, affected networks, and financial impact have not been publicly established",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H7531",
-   "name": "DorkFi",
-   "date": "2026-12-07",
-   "amount_usd": 9250,
-   "chains": [
-    "Algorand"
-   ],
-   "technique": "Key Leaked via Infrastructure",
-   "classification": "Frontend & Infrastructure",
-   "description": "On December 7, 2026, DorkFi experienced a security incident involving unauthorized access to its off-chain infrastructure and price-feed operations. According to the team's investigation, an externally accessible administrative service was compromised, allowing an operational key to be used to publish inaccurate ALGO prices. The altered valuations enabled borrowing against overstated collateral in two Algorand lending pools, resulting in approximately $9,250 in reported losses. DorkFi paused its lending pools, restored the correct price feed, rotated affected keys, and announced plans to cover the resulting bad debt",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
