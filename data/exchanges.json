@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:31:52.983813Z",
+ "generated": "2026-12-26T01:40:50.174960Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -23,11 +23,7 @@
    "monitored": true,
    "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": {
-    "usd": 0.358548,
-    "text": "6 ARKM in from 0x10A87e\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x593e8b61f22be68379be318977bbe47f6e6166f92b6509df2b30823587e64972"
-   },
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -65,12 +61,12 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 241422767,
-   "flow_out_usd": 331298140,
+   "flow_in_usd": 7338484,
+   "flow_out_usd": 3874109,
    "biggest": {
-    "usd": 208498550.784,
-    "text": "208.59M USDT out to 0x575428\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xb1ae1b571cd80bc1740bf0eb0acd5fbee20fb24aee2c69754d17ab085d9d056d"
+    "usd": 1769141.99983836,
+    "text": "1.77M USDT in from 0x386F6B\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x43b969f068fde7694c0fcff9155fb5ce34ca58ef56483d34be90783da4e801c3"
    },
    "alerts_24h": 10,
    "anomaly": false
@@ -90,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 604,
-   "flow_out_usd": 1143,
+   "flow_in_usd": 492,
+   "flow_out_usd": 153690,
    "biggest": {
-    "usd": 850.472890939,
-    "text": "851 USDT0 out to 0x04029c\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x8878bf76c897a88d692aa008a77c3f9633490f058897d6c9d928b47e93f53535"
+    "usd": 147785.911,
+    "text": "637,000 EDGE out to 0x58edF7\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xa9073d2116c25cf3f96efa24c865224efb83941edb2b77def82e92a464136dd5"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,12 +125,12 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 1299469,
-   "flow_out_usd": 71422,
+   "flow_in_usd": 244489,
+   "flow_out_usd": 236226,
    "biggest": {
-    "usd": 1131095.042304,
-    "text": "1.13M USDT in from 0x5f2d3A\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xd1704989eb55a49ade48d3cba3c4c7ff40d4a3d894a0ead8d368614a3fea8192"
+    "usd": 150012.340716,
+    "text": "150,044 USDC out to 0x75ec4D\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x48be16765c39677f4ae6d9b6237f8be4c27f09a2fc3329de08bdf1319ec4f284"
    },
    "alerts_24h": 0,
    "anomaly": false
