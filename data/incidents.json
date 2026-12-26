@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:40:50.174960Z",
+ "generated": "2026-12-26T08:25:56.292670Z",
  "incidents": [
   {
    "id": "H9291",
@@ -56,6 +56,28 @@
    "technique": null,
    "classification": null,
    "description": "HypeZion Finance suffered a series of flash loan attacks that depleted the protocol's available liquidity. The team reported bearing approximately 99.8503% of the total losses, as it provided most of the liquidity during the protocol's public beta. The incident rendered withdrawals and redemptions unavailable. HypeZion Finance announced its permanent shutdown and stated that it was unable to compensate affected users. The underlying vulnerability has not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H8544",
+   "name": "Umbra Privacy V1",
+   "date": "2026-12-25",
+   "amount_usd": 82450,
+   "chains": [
+    "Solana"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Umbra Privacy's V1 shielded pools on Solana were drained through the program's regular withdrawal function. On-chain records show the main wallet depositing negligible amounts and then withdrawing nearly all of the pools' USDC, USDT, SOL and CASH. Before each large withdrawal, it deployed a temporary program and registered it with Arcium, the confidential computing network Umbra relies on. A second wallet later withdrew most of the remaining balances, although a link between the two wallets has not been established. The V1 program was upgraded approximately eight hours after the drain. The root cause has not been confirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -856,28 +878,6 @@
    "technique": "Liquidation Logic Flaw",
    "classification": "Protocol Logic",
    "description": "On December 14, 2026, Omnipair V1 experienced an exploit affecting its lending and trading pools on Solana. According to CertiK, the attacker liquidated their own borrowing positions, altering the reserves used to calculate swap prices and enabling trades at distorted valuations. Omnipair reported approximately $165,000 stolen from 26 pools, while CertiK independently estimated $155,000 across 27 pools. The protocol placed all V1 pools into reduce-only mode, disabling new borrowing and liquidity deposits while investigating the vulnerability.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H5381",
-   "name": "Lavarage",
-   "date": "2026-12-14",
-   "amount_usd": 262000,
-   "chains": [
-    "Solana"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On December 14, 2026, Lavarage experienced an exploit affecting the lending portions of its SOL and USDC staking pools on Solana. Approximately $262,000 in assets was reportedly withdrawn through unauthorized transactions, although the underlying vulnerability has not yet been disclosed. Lavarage paused the protocol while keeping selling and loan repayments available, and began investigating with the Solana Incident Response Network. The team subsequently traced stolen assets to Ethereum, where portions were transferred through Tornado Cash and to centralized exchanges.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

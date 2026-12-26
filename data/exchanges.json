@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:40:50.174960Z",
+ "generated": "2026-12-26T08:25:56.292670Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -22,8 +22,12 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_out_usd": 2157906,
+   "biggest": {
+    "usd": 2157906.04982,
+    "text": "1.01M AUCTION out to 0x690C3E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x36208e2c52b69bda65f5c80e42360deeb5f83f1479b228529174d1d25ad04b5b"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -61,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 7338484,
-   "flow_out_usd": 3874109,
+   "flow_in_usd": 15802718,
+   "flow_out_usd": 37539782,
    "biggest": {
-    "usd": 1769141.99983836,
-    "text": "1.77M USDT in from 0x386F6B\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x43b969f068fde7694c0fcff9155fb5ce34ca58ef56483d34be90783da4e801c3"
+    "usd": 7995197.85338874,
+    "text": "8.00M USDT out to 0x14681E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x22b9673f123bffeea56f808b1737abdcc4f7c0c5aaa3945af86afe8dcb43fda5"
    },
-   "alerts_24h": 10,
+   "alerts_24h": 9,
    "anomaly": false
   },
   {
@@ -86,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 492,
-   "flow_out_usd": 153690,
+   "flow_in_usd": 106,
+   "flow_out_usd": 373,
    "biggest": {
-    "usd": 147785.911,
-    "text": "637,000 EDGE out to 0x58edF7\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa9073d2116c25cf3f96efa24c865224efb83941edb2b77def82e92a464136dd5"
+    "usd": 148.89421000000002,
+    "text": "149 USDT0 out to 0x7aBF6a\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0x208c188e9bffb8f32e0eb33a4344923d91c4270ef47fa42d7c58fc31a15c68f0"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -108,9 +112,13 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 18884,
+   "flow_out_usd": 18884,
+   "biggest": {
+    "usd": 18883.593270862602,
+    "text": "18,895 USDT out to 0x559432\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x803524cd65fc4246fe0318f0430ac52a82fefe473534cd8dc5424625c695c651"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -125,12 +133,12 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 244489,
-   "flow_out_usd": 236226,
+   "flow_in_usd": 324610,
+   "flow_out_usd": 9404,
    "biggest": {
-    "usd": 150012.340716,
-    "text": "150,044 USDC out to 0x75ec4D\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x48be16765c39677f4ae6d9b6237f8be4c27f09a2fc3329de08bdf1319ec4f284"
+    "usd": 139981.29921844,
+    "text": "140,005 RLUSD in from 0x1B57e6\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xe385fb3827fb35200db6659bb03e838f6e0ec99f1393049701f79cc10ddd0011"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -253,9 +261,13 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 212,
+   "flow_out_usd": 17569,
+   "biggest": {
+    "usd": 12977.017166456,
+    "text": "3.594 PAXG out to 0xAbE854\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xa9d698d16991de80a8a233c8ce1b17020603e26c840241d69f24c008a8484b69"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
