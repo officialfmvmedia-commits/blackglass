@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:12:11.760397Z",
+ "generated": "2026-12-26T19:40:43.069219Z",
  "wallets": [
   {
    "entity": "Coinbase",
@@ -35,11 +35,15 @@
    "address": "0x3f5ce5fbfe3e9af3971dd833d26ba9b5c936f0be",
    "name": "Binance",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -49,11 +53,15 @@
    "address": "0x85b931a32a0725be14285b66f1a22178c672d69b",
    "name": "Binance 10",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -63,11 +71,15 @@
    "address": "0x708396f17127c42383e3b9014072679b2f60b82f",
    "name": "Binance 11",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -77,11 +89,15 @@
    "address": "0xe0f0cfde7ee664943906f17f7f14342e76a5cec7",
    "name": "Binance 12",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -91,11 +107,15 @@
    "address": "0x8f22f2063d253846b53609231ed80fa571bc0c8f",
    "name": "Binance 13",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -105,11 +125,15 @@
    "address": "0x28c6c06298d514db089934071355e5743bf21d60",
    "name": "Binance 14",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -119,11 +143,15 @@
    "address": "0x21a31ee1afc51d94c2efccaa2092ad1028285549",
    "name": "Binance 15",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -133,11 +161,15 @@
    "address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
    "name": "Binance 16",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -147,11 +179,15 @@
    "address": "0x56eddb7aa87536c09ccc2793473599fd21a8b17f",
    "name": "Binance 17",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -161,11 +197,15 @@
    "address": "0x9696f59e4d72e237be84ffd425dcad154bf96976",
    "name": "Binance 18",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -175,11 +215,15 @@
    "address": "0x4d9ff50ef4da947364bb9650892b2554e7be5e2b",
    "name": "Binance 19",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -189,11 +233,15 @@
    "address": "0xd551234ae421e3bcba99a0da6d736074f22192ff",
    "name": "Binance 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -203,11 +251,15 @@
    "address": "0x4976a4a02f38326660d17bf34b431dc6e2eb2327",
    "name": "Binance 20",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -217,11 +269,15 @@
    "address": "0xd88b55467f58af508dbfdc597e8ebd2ad2de49b3",
    "name": "Binance 21",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -231,11 +287,15 @@
    "address": "0x7dfe9a368b6cf0c0309b763bb8d16da326e8f46e",
    "name": "Binance 22",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -245,11 +305,15 @@
    "address": "0x345d8e3a1f62ee6b1d483890976fd66168e390f2",
    "name": "Binance 23",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -259,11 +323,15 @@
    "address": "0xc3c8e0a39769e2308869f7461364ca48155d1d9e",
    "name": "Binance 24",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -273,11 +341,15 @@
    "address": "0x2e581a5ae722207aa59acd3939771e7c7052dd3d",
    "name": "Binance 25",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -287,11 +359,15 @@
    "address": "0x44592b81c05b4c35efb8424eb9d62538b949ebbf",
    "name": "Binance 26",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -329,11 +405,15 @@
    "address": "0x06a0048079ec6571cd1b537418869cde6191d42d",
    "name": "Binance 29",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -343,11 +423,15 @@
    "address": "0x564286362092d8e7936f0549571a803b203aaced",
    "name": "Binance 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -357,11 +441,15 @@
    "address": "0x892e9e24aea3f27f4c6e9360e312cce93cc98ebe",
    "name": "Binance 30",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -371,11 +459,15 @@
    "address": "0x00799bbc833d5b168f0410312d2a8fd9e0e3079c",
    "name": "Binance 31",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -385,11 +477,15 @@
    "address": "0x141fef8cd8397a390afe94846c8bd6f4ab981c48",
    "name": "Binance 32",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -399,11 +495,15 @@
    "address": "0x50d669f43b484166680ecc3670e4766cdb0945ce",
    "name": "Binance 33",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -413,11 +513,15 @@
    "address": "0x2f7e209e0f5f645c7612d7610193fe268f118b28",
    "name": "Binance 34",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -455,11 +559,15 @@
    "address": "0x0681d8db095565fe8a346fa0277bffde9c0edbbf",
    "name": "Binance 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -497,11 +605,15 @@
    "address": "0xfe9e8709d3215310075d67e3ed32a380ccf451c8",
    "name": "Binance 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -511,11 +623,15 @@
    "address": "0x4e9ce36e442e55ecd9025b9a6e0d88485d628a67",
    "name": "Binance 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -525,11 +641,15 @@
    "address": "0xbe0eb53f46cd790cd13851d5eff43d12404d33e8",
    "name": "Binance 7",
    "type": "cold",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -539,11 +659,15 @@
    "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
    "name": "Binance 8",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -553,11 +677,15 @@
    "address": "0x001866ae5b3de6caa5a51543fd9fb64f524f5478",
    "name": "Binance 9",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -581,11 +709,15 @@
    "address": "0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4",
    "name": "Binance JEX",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -651,11 +783,15 @@
    "address": "0x47ac0fb4f2d84898e4d9e7b4dab3c24507a6d503",
    "name": "Binance: Binance-Peg Tokens",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1001,11 +1137,15 @@
    "address": "0x1151314c646ce4e0efd76d1af4760ae66a9fe30f",
    "name": "Bitfinex 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1015,11 +1155,15 @@
    "address": "0x36a85757645e8e8aec062a1dee289c7d615901ca",
    "name": "Bitfinex 10",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1029,11 +1173,15 @@
    "address": "0xc56fefd1028b0534bfadcdb580d3519b5586246e",
    "name": "Bitfinex 11",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1043,11 +1191,15 @@
    "address": "0x0b73f67a49273fc4b9a65dbd25d7d0918e734e63",
    "name": "Bitfinex 12",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1057,11 +1209,15 @@
    "address": "0x482f02e8bc15b5eabc52c6497b425b3ca3c821e8",
    "name": "Bitfinex 13",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1085,11 +1241,15 @@
    "address": "0x742d35cc6634c0532925a3b844bc454e4438f44e",
    "name": "Bitfinex 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1113,11 +1273,15 @@
    "address": "0x876eabf441b2ee5b5b0554fd502a8e0600950cfa",
    "name": "Bitfinex 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1127,11 +1291,15 @@
    "address": "0xdcd0272462140d0a3ced6c4bf970c7641f08cd2c",
    "name": "Bitfinex 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1141,11 +1309,15 @@
    "address": "0x4fdd5eb2fb260149a3903859043e962ab89d8ed4",
    "name": "Bitfinex 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1155,11 +1327,15 @@
    "address": "0x1b29dd8ff0eb3240238bf97cafd6edea05d5ba82",
    "name": "Bitfinex 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1169,11 +1345,15 @@
    "address": "0x30a2ebf10f34c6c4874b0bdd5740690fd2f3b70c",
    "name": "Bitfinex 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1183,11 +1363,15 @@
    "address": "0x3f7e77b627676763997344a1ad71acb765fc8ac5",
    "name": "Bitfinex 8",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1197,11 +1381,15 @@
    "address": "0x59448fe20378357f206880c58068f095ae63d5a5",
    "name": "Bitfinex 9",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1351,11 +1539,15 @@
    "address": "0xab7c74abc0c4d48d1bdad5dcb26153fc8780f83e",
    "name": "Bitfinex: MultiSig 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1365,11 +1557,15 @@
    "address": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
    "name": "Bitfinex: MultiSig 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1379,11 +1575,15 @@
    "address": "0xc61b9bb3a7a0767e3179713f3a5c7a9aedce193c",
    "name": "Bitfinex: MultiSig 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1449,11 +1649,15 @@
    "address": "0x88d34944cf554e9cccf4a24292d891f620e9c94f",
    "name": "Bithumb 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1463,11 +1667,15 @@
    "address": "0x186549a4ae594fc1f70ba4cffdac714b405be3f9",
    "name": "Bithumb 10",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1477,11 +1685,15 @@
    "address": "0xd273bd546b11bd60214a2f9d71f22a088aafe31b",
    "name": "Bithumb 11",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1491,11 +1703,15 @@
    "address": "0x558553d54183a8542f7832742e7b4ba9c33aa1e6",
    "name": "Bithumb 12",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1505,11 +1721,15 @@
    "address": "0x3052cd6bf951449a984fe4b5a38b46aef9455c8e",
    "name": "Bithumb 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1519,11 +1739,15 @@
    "address": "0x2140efd7ba31169c69dfff6cdc66c542f0211825",
    "name": "Bithumb 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1533,11 +1757,15 @@
    "address": "0xa0ff1e0f30b5dda2dc01e7e828290bc72b71e57d",
    "name": "Bithumb 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1547,11 +1775,15 @@
    "address": "0xc1da8f69e4881efe341600620268934ef01a3e63",
    "name": "Bithumb 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1561,11 +1793,15 @@
    "address": "0xb4460b75254ce0563bb68ec219208344c7ea838c",
    "name": "Bithumb 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1575,11 +1811,15 @@
    "address": "0x15878e87c685f866edfaf454be6dc06fa517b35b",
    "name": "Bithumb 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1589,11 +1829,15 @@
    "address": "0x31d03f07178bcd74f9099afebd23b0ae30184ab5",
    "name": "Bithumb 8",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1603,11 +1847,15 @@
    "address": "0xed48dc0628789c2956b1e41726d062a86ec45bff",
    "name": "Bithumb 9",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1617,11 +1865,15 @@
    "address": "0x3fbe1f8fc5ddb27d428aa60f661eaaab0d2000ce",
    "name": "Bithumb: Contract 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1701,11 +1953,15 @@
    "address": "0x00bdb5699745f5b860228c8f939abf1b9ae374ed",
    "name": "Bitstamp 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1715,11 +1971,15 @@
    "address": "0x1522900b6dafac587d499a862861c0869be6e428",
    "name": "Bitstamp 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1729,11 +1989,15 @@
    "address": "0x9a9bed3eb03e386d66f8a29dc67dc29bbb1ccb72",
    "name": "Bitstamp 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1743,11 +2007,15 @@
    "address": "0x059799f2261d37b829c2850cee67b5b975432271",
    "name": "Bitstamp 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1757,11 +2025,15 @@
    "address": "0x4c766def136f59f6494f0969b1355882080cf8e0",
    "name": "Bitstamp 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1771,11 +2043,15 @@
    "address": "0xc5b611f502a0dcf6c3188fd494061ae29b2baa4f",
    "name": "Bitstamp 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1785,11 +2061,15 @@
    "address": "0x964771f6df31eea2d927fa71d7bd78e81bcdce05",
    "name": "Bitstamp: Contract 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1827,11 +2107,15 @@
    "address": "0xfbb1b73c4f0bda4f67dca266ce6ef42f520fbb98",
    "name": "Bittrex",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1841,11 +2125,15 @@
    "address": "0xe94b04a0fed112f3664e45adb2b8915693dd5ff3",
    "name": "Bittrex 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1855,11 +2143,15 @@
    "address": "0x66f820a414680b5bcda5eeca5dea238543f42054",
    "name": "Bittrex 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1911,11 +2203,15 @@
    "address": "0x71660c4005ba85c37ccec55d0c4493e66fe775d3",
    "name": "Coinbase 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -1995,11 +2291,15 @@
    "address": "0x503828976d22510aad0201ac7ec88293211d23da",
    "name": "Coinbase 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2009,11 +2309,15 @@
    "address": "0xddfabcdc4d8ffc6d5beaf154f18b778f892a0740",
    "name": "Coinbase 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2023,11 +2327,15 @@
    "address": "0x3cd751e6b0078be393132286c442345e5dc49699",
    "name": "Coinbase 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2037,11 +2345,15 @@
    "address": "0xb5d85cbf7cb3ee0d56b3bb207d5fc4b82f43f511",
    "name": "Coinbase 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2051,11 +2363,15 @@
    "address": "0xeb2629a2734e272bcc07bda959863f316f4bd4cf",
    "name": "Coinbase 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2261,11 +2577,15 @@
    "address": "0x167a9333bf582556f35bd4d16a7e80e191aa6476",
    "name": "Coinone",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2275,11 +2595,15 @@
    "address": "0x1e2fcfd26d36183f1a5d90f0e6296915b02bcb40",
    "name": "Coinone 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2317,11 +2641,15 @@
    "address": "0x61edcdf5bb737adffe5043706e7c5bb1f1a56eea",
    "name": "Gemini 3",
    "type": "cold",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2359,11 +2687,15 @@
    "address": "0x6262998ced04146fa42253a5c0af90ca02dfd2a3",
    "name": "Crypto.com",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2373,11 +2705,15 @@
    "address": "0x46340b20830761efd32832a74d7169b29feb9758",
    "name": "Crypto.com 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2639,11 +2975,15 @@
    "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "name": "Gate.io",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2653,11 +2993,15 @@
    "address": "0xab5c66752a9e8167967685f1450532fb96d5d24f",
    "name": "Huobi 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2667,11 +3011,15 @@
    "address": "0x6cc5f688a315f3dc28a7781717a9a798a59fda7b",
    "name": "OKX",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2695,11 +3043,15 @@
    "address": "0xd24400ae8bfebb18ca49be86258a3c749cf46853",
    "name": "Gemini",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2709,11 +3061,15 @@
    "address": "0x6fc82a5fe25a5cdb58bc74600a40a69c065263f8",
    "name": "Gemini 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2723,11 +3079,15 @@
    "address": "0x5f65f7b609678448494de4c87521cdf6cef1e932",
    "name": "Gemini 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2737,11 +3097,15 @@
    "address": "0xb302bfe9c246c6e150af70b1caaa5e3df60dac05",
    "name": "Gemini 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2751,11 +3115,15 @@
    "address": "0x8d6f396d210d385033b348bcae9e4f9ea4e045bd",
    "name": "Gemini 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2765,11 +3133,15 @@
    "address": "0xd69b0089d9ca950640f5dc9931a41a5965f00303",
    "name": "Gemini 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2821,11 +3193,15 @@
    "address": "0x7793cd85c11a924478d358d49b05b37e91b5810f",
    "name": "Gate.io 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2835,11 +3211,15 @@
    "address": "0x1c4b70a3968436b9a0a9cf5205c787eb81bb558c",
    "name": "Gate.io 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2877,11 +3257,15 @@
    "address": "0xd793281182a0e3e023116004778f45c29fc14f19",
    "name": "Gate.io: Contract",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2905,11 +3289,15 @@
    "address": "0x07ee55aa48bb72dcc6e9d78256648910de513eca",
    "name": "Gemini: Contract 1",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -2989,11 +3377,15 @@
    "address": "0xe93381fb4c4f14bda253907b18fad305d799241a",
    "name": "Huobi 10",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3003,11 +3395,15 @@
    "address": "0xfa4b5be3f2f84f56703c42eb22142744e95a2c58",
    "name": "Huobi 11",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3017,11 +3413,15 @@
    "address": "0x46705dfff24256421a05d056c29e81bdc09723b8",
    "name": "Huobi 12",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3031,11 +3431,15 @@
    "address": "0x32598293906b5b17c27d657db3ad2c9b3f3e4265",
    "name": "Huobi 13",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3045,11 +3449,15 @@
    "address": "0x5861b8446a2f6e19a067874c133f04c578928727",
    "name": "Huobi 14",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3059,11 +3467,15 @@
    "address": "0x926fc576b7facf6ae2d08ee2d4734c134a743988",
    "name": "Huobi 15",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3073,11 +3485,15 @@
    "address": "0xeec606a66edb6f497662ea31b5eb1610da87ab5f",
    "name": "Huobi 16",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3087,11 +3503,15 @@
    "address": "0x7ef35bb398e0416b81b019fea395219b65c52164",
    "name": "Huobi 17",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3101,11 +3521,15 @@
    "address": "0x229b5c097f9b35009ca1321ad2034d4b3d5070f6",
    "name": "Huobi 18",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3115,11 +3539,15 @@
    "address": "0xd8a83b72377476d0a66683cde20a8aad0b628713",
    "name": "Huobi 19",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3129,11 +3557,15 @@
    "address": "0x6748f50f686bfbca6fe8ad62b22228b87f31ff2b",
    "name": "Huobi 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3143,11 +3575,15 @@
    "address": "0x90e9ddd9d8d5ae4e3763d0cf856c97594dea7325",
    "name": "Huobi 20",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3171,11 +3607,15 @@
    "address": "0x6f48a3e70f0251d1e83a989e62aaa2281a6d5380",
    "name": "Huobi 22",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3185,11 +3625,15 @@
    "address": "0xf056f435ba0cc4fcd2f1b17e3766549ffc404b94",
    "name": "Huobi 23",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3199,11 +3643,15 @@
    "address": "0x137ad9c4777e1d36e4b605e745e8f37b2b62e9c5",
    "name": "Huobi 24",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3213,11 +3661,15 @@
    "address": "0x5401dbf7da53e1c9dbf484e3d69505815f2f5e6e",
    "name": "Huobi 25",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3227,11 +3679,15 @@
    "address": "0x034f854b44d28e26386c1bc37ff9b20c6380b00d",
    "name": "Huobi 26",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3241,11 +3697,15 @@
    "address": "0x0577a79cfc63bbc0df38833ff4c4a3bf2095b404",
    "name": "Huobi 27",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3255,11 +3715,15 @@
    "address": "0x0c6c34cdd915845376fb5407e0895196c9dd4eec",
    "name": "Huobi 28",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3269,11 +3733,15 @@
    "address": "0x794d28ac31bcb136294761a556b68d2634094153",
    "name": "Huobi 29",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3283,11 +3751,15 @@
    "address": "0xfdb16996831753d5331ff813c29a93c76834a0ad",
    "name": "Huobi 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3311,11 +3783,15 @@
    "address": "0xb4cd0386d2db86f30c1a11c2b8c4f4185c1dade9",
    "name": "Huobi 31",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3325,11 +3801,15 @@
    "address": "0x4d77a1144dc74f26838b69391a6d3b1e403d0990",
    "name": "Huobi 32",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3339,11 +3819,15 @@
    "address": "0x28ffe35688ffffd0659aee2e34778b0ae4e193ad",
    "name": "Huobi 33",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3353,11 +3837,15 @@
    "address": "0xcac725bef4f114f728cbcfd744a731c2a463c3fc",
    "name": "Huobi 34",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3367,11 +3855,15 @@
    "address": "0x73f8fc2e74302eb2efda125a326655acf0dc2d1b",
    "name": "Huobi 35",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3381,11 +3873,15 @@
    "address": "0x0a98fb70939162725ae66e626fe4b52cff62c2e5",
    "name": "Huobi 36",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3395,11 +3891,15 @@
    "address": "0xf66852bc122fd40bfecc63cd48217e88bda12109",
    "name": "Huobi 37",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3409,11 +3909,15 @@
    "address": "0x49517ca7b7a50f592886d4c74175f4c07d460a70",
    "name": "Huobi 38",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3423,11 +3927,15 @@
    "address": "0x58c2cb4a6bee98c309215d0d2a38d7f8aa71211c",
    "name": "Huobi 39",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3437,11 +3945,15 @@
    "address": "0xeee28d484628d41a82d01e21d12e2e78d69920da",
    "name": "Huobi 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3465,11 +3977,15 @@
    "address": "0x5c985e89dde482efe97ea9f1950ad149eb73829b",
    "name": "Huobi 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3479,11 +3995,15 @@
    "address": "0xdc76cd25977e0a5ae17155770273ad58648900d3",
    "name": "Huobi 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3493,11 +4013,15 @@
    "address": "0xadb2b42f6bd96f5c65920b9ac88619dce4166f94",
    "name": "Huobi 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3507,11 +4031,15 @@
    "address": "0xa8660c8ffd6d578f657b72c0c811284aef0b735e",
    "name": "Huobi 8",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3521,11 +4049,15 @@
    "address": "0x1062a747393198f70f71ec65a582423dba7e5ab3",
    "name": "Huobi 9",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3605,11 +4137,15 @@
    "address": "0xfd54078badd5653571726c3370afb127351a6f26",
    "name": "Huobi: Deposit Funder",
    "type": "deposit",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -3619,11 +4155,15 @@
    "address": "0x18916e1a2933cb349145a280473a5de8eb6630cb",
    "name": "Huobi: Deposit Funder 2",
    "type": "deposit",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4165,11 +4705,15 @@
    "address": "0x2910543af39aba0cd09dbb2d50200b3e800a63d2",
    "name": "Kraken",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4179,11 +4723,15 @@
    "address": "0xae2d4617c862309a3d75a0ffb358c7a5009c673f",
    "name": "Kraken 10",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4193,11 +4741,15 @@
    "address": "0x43984d578803891dfa9706bdeee6078d80cfc79e",
    "name": "Kraken 11",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4207,11 +4759,15 @@
    "address": "0x66c57bf505a85a74609d2c83e94aabb26d691e1f",
    "name": "Kraken 12",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4221,11 +4777,15 @@
    "address": "0xda9dfa130df4de4673b89022ee50ff26f6ea73cf",
    "name": "Kraken 13",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4249,11 +4809,15 @@
    "address": "0x0a869d79a7052c7f1b55a8ebabbea3420f0d1e13",
    "name": "Kraken 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4263,11 +4827,15 @@
    "address": "0xe853c56864a2ebe4576a807d26fdc4a0ada51919",
    "name": "Kraken 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4277,11 +4845,15 @@
    "address": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
    "name": "Kraken 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4291,11 +4863,15 @@
    "address": "0xfa52274dd61e1643d2205169732f29114bc240b3",
    "name": "Kraken 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4305,11 +4881,15 @@
    "address": "0x89e51fa8ca5d66cd220baed62ed01e8951aa7c40",
    "name": "Kraken 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4319,11 +4899,15 @@
    "address": "0xc6bed363b30df7f35b601a5547fe56cd31ec63da",
    "name": "Kraken 8",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4333,11 +4917,15 @@
    "address": "0x29728d0efd284d85187362faa2d4d76c2cfc2612",
    "name": "Kraken 9",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4403,11 +4991,15 @@
    "address": "0x2b5634c42055806a59e9107ed44d43c426e58258",
    "name": "KuCoin",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4501,11 +5093,15 @@
    "address": "0x689c56aef474df92d44a1b70850f808488f9769c",
    "name": "KuCoin 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4515,11 +5111,15 @@
    "address": "0xa1d8d972560c2f8144af871db508f0b0b10a3fbf",
    "name": "KuCoin 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4529,11 +5129,15 @@
    "address": "0x4ad64983349c49defe8d7a4686202d24b25d0ce8",
    "name": "KuCoin 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4543,11 +5147,15 @@
    "address": "0x1692e170361cefd1eb7240ec13d048fd9af6d667",
    "name": "KuCoin 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4557,11 +5165,15 @@
    "address": "0xd6216fc19db775df9774a6e33526131da7d19a2c",
    "name": "KuCoin 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4571,11 +5183,15 @@
    "address": "0xe59cd29be3be4461d79c0881d238cbe87d64595a",
    "name": "Kucoin 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4585,11 +5201,15 @@
    "address": "0x899b5d52671830f567bf43a14684eb14e1f945fe",
    "name": "KuCoin 8",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4599,11 +5219,15 @@
    "address": "0xf16e9b0d03470827a95cdfd0cb8a8a3b46969b91",
    "name": "KuCoin 9",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4851,11 +5475,15 @@
    "address": "0x236f9f97e0e62388479bf9e5ba4889e46b0273c3",
    "name": "OKX 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4879,11 +5507,15 @@
    "address": "0xa7efae728d2936e78bda97dc267687568dd593f3",
    "name": "OKX 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4893,11 +5525,15 @@
    "address": "0x2c8fbb630289363ac80705a1a61273f76fd5a161",
    "name": "OKX 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4907,11 +5543,15 @@
    "address": "0x59fae149a8f8ec74d5bc038f8b76d25b136b9573",
    "name": "OKX 5",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4921,11 +5561,15 @@
    "address": "0x98ec059dc3adfbdd63429454aeb0c990fba4a128",
    "name": "OKX 6",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -4935,11 +5579,15 @@
    "address": "0x5041ed759dd4afc3a72b8192c143f72f4724081a",
    "name": "OKX 7",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5075,11 +5723,15 @@
    "address": "0x32be343b94f860124dc4fee278fdcbd38c102d88",
    "name": "Poloniex",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5089,11 +5741,15 @@
    "address": "0x209c4784ab1e8183cf58ca33cb740efbf3fc18ef",
    "name": "Poloniex 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5103,11 +5759,15 @@
    "address": "0xb794f5ea0ba39494ce839613fffba74279579268",
    "name": "Poloniex 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5117,11 +5777,15 @@
    "address": "0xa910f92acdaf488fa6ef02174fb86208ad7722ba",
    "name": "Poloniex 4",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5131,11 +5795,15 @@
    "address": "0xaa9fa73dfe17ecaa2c89b39f0bb2779613c5fc3b",
    "name": "Poloniex: BAT",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5145,11 +5813,15 @@
    "address": "0x2fa2bc2ce6a4f92952921a4caa46b3727d24a1ec",
    "name": "Poloniex: BNT",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5159,11 +5831,15 @@
    "address": "0x31a2feb9b5d3b5f4e76c71d6c92fc46ebb3cb1c1",
    "name": "Poloniex: CVC",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5173,11 +5849,15 @@
    "address": "0x6b71834d65c5c4d8ed158d54b47e6ea4ff4e5437",
    "name": "Poloniex: FOAM",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5187,11 +5867,15 @@
    "address": "0x48d466b7c0d32b61e8a82cd2bcf060f7c3f966df",
    "name": "Poloniex: GNO",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5201,11 +5885,15 @@
    "address": "0x0536806df512d6cdde913cf95c9886f65b1d3462",
    "name": "Poloniex: GNT",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5215,11 +5903,15 @@
    "address": "0x8d451ae5ee8f557a9ce7a9d7be8a8cb40002d5cb",
    "name": "Poloniex: KNC",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5229,11 +5921,15 @@
    "address": "0xbd2ec7c608a06fe975dbdca729e84dedb34ecc21",
    "name": "Poloniex: LOOM",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5243,11 +5939,15 @@
    "address": "0xc0e30823e5e628df8bc9bf2636a347e1512f0ecb",
    "name": "Poloniex: MANA",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5257,11 +5957,15 @@
    "address": "0x65f9b2e4d7aaeb40ffea8c6f5844d5ad7da257e0",
    "name": "Poloniex: NXC",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5271,11 +5975,15 @@
    "address": "0x36b01066b7fa4a0fdb2968ea0256c848e9135674",
    "name": "Poloniex: OMG",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5285,11 +5993,15 @@
    "address": "0xab11204cfeaccffa63c2d23aef2ea9accdb0a0d5",
    "name": "Poloniex: REP",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5299,11 +6011,15 @@
    "address": "0x6795cf8eb25585eadc356ae32ac6641016c550f2",
    "name": "Poloniex: SNT",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5313,11 +6029,15 @@
    "address": "0xfbf2173154f7625713be22e0504404ebfe021eae",
    "name": "Poloniex: STORJ",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5327,11 +6047,15 @@
    "address": "0x6f803466bcd17f44fa18975bf7c509ba64bf3825",
    "name": "Poloniex: USDC",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5341,11 +6065,15 @@
    "address": "0xead6be34ce315940264519f250d8160f369fa5cd",
    "name": "Poloniex: ZRX",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5425,11 +6153,15 @@
    "address": "0x390de26d772d2e2005c6d1d24afc902bae37a4bb",
    "name": "Upbit",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5439,11 +6171,15 @@
    "address": "0xba826fec90cefdf6706858e5fbafcb27a290fbe0",
    "name": "Upbit 2",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5453,11 +6189,15 @@
    "address": "0x5e032243d507c743b061ef021e2ec7fcc6d3ab89",
    "name": "Upbit 3",
    "type": "unspecified",
-   "confidence": "medium",
+   "confidence": "high",
    "sources": [
     {
      "name": "brianleect/etherscan-labels (etherscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    },
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   },
@@ -5584,6 +6324,132 @@
     {
      "name": "brianleect/etherscan-labels (optimism, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/optimism"
+    }
+   ]
+  },
+  {
+   "entity": "Binance",
+   "chain": "POLYGON",
+   "address": "0x082489a616ab4d46d1947ee3f912e080815b08da",
+   "name": "Binance",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "Binance",
+   "chain": "POLYGON",
+   "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+   "name": "Binance: Hot Wallet",
+   "type": "hot",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "Binance",
+   "chain": "POLYGON",
+   "address": "0xe7804c37c13166ff0b37f5ae0bb07a3aebb6e245",
+   "name": "Binance: Hot Wallet 2",
+   "type": "hot",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "Bitfinex",
+   "chain": "POLYGON",
+   "address": "0x876eabf441b2ee5b5b0554fd502a8e0600950cfa",
+   "name": "Bitfinex: MATIC Staking Rewards",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "Binance",
+   "chain": "POLYGON",
+   "address": "0xf537880c505bfa7cda6c8c49d7efa53d45b52d40",
+   "name": "Binance: Deployer",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "HTX",
+   "chain": "POLYGON",
+   "address": "0xd70250731a72c33bfb93016e3d1f0ca160df7e42",
+   "name": "Huobi 1",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "MEXC",
+   "chain": "POLYGON",
+   "address": "0x51e3d44172868acc60d68ca99591ce4230bc75e0",
+   "name": "MEXC.com",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "MEXC",
+   "chain": "POLYGON",
+   "address": "0x576b81f0c21edbc920ad63feeeb2b0736b018a58",
+   "name": "MEXC.com 2",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
+    }
+   ]
+  },
+  {
+   "entity": "Binance",
+   "chain": "POLYGON",
+   "address": "0x9c9e5fd8bbc25984b178fdce6117defa39d2db39",
+   "name": "Binance: BUSD Token",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (polygonscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/polygonscan"
     }
    ]
   },
@@ -6200,6 +7066,76 @@
     {
      "name": "brianleect/etherscan-labels (ftmscan, MIT)",
      "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/ftmscan"
+    }
+   ]
+  },
+  {
+   "entity": "Binance",
+   "chain": "ETH",
+   "address": "0xd5fd1bc99d5801278345e9d29be2225d06c26e93",
+   "name": "Binance 27",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ]
+  },
+  {
+   "entity": "MEXC",
+   "chain": "ETH",
+   "address": "0x3cc936b795a188f0e246cbb2d74c5bd190aecf18",
+   "name": "Mexc.com 3",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ]
+  },
+  {
+   "entity": "MEXC",
+   "chain": "ETH",
+   "address": "0x75e89d5979e4f6fba9f97c104c2f0afb3f1dcb88",
+   "name": "MEXC: Mexc.com",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ]
+  },
+  {
+   "entity": "MEXC",
+   "chain": "ETH",
+   "address": "0x0211f3cedbef3143223d3acf0e589747933e8527",
+   "name": "MEXC: Mexc.com 2",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
+    }
+   ]
+  },
+  {
+   "entity": "WhiteBIT",
+   "chain": "ETH",
+   "address": "0x39f6a6c85d39d5abad8a398310c52e7c374f2ba3",
+   "name": "WhiteBIT",
+   "type": "unspecified",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "dawsbot/eth-labels (exchange, MIT)",
+     "url": "https://github.com/dawsbot/eth-labels"
     }
    ]
   }

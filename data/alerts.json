@@ -1,6 +1,93 @@
 {
- "generated": "2026-12-26T15:12:11.760397Z",
+ "generated": "2026-12-26T19:40:43.069219Z",
  "alerts": [
+  {
+   "id": "ETH:0x0dba317829719c6a5610aa5a01d61527d516885c24183b46c9c884401378595e:15630477.8521",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-26T19:21:11Z",
+   "chain": "ETH",
+   "usd": 15618911,
+   "level": 40,
+   "message": "Bitfinex: Hot Wallet sent $15.6M (15.63M USDT) to an unlabeled address 0xea6D\u2026aE1c.",
+   "counterparty_label": "an unlabeled address 0xea6D\u2026aE1c",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x0dba317829719c6a5610aa5a01d61527d516885c24183b46c9c884401378595e",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
+  {
+   "id": "ETH:0x7de3fbe4e5a9b2cb4bd27072fe23437b1f69906649a376963e3f1bdf1cf9becd:10410232.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-26T18:35:59Z",
+   "chain": "ETH",
+   "usd": 10402528,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet received $10.4M (10.41M USDT) from an unlabeled address 0x6AeA\u20265065.",
+   "counterparty_label": "an unlabeled address 0x6AeA\u20265065",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x7de3fbe4e5a9b2cb4bd27072fe23437b1f69906649a376963e3f1bdf1cf9becd",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x5cdd23ff84e8c455b7a860da0e6b740351d784d43ac81afa09aaf376d53b51ab:12437841.0",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-26T17:16:23Z",
+   "chain": "ETH",
+   "usd": 12428637,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet received $12.4M (12.44M USDT) from an unlabeled address 0x6AeA\u20265065.",
+   "counterparty_label": "an unlabeled address 0x6AeA\u20265065",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x5cdd23ff84e8c455b7a860da0e6b740351d784d43ac81afa09aaf376d53b51ab",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
   {
    "id": "ETH:0x4efdd407c54f12c414c80de704cd7448d46adf17d837408d421f63529451e462:77399798.35",
    "type": "exchange",
