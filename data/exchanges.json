@@ -1,46 +1,44 @@
 {
- "generated": "2026-12-26T08:25:56.292670Z",
+ "generated": "2026-12-26T15:12:11.760397Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
    "entity": "Binance",
-   "wallets": 102,
+   "wallets": 96,
    "chains": {
-    "ETH": 64,
+    "ETH": 63,
     "ARB": 1,
     "OP": 1,
-    "POLYGON": 5,
     "BSC": 27,
     "AVAX": 3,
     "FTM": 1
    },
    "types": {
     "deposit": 11,
-    "unspecified": 66,
+    "unspecified": 62,
     "cold": 1,
-    "hot": 24
+    "hot": 22
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 2157906,
+   "flow_in_usd": 184669352,
+   "flow_out_usd": 46734168,
    "biggest": {
-    "usd": 2157906.04982,
-    "text": "1.01M AUCTION out to 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x36208e2c52b69bda65f5c80e42360deeb5f83f1479b228529174d1d25ad04b5b"
+    "usd": 78159178.52141547,
+    "text": "78.21M USDT in from 0x690C3E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xda9f67117cf32711e85f7efec068ab365d660cc48d2ff02afedaa73499264ce0"
    },
-   "alerts_24h": 0,
+   "alerts_24h": 2,
    "anomaly": false
   },
   {
    "entity": "HTX",
-   "wallets": 90,
+   "wallets": 89,
    "chains": {
     "ETH": 88,
-    "POLYGON": 1,
     "BSC": 1
    },
    "types": {
-    "unspecified": 84,
+    "unspecified": 83,
     "deposit": 6
    },
    "monitored": true,
@@ -52,27 +50,26 @@
   },
   {
    "entity": "Bitfinex",
-   "wallets": 36,
+   "wallets": 35,
    "chains": {
     "ETH": 33,
-    "POLYGON": 1,
     "AVAX": 2
    },
    "types": {
-    "unspecified": 33,
+    "unspecified": 32,
     "cold": 1,
     "hot": 1,
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 15802718,
-   "flow_out_usd": 37539782,
+   "flow_in_usd": 10277198,
+   "flow_out_usd": 7096948,
    "biggest": {
-    "usd": 7995197.85338874,
-    "text": "8.00M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x22b9673f123bffeea56f808b1737abdcc4f7c0c5aaa3945af86afe8dcb43fda5"
+    "usd": 4996494.88008412,
+    "text": "5.00M USDT in from 0x35251B\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x364e6102d2990f53c9b3c37f29621d386b138fb1873953c51aa4c0a509637a8e"
    },
-   "alerts_24h": 9,
+   "alerts_24h": 7,
    "anomaly": false
   },
   {
@@ -90,12 +87,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 106,
-   "flow_out_usd": 373,
+   "flow_in_usd": 69202,
+   "flow_out_usd": 11477,
    "biggest": {
-    "usd": 148.89421000000002,
-    "text": "149 USDT0 out to 0x7aBF6a\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x208c188e9bffb8f32e0eb33a4344923d91c4270ef47fa42d7c58fc31a15c68f0"
+    "usd": 56954.122040199996,
+    "text": "57,000 USDT0 in from 0x6E274c\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0xb4ba3b60d9443af79bb9c2961ea2e0b999864820541f4bfe5f7d6917d5419689"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -112,13 +109,9 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 18884,
-   "flow_out_usd": 18884,
-   "biggest": {
-    "usd": 18883.593270862602,
-    "text": "18,895 USDT out to 0x559432\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x803524cd65fc4246fe0318f0430ac52a82fefe473534cd8dc5424625c695c651"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -133,13 +126,9 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 324610,
-   "flow_out_usd": 9404,
-   "biggest": {
-    "usd": 139981.29921844,
-    "text": "140,005 RLUSD in from 0x1B57e6\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xe385fb3827fb35200db6659bb03e838f6e0ec99f1393049701f79cc10ddd0011"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -247,31 +236,6 @@
    "anomaly": false
   },
   {
-   "entity": "MEXC",
-   "wallets": 11,
-   "chains": {
-    "ETH": 4,
-    "POLYGON": 2,
-    "BSC": 3,
-    "AVAX": 1,
-    "FTM": 1
-   },
-   "types": {
-    "unspecified": 10,
-    "hot": 1
-   },
-   "monitored": true,
-   "flow_in_usd": 212,
-   "flow_out_usd": 17569,
-   "biggest": {
-    "usd": 12977.017166456,
-    "text": "3.594 PAXG out to 0xAbE854\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa9d698d16991de80a8a233c8ce1b17020603e26c840241d69f24c008a8484b69"
-   },
-   "alerts_24h": 0,
-   "anomaly": false
-  },
-  {
    "entity": "Bitstamp",
    "wallets": 9,
    "chains": {
@@ -297,6 +261,26 @@
    "types": {
     "unspecified": 7,
     "deposit": 1
+   },
+   "monitored": true,
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
+   "alerts_24h": 0,
+   "anomaly": false
+  },
+  {
+   "entity": "MEXC",
+   "wallets": 6,
+   "chains": {
+    "ETH": 1,
+    "BSC": 3,
+    "AVAX": 1,
+    "FTM": 1
+   },
+   "types": {
+    "unspecified": 5,
+    "hot": 1
    },
    "monitored": true,
    "flow_in_usd": 0,
@@ -348,22 +332,6 @@
    "types": {
     "cold": 1,
     "unspecified": 3
-   },
-   "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
-   "alerts_24h": 0,
-   "anomaly": false
-  },
-  {
-   "entity": "WhiteBIT",
-   "wallets": 1,
-   "chains": {
-    "ETH": 1
-   },
-   "types": {
-    "unspecified": 1
    },
    "monitored": true,
    "flow_in_usd": 0,
