@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-27T16:56:09.050726Z",
+ "generated": "2026-12-27T21:22:00.098108Z",
  "incidents": [
+  {
+   "id": "HMOOAR",
+   "name": "MOOAR",
+   "date": "2026-12-27",
+   "amount_usd": null,
+   "chains": [],
+   "technique": "Unknown",
+   "classification": "Frontend & Infrastructure",
+   "description": "A cyberattack targeting MOOAR's infrastructure resulted in user losses. FSL reported no evidence of compromised user private keys or wallets and confirmed that STEPN and STEPN GO were unaffected. Marathon and FSL Box services were temporarily suspended, and FSL committed to fully compensating verified user losses beginning January 4, 2027.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H3",
    "name": "Curve DEX",
@@ -861,28 +881,6 @@
    "technique": "Liquidation Logic Flaw",
    "classification": "Protocol Logic",
    "description": "On December 16, 2026, Ammalgam experienced a liquidation exploit involving its wPLP siUSD/USDC market on Ethereum. A flaw in the protocol's liquidation logic allowed a position held by its USDC Vault to be liquidated prematurely, resulting in approximately $13,000 in reported losses. The incident was limited to a single vault position, and Ammalgam paused the protocol while investigating and addressing the issue.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H239",
-   "name": "PoolTogether V3",
-   "date": "2026-12-15",
-   "amount_usd": 157000,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Improper Access Control",
-   "classification": "Access Control",
-   "description": "On December 15, 2026, legacy PoolTogether v2 Pod contracts on Ethereum were exploited through an access-control failure involving an EIP-7702 authorization associated with an old deployer account. The authorization delegated the account to Multicall3, enabling unauthorized callers to exercise its remaining ProxyAdmin privileges and upgrade the Pod implementations. The modified contracts then used historical USDC and DAI allowances to transfer assets from users' wallets, with Revoke.cash reporting approximately $157,000 stolen from 478 wallets. The incident affected legacy Pod contracts rather than the current PoolTogether prize-pool implementation.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

@@ -145,6 +145,24 @@
    }
   },
   {
+   "id": "ETH:0xbc969004f3e140233fefb5ed1a445df35e377c0a26cd7b2fef39cb685442c7e8:10000.0",
+   "url": "https://eth.blockscout.com/tx/0xbc969004f3e140233fefb5ed1a445df35e377c0a26cd7b2fef39cb685442c7e8",
+   "title": "[MONITORING] Binance 28 sent $15.9M (10,000 ETH) to an unlabeled address 0x690C\u202691cC.",
+   "content_text": "Binance 28 sent $15.9M (10,000 ETH) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-26T16:15:35Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
    "id": "ETH:0x4efdd407c54f12c414c80de704cd7448d46adf17d837408d421f63529451e462:77399798.35",
    "url": "https://eth.blockscout.com/tx/0x4efdd407c54f12c414c80de704cd7448d46adf17d837408d421f63529451e462",
    "title": "[SAFE] Binance 28 received $77.3M (77.40M USDT) from an unlabeled address 0x690C\u202691cC.",
@@ -2631,23 +2649,6 @@
     "status": "SAFE",
     "basis": "Inbound deposit. Funds entered exchange custody.",
     "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x6d43994640ae54d0994e9b6549aafd898b7cc27a2342a97b9b5ac019fbb57617:7000000.0",
-   "url": "https://eth.blockscout.com/tx/0x6d43994640ae54d0994e9b6549aafd898b7cc27a2342a97b9b5ac019fbb57617",
-   "title": "[SAFE] Binance 8 sent $7.0M (7.00M USDS) to Binance 28.",
-   "content_text": "Binance 8 sent $7.0M (7.00M USDS) to Binance 28. Status: SAFE. Counterparty is Binance 28 (same exchange). Internal transfer. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-10T19:02:23Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 20
    }
   }
  ]
