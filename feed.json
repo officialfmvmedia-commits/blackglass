@@ -5,6 +5,40 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0x6fc4047a47fa58f47211f04096bf989961a18a6822218c38f0f595ca61d4472c:7999997.8521",
+   "url": "https://eth.blockscout.com/tx/0x6fc4047a47fa58f47211f04096bf989961a18a6822218c38f0f595ca61d4472c",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-27T07:09:11Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x4b705da6df32bc67d227b3121c3b3531b5e10e11d89c1de189f014231d354db4:7999997.8521",
+   "url": "https://eth.blockscout.com/tx/0x4b705da6df32bc67d227b3121c3b3531b5e10e11d89c1de189f014231d354db4",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-27T07:08:23Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
    "id": "ETH:0xdfe0408249c174b0e4adfb7ea2fcf9566215d6f58a690731b694d59e94b36e7e:7999997.8521",
    "url": "https://eth.blockscout.com/tx/0xdfe0408249c174b0e4adfb7ea2fcf9566215d6f58a690731b694d59e94b36e7e",
    "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
@@ -2613,40 +2647,6 @@
    "_hackwatch": {
     "status": "SAFE",
     "basis": "Counterparty is Binance 28 (same exchange). Internal transfer.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0xff1842fb4fdbb6228c41eee7cde75847e7b1ed82c0fd37a020b8f51221bdf4e5:10000000.0",
-   "url": "https://eth.blockscout.com/tx/0xff1842fb4fdbb6228c41eee7cde75847e7b1ed82c0fd37a020b8f51221bdf4e5",
-   "title": "[MONITORING] Binance 8 sent $10.0M (10.00M FDUSD) to an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 8 sent $10.0M (10.00M FDUSD) to an unlabeled address 0x690C\u202691cC. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan, https://github.com/dawsbot/eth-labels Labels are heuristic, not attribution.",
-   "date_published": "2026-12-10T18:57:35Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x9659417d39d9bc9f60c3550a0b43745931741fe5e73dc1bd7f13024805a28829:7999997.8521",
-   "url": "https://eth.blockscout.com/tx/0x9659417d39d9bc9f60c3550a0b43745931741fe5e73dc1bd7f13024805a28829",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
-   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-10T10:23:23Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
     "risk": 30
    }
   }

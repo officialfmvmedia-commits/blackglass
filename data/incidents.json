@@ -1,15 +1,64 @@
 {
- "generated": "2026-12-27T02:49:49.278839Z",
+ "generated": "2026-12-27T10:00:17.964020Z",
  "incidents": [
+  {
+   "id": "H3",
+   "name": "Curve DEX",
+   "date": "2026-12-26",
+   "amount_usd": 55000,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "A vulnerability affecting legacy Curve Finance cryptopools using pre-2023 code allowed an attacker to drain approximately $55,000 from the FPI/FRAX pool before protective measures were deployed. On-chain records show the attacker making 51 swaps against the pool in a single transaction. Curve implemented protections involving pool interactions to prevent further exploitation. The protocol reported that the remaining pools were protected and subsequent attack attempts had been unsuccessful. The underlying vulnerability has not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HBOSS Token",
+   "name": "BOSS Token",
+   "date": "2026-12-26",
+   "amount_usd": 36523.36,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Reentrancy",
+   "classification": "Reentrancy",
+   "description": "An attacker exploited a reentrancy vulnerability in the PaymentHub v12 contract, manipulating the ZCHF balance changes used to validate payments for BOSS tokens. According to SlowMist, nested calls made through a malicious ERC-20 token allowed the attacker to acquire 11,125 BOSS while paying substantially less than their quoted purchase value. The attacker subsequently pledged the acquired BOSS as collateral to mint ZCHF and exchanged the proceeds for 23.41 ETH.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H9291",
    "name": "Coinbase",
    "date": "2026-12-25",
-   "amount_usd": null,
-   "chains": [],
+   "amount_usd": 86000000,
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Arbitrum",
+    "Optimism"
+   ],
    "technique": "Deposit Logic Flaw",
    "classification": "Protocol Logic",
-   "description": "An attacker exploited a deposit processing bug in Coinbase's platform to take an undisclosed amount of corporate funds. On-chain analysts estimated related withdrawals at $80-86 million, which Coinbase has not confirmed. Coinbase reported that its systems and accounts were not breached and that customer funds and business operations were unaffected. The company patched the vulnerability and initiated efforts to recover the stolen funds.",
+   "description": "An attacker exploited a deposit processing bug in Coinbase's platform to take an undisclosed amount of corporate funds. On-chain analyses estimated related withdrawals at approximately $86 million, which Coinbase has not confirmed. Most of the funds were swapped for ETH and DAI. Coinbase reported that its systems and accounts were not breached and that customer funds and business operations were unaffected. The company patched the vulnerability and initiated efforts to recover the stolen funds. Security firm Salus reported that Bybit froze approximately 604,095 USDC linked to the attacker, which Bybit has not publicly confirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -78,6 +127,28 @@
    "technique": null,
    "classification": null,
    "description": "Umbra Privacy's V1 shielded pools on Solana were drained through the program's regular withdrawal function. On-chain records show the main wallet depositing negligible amounts and then withdrawing nearly all of the pools' USDC, USDT, SOL and CASH. Before each large withdrawal, it deployed a temporary program and registered it with Arcium, the confidential computing network Umbra relies on. A second wallet later withdrew most of the remaining balances, although a link between the two wallets has not been established. The V1 program was upgraded approximately eight hours after the drain. The root cause has not been confirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HLaunchnodes (Lido)",
+   "name": "Launchnodes (Lido)",
+   "date": "2026-12-25",
+   "amount_usd": null,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Unknown",
+   "classification": "Frontend & Infrastructure",
+   "description": "Launchnodes, an Ethereum node operator participating in Lido's Curated Module, experienced an infrastructure breach, disclosed by Lido on December 25, 2026. As a precaution, Launchnodes and members of Lido's Curated Module Committee initiated an orderly exit of all Launchnodes validators in the Lido protocol, with most of the associated ETH scheduled for migration to other node operators. Lido reported no indication that validator keys were accessed or that slashing risk was elevated, and advised stETH holders that no action was required. The nature and extent of the breach have not been disclosed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -812,72 +883,6 @@
    "technique": "Improper Access Control",
    "classification": "Access Control",
    "description": "On December 15, 2026, legacy PoolTogether v2 Pod contracts on Ethereum were exploited through an access-control failure involving an EIP-7702 authorization associated with an old deployer account. The authorization delegated the account to Multicall3, enabling unauthorized callers to exercise its remaining ProxyAdmin privileges and upgrade the Pod implementations. The modified contracts then used historical USDC and DAI allowances to transfer assets from users' wallets, with Revoke.cash reporting approximately $157,000 stolen from 478 wallets. The incident affected legacy Pod contracts rather than the current PoolTogether prize-pool implementation.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HYYDS",
-   "name": "YYDS",
-   "date": "2026-12-15",
-   "amount_usd": 69121.66,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Spot Price Manipulation",
-   "classification": "Oracle Manipulation",
-   "description": "On December 15, 2026, a trading proxy associated with the YYDS token on BNB Chain was exploited through manipulation of the YYDS/USDT spot price. The proxy executed opposing trades using assets held by an authorized Gnosis Safe, with trade amounts calculated from the liquidity pool's current reserves without an independent reference-price check. Using a flash loan, the attacker repeatedly traded through the proxy, altered the pool price through direct swaps, and subsequently executed additional proxy trades at distorted valuations. The transaction resulted in approximately $69,100 in extracted USDT.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "Hchain#dymension",
-   "name": "Dymension",
-   "date": "2026-12-14",
-   "amount_usd": 379000,
-   "chains": [
-    "Dymension"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "On December 14, 2026, Dymension Hub experienced an exploit that resulted in unauthorized withdrawals of bridged assets from selected liquidity pools and Hub accounts. Approximately $379,000 in USDC, USDT and WETH was stolen. Dymension reported identifying the attack path and activating an eIBC circuit breaker to prevent further exploitation. The team confirmed that DYM tokens, staked assets and RollApp funds were unaffected, with a technical postmortem and remediation plan pending.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H7566",
-   "name": "Omnipair",
-   "date": "2026-12-14",
-   "amount_usd": 165000,
-   "chains": [
-    "Solana"
-   ],
-   "technique": "Liquidation Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "On December 14, 2026, Omnipair V1 experienced an exploit affecting its lending and trading pools on Solana. According to CertiK, the attacker liquidated their own borrowing positions, altering the reserves used to calculate swap prices and enabling trades at distorted valuations. Omnipair reported approximately $165,000 stolen from 26 pools, while CertiK independently estimated $155,000 across 27 pools. The protocol placed all V1 pools into reduce-only mode, disabling new borrowing and liquidity deposits while investigating the vulnerability.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T02:49:49.278839Z",
+ "generated": "2026-12-27T10:00:17.964020Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -42,11 +42,7 @@
    "monitored": true,
    "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": {
-    "usd": 0.005837413730148,
-    "text": "1.00B XAU in from 0x02269f\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xc96e9ba4bbe7369a9c8bdf2eb34d99cfc0f33afc6107e5939b03a5dcd9f61499"
-   },
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -65,12 +61,12 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 6706921,
-   "flow_out_usd": 26615161,
+   "flow_in_usd": 3207710,
+   "flow_out_usd": 30816550,
    "biggest": {
-    "usd": 7994373.853609974,
+    "usd": 7995285.853365113,
     "text": "8.00M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xdfe0408249c174b0e4adfb7ea2fcf9566215d6f58a690731b694d59e94b36e7e"
+    "tx": "https://eth.blockscout.com/tx/0x6fc4047a47fa58f47211f04096bf989961a18a6822218c38f0f595ca61d4472c"
    },
    "alerts_24h": 7,
    "anomaly": false
@@ -90,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 4244,
+   "flow_in_usd": 15,
+   "flow_out_usd": 472,
    "biggest": {
-    "usd": 4241.5070808654755,
-    "text": "2.691 ETH out to 0xdA0ec3\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x406ca99b6a45cbf28f2c41feb43cfb6c23c3ddecdc2b540a260482159c84adf6"
+    "usd": 450.53924425900004,
+    "text": "1,768 WLD out to 0x115FC1\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0xe66b904cb634db3208745a5bc46086b46b104ed6a6989f2128a0cb3ca2b6081f"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -287,13 +283,9 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 731594,
-   "flow_out_usd": 7126393,
-   "biggest": {
-    "usd": 3041498.9546129997,
-    "text": "1,930 ETH out to Gate.io",
-    "tx": "https://eth.blockscout.com/tx/0xee7e8a00f8a76b1be1fa586002d6944c755483bc0f2bb48ec214d56fac02cf98"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
