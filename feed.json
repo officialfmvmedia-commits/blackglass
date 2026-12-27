@@ -5,6 +5,40 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0xdfe0408249c174b0e4adfb7ea2fcf9566215d6f58a690731b694d59e94b36e7e:7999997.8521",
+   "url": "https://eth.blockscout.com/tx/0xdfe0408249c174b0e4adfb7ea2fcf9566215d6f58a690731b694d59e94b36e7e",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-27T01:47:23Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
+   "id": "ETH:0x50b627997933c08ddd8eea0cc07107e0588518d8efe03578cd9dc38f30ff13aa:7999997.8521",
+   "url": "https://eth.blockscout.com/tx/0x50b627997933c08ddd8eea0cc07107e0588518d8efe03578cd9dc38f30ff13aa",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-27T01:46:47Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 30
+   }
+  },
+  {
    "id": "ETH:0x0dba317829719c6a5610aa5a01d61527d516885c24183b46c9c884401378595e:15630477.8521",
    "url": "https://eth.blockscout.com/tx/0x0dba317829719c6a5610aa5a01d61527d516885c24183b46c9c884401378595e",
    "title": "[MONITORING] Bitfinex: Hot Wallet sent $15.6M (15.63M USDT) to an unlabeled address 0xea6D\u2026aE1c.",
@@ -2605,40 +2639,6 @@
    "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
    "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
    "date_published": "2026-12-10T10:23:23Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x6cbf34ef6f8df6d4e5e7ee6fad0f40b6dd6f78c85443673684665f611d2a234b:7999997.8521",
-   "url": "https://eth.blockscout.com/tx/0x6cbf34ef6f8df6d4e5e7ee6fad0f40b6dd6f78c85443673684665f611d2a234b",
-   "title": "[MONITORING] Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
-   "content_text": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-10T10:22:35Z",
-   "tags": [
-    "exchange",
-    "MONITORING",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "MONITORING",
-    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x1fc89f69e5a690d4ff92ac88db9839a2e752fbf59e0623c3ed925545ea74615d:10000000.0",
-   "url": "https://eth.blockscout.com/tx/0x1fc89f69e5a690d4ff92ac88db9839a2e752fbf59e0623c3ed925545ea74615d",
-   "title": "[MONITORING] KuCoin 15 sent $10.0M (10.00M USDT) to an unlabeled address 0x83C4\u2026627e.",
-   "content_text": "KuCoin 15 sent $10.0M (10.00M USDT) to an unlabeled address 0x83C4\u2026627e. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-09T11:05:11Z",
    "tags": [
     "exchange",
     "MONITORING",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:31:26.468625Z",
+ "generated": "2026-12-27T02:49:49.278839Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -23,12 +23,8 @@
    "monitored": true,
    "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": {
-    "usd": 0.007888577398843464,
-    "text": "5.001e-06 ETH in from 0x0e2b8f\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xea8e01db818cfc59c41f339821e7b8501b7cd7d52fc0c053a19425437e3be512"
-   },
-   "alerts_24h": 2,
+   "biggest": null,
+   "alerts_24h": 1,
    "anomaly": false
   },
   {
@@ -46,7 +42,11 @@
    "monitored": true,
    "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": null,
+   "biggest": {
+    "usd": 0.005837413730148,
+    "text": "1.00B XAU in from 0x02269f\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xc96e9ba4bbe7369a9c8bdf2eb34d99cfc0f33afc6107e5939b03a5dcd9f61499"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -65,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 1893098,
-   "flow_out_usd": 1953535,
+   "flow_in_usd": 6706921,
+   "flow_out_usd": 26615161,
    "biggest": {
-    "usd": 1124698.6239989775,
-    "text": "1.13M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x8f3646dee8e552ba8b15253e430f7167ba73bbaaf7c911199875af7f0b7c1c4c"
+    "usd": 7994373.853609974,
+    "text": "8.00M USDT out to 0x14681E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xdfe0408249c174b0e4adfb7ea2fcf9566215d6f58a690731b694d59e94b36e7e"
    },
-   "alerts_24h": 5,
+   "alerts_24h": 7,
    "anomaly": false
   },
   {
@@ -90,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 39,
-   "flow_out_usd": 7516,
+   "flow_in_usd": 0,
+   "flow_out_usd": 4244,
    "biggest": {
-    "usd": 5924.92392,
-    "text": "5,930 USDT0 out to 0x01Fc1c\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0xba9eef12dbb3ece2fa9a1d30be207f7e8c36b7ef73bb6b2e3b5501fb3fa3bf08"
+    "usd": 4241.5070808654755,
+    "text": "2.691 ETH out to 0xdA0ec3\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0x406ca99b6a45cbf28f2c41feb43cfb6c23c3ddecdc2b540a260482159c84adf6"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -114,11 +114,7 @@
    "monitored": true,
    "flow_in_usd": 0,
    "flow_out_usd": 0,
-   "biggest": {
-    "usd": 0.00342195,
-    "text": "1 GROVE in from 0x6E4F39\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x2ab3725ab69f8e331bd049f2adb397c1c4e6825e51dfc2668d4dd9faa63a2148"
-   },
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -133,13 +129,9 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 321102,
-   "flow_out_usd": 51521,
-   "biggest": {
-    "usd": 157732.17830191556,
-    "text": "100 ETH in from 0x38DbAC\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x8894d67bfd81acfdf4a83eaf4e6b1d69933fcc60b5910afc9584584fc587d8ac"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -225,12 +217,8 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 202278,
-   "biggest": {
-    "usd": 79454.26074804942,
-    "text": "79,482 USDC out to 0x062ED4\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xfd6d77913c6da9b391180a44483dd94b5fe75970b1554d694b6979544ad6fe10"
-   },
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -299,12 +287,12 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 130061,
-   "flow_out_usd": 189320,
+   "flow_in_usd": 731594,
+   "flow_out_usd": 7126393,
    "biggest": {
-    "usd": 189310.64425867095,
-    "text": "120 ETH out to 0x5fe771\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x1b338b1e5617a5072be28ffbc45f8126d0cf507bd4fe6e6442de19091b9d7709"
+    "usd": 3041498.9546129997,
+    "text": "1,930 ETH out to Gate.io",
+    "tx": "https://eth.blockscout.com/tx/0xee7e8a00f8a76b1be1fa586002d6944c755483bc0f2bb48ec214d56fac02cf98"
    },
    "alerts_24h": 0,
    "anomaly": false
