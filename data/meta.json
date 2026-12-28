@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-28T09:41:10.378905Z",
- "threat": 61,
+ "generated": "2026-12-28T20:43:41.006246Z",
+ "threat": 60,
  "counts": {
-  "addresses": 135,
+  "addresses": 221,
   "clusters": 16,
-  "alerts": 2463,
-  "candidates": 252,
-  "alerts_30d": 290,
-  "txs_scanned": 1706,
+  "alerts": 2464,
+  "candidates": 1315,
+  "alerts_30d": 277,
+  "txs_scanned": 2783,
   "alerts_by_type": {
-   "exchange": 889,
+   "exchange": 890,
    "lazarus": 1552,
    "hack": 22
   },
   "registry_wallets": 457,
   "exchanges": 19,
   "incidents": 40,
-  "new_this_run": 2,
-  "flagged_hack_addresses": 60384
+  "new_this_run": 1,
+  "flagged_hack_addresses": 60355
  },
  "sources": [
   {
@@ -35,8 +35,8 @@
   {
    "name": "FBI Harmony Horizon attribution (Jan 2023)",
    "url": "https://www.fbi.gov/news/press-releases/fbi-confirms-lazarus-group-cyber-actors-responsible-for-harmonys-horizon-bridge-currency-theft",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 86
   },
   {
    "name": "FBI Atomic Wallet / 2023 heists PSA",
@@ -47,15 +47,15 @@
   {
    "name": "Blockstream Esplora (BTC)",
    "url": "https://blockstream.info/api/",
-   "ok": false,
-   "count": 0,
-   "failed": 39
+   "ok": true,
+   "count": 39,
+   "failed": 0
   },
   {
    "name": "Blockscout Ethereum API",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 77,
+   "count": 163,
    "failed": 0
   },
   {
@@ -110,13 +110,13 @@
    "name": "DefiLlama hacks API",
    "url": "https://api.llama.fi/hacks",
    "ok": true,
-   "count": 1453
+   "count": 1460
   },
   {
    "name": "Elliptic Binance-hack blocklist (CSV)",
    "url": "https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv",
    "ok": true,
-   "count": 60384
+   "count": 60355
   },
   {
    "name": "DefiLlama coin prices",
@@ -128,7 +128,7 @@
    "name": "Blockscout Ethereum (exchange + incident polling)",
    "url": "https://eth.blockscout.com/api/v2/",
    "ok": true,
-   "count": 53
+   "count": 69
   },
   {
    "name": "Blockscout Optimism (exchange polling)",
