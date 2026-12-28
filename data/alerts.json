@@ -1,6 +1,91 @@
 {
- "generated": "2026-12-27T21:22:00.098108Z",
+ "generated": "2026-12-28T01:34:14.856353Z",
  "alerts": [
+  {
+   "id": "ETH:0xbc0d8468768f741a8989d8cb9a9c65766e9c0ba311b43937b0c5552b2d46ef91:6382464.7949",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-28T01:34:23Z",
+   "chain": "ETH",
+   "usd": 6381054,
+   "level": 20,
+   "message": "Coinbase 10 received $6.4M (6.38M USDC) from an unlabeled address 0xb6f2\u20262b0A.",
+   "counterparty_label": "an unlabeled address 0xb6f2\u20262b0A",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xbc0d8468768f741a8989d8cb9a9c65766e9c0ba311b43937b0c5552b2d46ef91",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xed452dbb5a4af60a0c40bcdc2457363be5508260603d6624efa5d16d0ce02d6b:19125455.5225",
+   "type": "exchange",
+   "tags": [
+    "large",
+    "whale"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-28T01:34:23Z",
+   "chain": "ETH",
+   "usd": 19121229,
+   "level": 30,
+   "message": "Coinbase 10 received $19.1M (19.13M USDC) from an unlabeled address 0xC0db\u2026A4D8.",
+   "counterparty_label": "an unlabeled address 0xC0db\u2026A4D8",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xed452dbb5a4af60a0c40bcdc2457363be5508260603d6624efa5d16d0ce02d6b",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2026-12-28T01",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Coinbase",
+   "time": "2026-12-28T01:34:14.856353Z",
+   "chain": "ETH",
+   "usd": 2302017,
+   "level": 70,
+   "message": "Coinbase 10 (ETH) balance down 56%: $4.08M \u2192 $1.78M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
   {
    "id": "ETH:0xf8bb65081551bc96489ef548e330458e6397c3d38224727e984b94fcd5714a7b:20000000.0",
    "type": "exchange",
