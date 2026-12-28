@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:34:14.856353Z",
+ "generated": "2026-12-28T09:41:10.378905Z",
  "scenarios": [
   {
    "id": "C008-20261125",
@@ -81,7 +81,7 @@
   {
    "id": "C006-20261104",
    "cluster": "C006",
-   "title": "OFAC-sanctioned wallets: LAZARUS GROUP",
+   "title": "OFAC-sanctioned wallets: TIAN, Yinyin",
    "start": "2026-11-04T22:35:23Z",
    "end": "2026-11-04T22:35:23Z",
    "chain": "ETH",
@@ -96,8 +96,8 @@
    ],
    "sources": [
     {
-     "name": "OFAC SDN #27307 (DPRK3)",
-     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307"
+     "name": "OFAC SDN #28263 (DPRK3] [CYBER2)",
+     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=28263"
     }
    ]
   },
@@ -154,7 +154,7 @@
   {
    "id": "C001-20260327",
    "cluster": "C001",
-   "title": "Harmony bridge hack funds (FBI-published wallets)",
+   "title": "Bybit hack funds (FBI-published wallets)",
    "start": "2026-03-27T13:45:59Z",
    "end": "2026-03-27T13:45:59Z",
    "chain": "ETH",
@@ -169,15 +169,15 @@
    ],
    "sources": [
     {
-     "name": "FBI Harmony Horizon attribution (Jan 2023)",
-     "url": "https://www.fbi.gov/news/press-releases/fbi-confirms-lazarus-group-cyber-actors-responsible-for-harmonys-horizon-bridge-currency-theft"
+     "name": "FBI IC3 PSA250226 (Bybit, Feb 2025)",
+     "url": "https://www.ic3.gov/PSA/2025/PSA250226"
     }
    ]
   },
   {
    "id": "C003-20260116",
    "cluster": "C003",
-   "title": "OFAC-sanctioned wallets: TIAN, Yinyin",
+   "title": "OFAC-sanctioned wallets: LI, Jiadong",
    "start": "2026-01-16T06:14:28Z",
    "end": "2026-01-16T06:14:28Z",
    "chain": "BTC",
@@ -192,8 +192,8 @@
    ],
    "sources": [
     {
-     "name": "OFAC SDN #28263 (DPRK3] [CYBER2)",
-     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=28263"
+     "name": "OFAC SDN #28264 (DPRK3] [CYBER2)",
+     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=28264"
     }
    ]
   },
@@ -225,13 +225,13 @@
   {
    "id": "C002-20250303",
    "cluster": "C002",
-   "title": "Bybit hack funds (FBI-published wallets)",
+   "title": "OFAC-sanctioned wallets: WU, Huihui",
    "start": "2025-02-25T07:52:59Z",
    "end": "2025-03-03T18:13:47Z",
    "chain": "ETH",
    "events": 240,
-   "what": "240 logged movements between Feb 25, 2025 \u2013 Mar 3, 2025. Latest: FBI-attributed Bybit-hack wallet sent 135.7 ETH to address 0x5c8C\u2026Cffa [cluster C002]. About 4756 ETH went out to 20 new addresses one hop away.",
-   "why": "Fast fan-out: funds split across many wallets quickly.",
+   "what": "240 logged movements between Feb 25, 2025 \u2013 Mar 3, 2025. Latest: FBI-attributed Bybit-hack wallet sent 135.7 ETH to address 0x5c8C\u2026Cffa [cluster C002].",
+   "why": "These wallets are on official public lists, so any movement is worth watching. Nothing here matched a laundering pattern.",
    "confidence": 80,
    "confidence_label": "high",
    "type": "lazarus",
@@ -244,8 +244,8 @@
    ],
    "sources": [
     {
-     "name": "FBI IC3 PSA250226 (Bybit, Feb 2025)",
-     "url": "https://www.ic3.gov/PSA/2025/PSA250226"
+     "name": "OFAC SDN #42496 (DPRK3)",
+     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=42496"
     }
    ]
   },
@@ -304,8 +304,8 @@
    "end": "2024-06-20T15:56:53Z",
    "chain": "BTC",
    "events": 1,
-   "what": "1 logged movement on Jun 20, 2024. Latest: OFAC-listed address (HOANG, Minh Quang) spent 0.0001368 BTC split across 1 output(s) [cluster C015]. About 0.0001368 BTC went out to 1 new address one hop away.",
-   "why": "Peel-chain pattern: small amounts split off step by step.",
+   "what": "1 logged movement on Jun 20, 2024. Latest: OFAC-listed address (HOANG, Minh Quang) spent 0.0001368 BTC split across 1 output(s) [cluster C015].",
+   "why": "These wallets are on official public lists, so any movement is worth watching. Nothing here matched a laundering pattern.",
    "confidence": 65,
    "confidence_label": "medium",
    "type": "lazarus",
@@ -327,8 +327,8 @@
    "end": "2024-02-16T11:18:35Z",
    "chain": "BTC",
    "events": 1,
-   "what": "1 logged movement on Feb 16, 2024. Latest: OFAC-listed address (SINBAD) spent 0.3511 BTC split across 2 output(s) [cluster C012]. About 0.3511 BTC went out to 2 new addresses one hop away.",
-   "why": "Peel-chain pattern: small amounts split off step by step.",
+   "what": "1 logged movement on Feb 16, 2024. Latest: OFAC-listed address (SINBAD) spent 0.3511 BTC split across 2 output(s) [cluster C012].",
+   "why": "These wallets are on official public lists, so any movement is worth watching. Nothing here matched a laundering pattern.",
    "confidence": 65,
    "confidence_label": "medium",
    "type": "lazarus",
@@ -345,13 +345,13 @@
   {
    "id": "C004-20230415",
    "cluster": "C004",
-   "title": "OFAC-sanctioned wallets: WU, Huihui",
+   "title": "OFAC-sanctioned wallets: CHEIL CREDIT BANK",
    "start": "2023-04-15T02:29:56Z",
    "end": "2023-04-15T02:29:56Z",
    "chain": "BTC",
    "events": 1,
-   "what": "1 logged movement on Apr 15, 2023. Latest: OFAC-listed address (WU, Huihui) spent 0.06 BTC split across 1 output(s) [cluster C004]. About 0.06 BTC went out to 1 new address one hop away.",
-   "why": "Peel-chain pattern: small amounts split off step by step.",
+   "what": "1 logged movement on Apr 15, 2023. Latest: OFAC-listed address (WU, Huihui) spent 0.06 BTC split across 1 output(s) [cluster C004].",
+   "why": "These wallets are on official public lists, so any movement is worth watching. Nothing here matched a laundering pattern.",
    "confidence": 75,
    "confidence_label": "high",
    "type": "lazarus",
@@ -360,8 +360,8 @@
    ],
    "sources": [
     {
-     "name": "OFAC SDN #42496 (DPRK3)",
-     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=42496"
+     "name": "OFAC SDN #22985 (DPRK4)",
+     "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22985"
     }
    ]
   },
@@ -373,8 +373,8 @@
    "end": "2022-03-14T14:21:20Z",
    "chain": "BTC",
    "events": 1,
-   "what": "1 logged movement on Mar 14, 2022. Latest: OFAC-listed address (KIM, Sang Man) spent 100.1 BTC split across 2 output(s) [cluster C009]. About 100.1 BTC went out to 2 new addresses one hop away.",
-   "why": "Peel-chain pattern: small amounts split off step by step.",
+   "what": "1 logged movement on Mar 14, 2022. Latest: OFAC-listed address (KIM, Sang Man) spent 100.1 BTC split across 2 output(s) [cluster C009].",
+   "why": "These wallets are on official public lists, so any movement is worth watching. Nothing here matched a laundering pattern.",
    "confidence": 85,
    "confidence_label": "high",
    "type": "lazarus",
