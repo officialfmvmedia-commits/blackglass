@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:43:41.006246Z",
+ "generated": "2026-12-29T03:34:40.959161Z",
  "incidents": [
   {
    "id": "H142",
@@ -280,7 +280,7 @@
    ],
    "technique": null,
    "classification": null,
-   "description": "Umbra Privacy's V1 shielded pools on Solana were drained through the program's regular withdrawal function. On-chain records show the main wallet depositing negligible amounts and then withdrawing nearly all of the pools' USDC, USDT, SOL and CASH. Before each large withdrawal, it deployed a temporary program and registered it with Arcium, the confidential computing network Umbra relies on. A second wallet later withdrew most of the remaining balances, although a link between the two wallets has not been established. The V1 program was upgraded approximately eight hours after the drain. The root cause has not been confirmed.",
+   "description": "Umbra Privacy's V1 shielded pools on Solana were drained through the program's regular withdrawal function. On-chain records show the main wallet depositing negligible amounts and then withdrawing nearly all of the pools' USDC, USDT, SOL and CASH. Before each large withdrawal, it deployed a temporary program and registered it with Arcium, the confidential computing network Umbra relies on. A second wallet later withdrew most of the remaining balances, although a link between the two wallets has not been established. The V1 program was upgraded approximately eight hours after the drain. V1 had been retired in October 2026 but still held funds, and the team shut it down after the incident. According to the team, V2 and V3 were unaffected. The root cause has not been confirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -303,6 +303,28 @@
    "technique": "Unknown",
    "classification": "Frontend & Infrastructure",
    "description": "Launchnodes, an Ethereum node operator participating in Lido's Curated Module, experienced an infrastructure breach, disclosed by Lido on December 25, 2026. As a precaution, Launchnodes and members of Lido's Curated Module Committee initiated an orderly exit of all Launchnodes validators in the Lido protocol, with most of the associated ETH scheduled for migration to other node operators. Lido reported no indication that validator keys were accessed or that slashing risk was elevated, and advised stETH holders that no action was required. The nature and extent of the breach have not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H1444",
+   "name": "Vesta Finance",
+   "date": "2026-12-25",
+   "amount_usd": 92355,
+   "chains": [
+    "Arbitrum"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Two wallets drained Vesta Finance on Arbitrum within five minutes of each other on December 25, 2026. The first used a 90,000 USDC flash loan to mint VST and emptied the reserve that exchanges VST for USDC. The second used a flash loan to mint VST through the same contracts and sold it for USDC. The first wallet had also exploited a Wombat pool on BSC the day before. A link between the two wallets has not been established, and the root cause has not been confirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -375,6 +397,119 @@
    "technique": "Caller Impersonation",
    "classification": "Access Control",
    "description": "An attacker exploited a software vulnerability affecting Gno.land's wrapped GNOT (wugnot) contract, impersonating a GnoSwap pool address to obtain an unbacked wugnot balance. The attacker redeemed the balance for 1,000,000 GNOT from the contract's reserve and transferred the assets to MEXC. Gno.land temporarily disabled GNOT transfers and new package approvals (GPAS) while developing a fix, and froze an address used in the attack. MEXC restricted the associated user account, and the Gno.land team committed to restoring the affected reserve. GnoSwap's own contracts were not exploited.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HPala NFT Marketplace",
+   "name": "Pala NFT Marketplace",
+   "date": "2026-12-24",
+   "amount_usd": 751,
+   "chains": [
+    "Klaytn",
+    "Polygon",
+    "Ethereum"
+   ],
+   "technique": "Missing Input Validation",
+   "classification": "Input Validation",
+   "description": "The contracts of Pala, an NFT marketplace that closed in April 2024, were exploited on Kaia, Polygon and Ethereum to take NFTs and tokens from former users who had never revoked their approvals. The exchange contract executed trades without checking that the owner of the assets had agreed to them. The attacker acted as both buyer and seller and named the victims' wallets as the source of the transfers. The thefts began on Ethereum at 20:41 UTC on December 24, 2026, and ended on Kaia at 01:18 UTC on December 25. Later that day, 9,883 of the NFTs taken on Kaia were moved out of the attacker's wallet through the same contracts, and it is not known whether this was a rescue. The Kaia network itself was not compromised.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H7083",
+   "name": "O2 Exchange",
+   "date": "2026-12-24",
+   "amount_usd": 497000,
+   "chains": [
+    "Fuel"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "A vulnerability in O2 Exchange's spot orderbook contracts allowed an attacker to drain assets from 14 of its 17 markets. According to the team, circuit breakers limited the financial impact, losses were confined to protocol-owned liquidity and user funds were unaffected. The stolen assets were bridged to Ethereum, where the receiving wallet also received the proceeds of the Onyx exploit later the same day. The team deployed fixes and began progressively restoring services, while keeping bridging and spot trading suspended pending additional security reviews. The root cause has not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H6029",
+   "name": "Magic Eden",
+   "date": "2026-12-24",
+   "amount_usd": null,
+   "chains": [
+    "Ethereum",
+    "Base"
+   ],
+   "technique": "Token Approval Abuse",
+   "classification": "Access Control",
+   "description": "An attacker used old approvals to take NFTs from former Magic Eden users on Ethereum and Base. The transfers went through Payment Processor V2, a Limit Break contract that Magic Eden's marketplace used until October 2024 and that had already been exploited in September 2026. Cancelling a listing did not remove the approval, so users who never revoked it remained exposed. The thefts ran from 20:06 to 20:39 UTC on December 24, 2026.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HXimFlow (XMF)",
+   "name": "XimFlow (XMF)",
+   "date": "2026-12-24",
+   "amount_usd": 20310.69,
+   "chains": [
+    "BSC"
+   ],
+   "technique": "Withdrawal Logic Flaw",
+   "classification": "Protocol Logic",
+   "description": "XimFlow's legacy liquidity contract let liquidity positions be opened and withdrawn within the same transaction, with no minimum holding period. An attacker used flash loans to distort the XMF/USDT pool's reserve ratio and withdraw more USDT than they had put in. The team stopped using the contract, said it had refunded the users who took part in LP minting, and announced a replacement with a 24-hour lock.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H1700",
+   "name": "Wombat Exchange",
+   "date": "2026-12-24",
+   "amount_usd": 8600,
+   "chains": [
+    "BSC"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "An attacker used a flash loan to drain BNBx from a Wombat Exchange pool on BSC in a single transaction. They made a large WBNB deposit, swapped 2.90 BNBx for 26.76 BNBx, withdrew the deposit and sold the BNBx for BNB. The same wallet exploited Vesta Finance on Arbitrum the next day. The root cause has not been confirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -531,6 +666,29 @@
    "technique": "Key Leaked via Infrastructure",
    "classification": "Frontend & Infrastructure",
    "description": "Saturn Swap suspended operations following a breach of its server provider that exposed secondary keys associated with liquidity contracts. On December 24, the protocol introduced a self-service withdrawal interface allowing users to withdraw outstanding orders and liquidity using their own wallets. Users with liquidity contracts were advised to withdraw their assets immediately. No unauthorized asset transfers or financial losses have been publicly confirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HCoinTool (MultiSender)",
+   "name": "CoinTool (MultiSender)",
+   "date": "2026-12-22",
+   "amount_usd": 353000,
+   "chains": [
+    "Ethereum",
+    "BSC"
+   ],
+   "technique": "Proxy Upgrade Hijack",
+   "classification": "Access Control",
+   "description": "CoinTool's MultiSender contracts on Ethereum and BSC were taken over through transactions signed by the wallet that controlled them, which installed malicious code and handed ownership to the attacker. The attacker then used existing token approvals to take funds from users and emptied the contracts' own balances. The first wave took place on December 22, 2026, and a second followed on December 27. How the attacker gained the controlling wallet's signature has not been established.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -731,160 +889,6 @@
    "technique": "Token Approval Abuse",
    "classification": "Access Control",
    "description": "Gate Web3 users suffered losses involving outstanding token approvals granted to a deprecated router contract. Gate reported that its wallet infrastructure, users' private keys and currently active router contracts were unaffected. The company committed to fully compensating affected users through direct token distributions to their addresses.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H3071",
-   "name": "QuipuSwap V3",
-   "date": "2026-12-19",
-   "amount_usd": null,
-   "chains": [
-    "Tezos"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "QuipuSwap V3 suffered an exploit affecting its tzBTC/USDt liquidity pool. The protocol reported that losses were limited to the affected pool and that it was working with exchanges and Tether to freeze stolen funds. Trading across all V3 pools was temporarily paused as a precaution, while liquidity withdrawals remained available.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H2858",
-   "name": "GLIF",
-   "date": "2026-12-19",
-   "amount_usd": null,
-   "chains": [
-    "Filecoin"
-   ],
-   "technique": "Frontend Compromise",
-   "classification": "Frontend & Infrastructure",
-   "description": "GLIF's website was compromised between December 19 and December 20, 2026. Malicious code targeted burner wallet credentials and redirected certain deposit and staking transactions. GLIF removed the malicious code and advised users who created, imported or used burner wallets during the affected period to replace their wallet credentials and transfer remaining assets. The protocol reported that its smart contracts were unaffected.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HAuric Network",
-   "name": "Auric Network",
-   "date": "2026-12-18",
-   "amount_usd": null,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Improper Access Control",
-   "classification": "Access Control",
-   "description": "On December 18, 2026, Auric Network's AUSC token contract on Ethereum was exploited through an initialization vulnerability. The attacker repeatedly triggered rebases until the token's scaling factor reached zero, allowing the contract to be reinitialized and its governance authority reassigned. The attacker then modified the total supply and scaling factor to increase their effective token holdings before extracting AUSC from a liquidity pool and withdrawing WETH through liquidity operations. SlowMist reported approximately 26.2 million AUSC and 1.464 WETH involved in the exploit.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HstBNB",
-   "name": "stBNB",
-   "date": "2026-12-18",
-   "amount_usd": 43166,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Unbacked Mint",
-   "classification": "Token & Share Accounting",
-   "description": "The stBNB contract allowed its token supply and liquidity pool balance to be adjusted based on the pool's WBNB reserves without independently verifying backing. An attacker used a flash loan to inflate the reserves, trigger the minting of unbacked stBNB, and extract WBNB from the liquidity pool through the withdrawal function.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6809",
-   "name": "TokenWorks",
-   "date": "2026-12-18",
-   "amount_usd": null,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Arbitrary External Call",
-   "classification": "Access Control",
-   "description": "On December 18, 2026, TokenWorks' FwogStrategy was exploited through the same arbitrary external call vulnerability in the buyTargetNFT() function used against its NFTStrategy contracts on December 5, 2026. Previously authorized Seaport orders allowed the attacker to bypass existing transfer restrictions and sell the strategy's NFT inventory. Approximately 335-336 Fwog NFTs were taken, five of which were sold before the remaining NFTs were permanently frozen in the attacker's wallet. The strategy was subsequently discontinued.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H9705",
-   "name": "Gala Bridge",
-   "date": "2026-12-18",
-   "amount_usd": 4630000,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "Gala Games' cross-chain bridge on Ethereum was exploited, resulting in the unauthorized minting of 3.5 billion GALA and the extraction of approximately $1.82 million in other assets held by the bridge. PeckShield reported that exploit-associated wallets subsequently deposited 2,974 ETH into Tornado Cash. The bridge was paused following the incident. The underlying vulnerability remains unconfirmed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "Hchain#supra",
-   "name": "Supra",
-   "date": "2026-12-18",
-   "amount_usd": 200000,
-   "chains": [
-    "Supra"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "Supra suffered a security incident involving a vulnerability in its mainnet's Native Automation functionality, allowing attackers to extract tokens from 25 accounts. Supra disabled Native Automation, suspended its cross-chain bridge and blocked the identified attacker accounts. The mainnet continued processing transactions normally. The specific underlying vulnerability has not been established.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
