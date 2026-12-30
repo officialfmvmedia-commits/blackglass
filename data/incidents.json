@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-30T18:35:00.511404Z",
+ "generated": "2026-12-30T22:26:07.883903Z",
  "incidents": [
+  {
+   "id": "Hchain#bittensor",
+   "name": "Bittensor",
+   "date": "2026-12-30",
+   "amount_usd": 12360000,
+   "chains": [
+    "Bittensor"
+   ],
+   "technique": "Signature Verification Flaw",
+   "classification": "Input Validation",
+   "description": "An attacker gained unauthorized control of multiple Bittensor accounts through the network's post-quantum key migration mechanism. Preliminary findings from the project's co-founder pointed to a vulnerability in the upstream RISC Zero dependency. The attacker transferred TAO to other networks and sold the bridged assets for ETH. Bittensor halted block production, patched the vulnerability and announced plans to compensate affected users in TAO.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H9108",
+   "name": "Pumper Launchpad",
+   "date": "2026-12-30",
+   "amount_usd": null,
+   "chains": [],
+   "technique": "Key Leaked via Infrastructure",
+   "classification": "Frontend & Infrastructure",
+   "description": "An attacker compromised Pumper's server and gained access to platform-generated wallets, resulting in the theft of user funds. The team advised users to treat all platform-generated wallets, Telegram bot wallets and imported private keys as compromised. Pumper permanently disabled email and social authentication and announced plans to reimburse affected users in full.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H9675",
    "name": "Brasil Bitcoin",
@@ -111,6 +153,50 @@
    "technique": "Caller Impersonation",
    "classification": "Access Control",
    "description": "Ebisu's Bay's TradeShip contract validated server-signed trade authorizations without verifying that the transaction sender matched the designated buyer. An attacker exploited this omission to execute 46 unauthorized purchases and 11 direct trades using existing marketplace approvals, taking tokens and 191 NFTs from 41 wallets. The team suspended affected contract permissions, upgraded TradeShip to enforce caller verification and recovered 154 NFTs from the attacker's wallet.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H3448",
+   "name": "Parallel Lending",
+   "date": "2026-12-28",
+   "amount_usd": 10679,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Withdrawal Logic Flaw",
+   "classification": "Protocol Logic",
+   "description": "An attacker exploited a collateral accounting flaw in Parallel Finance's BAKC/APE staking integration. The protocol allowed staked APE to be withdrawn through a separate account without revalidating the original borrower's health factor. The attacker repeatedly reused the same 848 APE as collateral across 528 borrowing positions, leaving outstanding debt without backing and draining the pool's remaining USDT liquidity.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HNexion (LP Rewards)",
+   "name": "Nexion (LP Rewards)",
+   "date": "2026-12-28",
+   "amount_usd": 840,
+   "chains": [
+    "PulseChain"
+   ],
+   "technique": "Unknown",
+   "classification": "Protocol Logic",
+   "description": "An attacker used a flashloan to exploit a vulnerability in Nexion's LP rewards contract and drained its unclaimed rewards in a single transaction. Users retained custody of their underlying liquidity positions. Due to the existing contracts being non-upgradeable, the team announced plans to deploy replacement contracts and migrate the NEON token through a tax-free 1:1 exchange.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -398,6 +484,31 @@
    "technique": null,
    "classification": null,
    "description": "Two wallets drained Vesta Finance on Arbitrum within five minutes of each other on December 25, 2026. The first used a 90,000 USDC flash loan to mint VST and emptied the reserve that exchanges VST for USDC. The second used a flash loan to mint VST through the same contracts and sold it for USDC. The first wallet had also exploited a Wombat pool on BSC the day before. A link between the two wallets has not been established, and the root cause has not been confirmed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H7787",
+   "name": "Tizi",
+   "date": "2026-12-25",
+   "amount_usd": 224894,
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Sei",
+    "Plume"
+   ],
+   "technique": "Proxy Upgrade Hijack",
+   "classification": "Access Control",
+   "description": "Tizi's privileged owner address was used to replace contract implementations and withdraw USDC across four networks. The proceeds were subsequently consolidated on Ethereum in DAI and ETH. An on-chain message attributed to the Tizi team offered a 20% bounty for the return of the remaining funds. Whether the owner key was compromised or privileged access was intentionally misused remains unconfirmed.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -785,119 +896,6 @@
    "technique": "Key Leaked via Infrastructure",
    "classification": "Frontend & Infrastructure",
    "description": "Saturn Swap suspended operations following a breach of its server provider that exposed secondary keys associated with liquidity contracts. On December 24, the protocol introduced a self-service withdrawal interface allowing users to withdraw outstanding orders and liquidity using their own wallets. Users with liquidity contracts were advised to withdraw their assets immediately. No unauthorized asset transfers or financial losses have been publicly confirmed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HCoinTool (MultiSender)",
-   "name": "CoinTool (MultiSender)",
-   "date": "2026-12-22",
-   "amount_usd": 353000,
-   "chains": [
-    "Ethereum",
-    "BSC"
-   ],
-   "technique": "Proxy Upgrade Hijack",
-   "classification": "Access Control",
-   "description": "CoinTool's MultiSender contracts on Ethereum and BSC were taken over through transactions signed by the wallet that controlled them, which installed malicious code and handed ownership to the attacker. The attacker then used existing token approvals to take funds from users and emptied the contracts' own balances. The first wave took place on December 22, 2026, and a second followed on December 27. How the attacker gained the controlling wallet's signature has not been established.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H6637",
-   "name": "TAC Cross Chain Layer",
-   "date": "2026-12-21",
-   "amount_usd": 4970000,
-   "chains": [
-    "TAC"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "The TON\u2013TAC cross-chain bridge suffered a security incident involving the unauthorized extraction of TAC, USDT, cbBTC, WETH and Re7 vault tokens. According to PeckShield, a portion of the stolen assets was converted into 698.2 ETH and transferred to Ethereum. TAC suspended its bridge and cross-chain routing services while investigating the incident. The underlying vulnerability remains unconfirmed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H4215",
-   "name": "SynFutures V3",
-   "date": "2026-12-21",
-   "amount_usd": 610000,
-   "chains": [
-    "Base"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "SynFutures V3 was exploited on Base through manipulation of a perpetual market's price using a flash loan of approximately 116.5 million USDC. According to Blockaid, the attacker subsequently used 17 helper contracts, each depositing 25,000 USDC and withdrawing approximately 45,500 USDC. Approximately 610,000 USDC was extracted across two transactions. The exploit remained ongoing at the time of disclosure, and the underlying vulnerability has not been confirmed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HReflecto USD (RUSD)",
-   "name": "Reflecto USD (RUSD)",
-   "date": "2026-12-21",
-   "amount_usd": 50000,
-   "chains": [
-    "BSC"
-   ],
-   "technique": "Spot Price Manipulation",
-   "classification": "Oracle Manipulation",
-   "description": "An attacker manipulated the price reference used by RUSD's stabilization mechanism, triggering the issuance of approximately 648,000 RUSD into a liquidity pool through the publicly accessible stabilizeOnly function of the Handler contract. The attacker withdrew a portion of the newly minted RUSD and exchanged it for BNB and USDT, draining the liquidity from RUSD trading pools. Reflecto reported that the affected liquidity was team-owned and that RUSD would not be relaunched in its current form. A non-cash compensation proposal for affected holders was announced, subject to DAO approval.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HDoge.gay Bridge",
-   "name": "Doge.gay Bridge",
-   "date": "2026-12-20",
-   "amount_usd": 4900000,
-   "chains": [
-    "Ethereum",
-    "BSC",
-    "Dogecoin"
-   ],
-   "technique": "Unbacked Cross-Chain Mint",
-   "classification": "Bridge & Cross-Chain",
-   "description": "The Doge.gay cross-chain bridge was exploited through its mint authorization mechanism, resulting in the issuance of unbacked wrapped DOGE across Ethereum and BNB Chain. The attacker sold a portion of the unauthorized supply for ETH and BNB and reportedly redeemed additional tokens for 40 million native DOGE held in the bridge's reserves. SlowMist identified the joinParty function as the minting mechanism and suggested a possible compromise of the authorized signing key or signing service. The exact root cause remains under investigation.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
