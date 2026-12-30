@@ -1,6 +1,90 @@
 {
- "generated": "2026-12-30T01:32:09.590811Z",
+ "generated": "2026-12-30T08:31:49.577637Z",
  "alerts": [
+  {
+   "id": "ETH:0xc4785ba9b20bf5be746edf5cffc00d5260cb77f7091fa4adc83a24812489e194:9314695.92",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-30T08:10:35Z",
+   "chain": "ETH",
+   "usd": 9310225,
+   "level": 20,
+   "message": "Bitfinex: Hot Wallet received $9.3M (9.31M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "counterparty_label": "an unlabeled address 0x386F\u20267F03",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xc4785ba9b20bf5be746edf5cffc00d5260cb77f7091fa4adc83a24812489e194",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0x4dc42f3c6c3a8c80b14b2b6e32c3aff9cb9ec5947d8a318c9e51f2f746c32c2f:5596421.1401",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-30T07:39:11Z",
+   "chain": "ETH",
+   "usd": 5593735,
+   "level": 20,
+   "message": "Bitfinex: Hot Wallet received $5.6M (5.60M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "counterparty_label": "an unlabeled address 0x386F\u20267F03",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0x4dc42f3c6c3a8c80b14b2b6e32c3aff9cb9ec5947d8a318c9e51f2f746c32c2f",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
+  {
+   "id": "ETH:0xceec6936729a845e2ea905630783692832767b11d8b126ae2e3727f5e1f4c7e5:7999997.8521",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2026-12-30T07:32:23Z",
+   "chain": "ETH",
+   "usd": 7996158,
+   "level": 30,
+   "message": "Bitfinex: Hot Wallet sent $8.0M (8.00M USDT) to an unlabeled address 0x1468\u2026B65c.",
+   "counterparty_label": "an unlabeled address 0x1468\u2026B65c",
+   "direction": "out",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xceec6936729a845e2ea905630783692832767b11d8b126ae2e3727f5e1f4c7e5",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "MONITORING",
+   "basis": "Destination is unlabeled. Not linked to any flagged wallet."
+  },
   {
    "id": "ETH:0x87cefa922f12dbc1c0c1a54509b71bf3b8c14c740583952bd71f900bb3836181:20000000.0",
    "type": "exchange",

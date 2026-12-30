@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:32:09.590811Z",
+ "generated": "2026-12-30T08:31:49.577637Z",
  "incidents": [
   {
    "id": "H9675",
@@ -89,6 +89,28 @@
    "technique": null,
    "classification": null,
    "description": "Save, formerly Solend, was exploited on Solana on December 28, 2026, across its Main, Turbo SOL and JLP/SOL/USDC lending pools. In three transactions between 07:10 and 15:08 UTC, one wallet took flash loans, deposited collateral, borrowed against it and posted a price update within the same transaction, keeping the borrowed funds. Save upgraded its lending program at 17:43 UTC and paused deposits and new borrowing, while withdrawals and repayments stayed open. The underlying vulnerability has not been disclosed.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H4496",
+   "name": "Ebisus Bay",
+   "date": "2026-12-28",
+   "amount_usd": 3925,
+   "chains": [
+    "Cronos"
+   ],
+   "technique": "Caller Impersonation",
+   "classification": "Access Control",
+   "description": "Ebisu's Bay's TradeShip contract validated server-signed trade authorizations without verifying that the transaction sender matched the designated buyer. An attacker exploited this omission to execute 46 unauthorized purchases and 11 direct trades using existing marketplace approvals, taking tokens and 191 NFTs from 41 wallets. The team suspended affected contract permissions, upgraded TradeShip to enforce caller verification and recovered 154 NFTs from the attacker's wallet.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -876,28 +898,6 @@
    "technique": "Unbacked Cross-Chain Mint",
    "classification": "Bridge & Cross-Chain",
    "description": "The Doge.gay cross-chain bridge was exploited through its mint authorization mechanism, resulting in the issuance of unbacked wrapped DOGE across Ethereum and BNB Chain. The attacker sold a portion of the unauthorized supply for ETH and BNB and reportedly redeemed additional tokens for 40 million native DOGE held in the bridge's reserves. SlowMist identified the joinParty function as the minting mechanism and suggested a possible compromise of the authorized signing key or signing service. The exact root cause remains under investigation.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H3740",
-   "name": "Kai Finance",
-   "date": "2026-12-20",
-   "amount_usd": 448000,
-   "chains": [
-    "Sui"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "Kai Finance suffered an exploit involving a vulnerability in its lending contracts, resulting in losses across five vaults holding USDC, USDSUI, SUI, DEEP and wBTC. The protocol was paused at 17:05 UTC on December 20, suspending deposits, withdrawals, liquidity position management and liquidations. Kai Finance reported no losses in its remaining vaults and began developing a fix and assessing how to address the losses.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
