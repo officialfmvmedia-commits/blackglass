@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:08:08.841067Z",
+ "generated": "2026-12-31T23:53:52.121856Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,12 +21,12 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 6637365,
-   "flow_out_usd": 220320194,
+   "flow_in_usd": 152,
+   "flow_out_usd": 0,
    "biggest": {
-    "usd": 89920620.0,
-    "text": "90.00M USDT out to 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xede4cb64facdc28c55da5a90910a115d05820e43521b30941a4933f04860930f"
+    "usd": 151.58597124,
+    "text": "151.7 USDT in from 0xfbcD37\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x9949875e93cb7c954064c881d98c2cd767c25c525f9a9deb631e2f769998802f"
    },
    "alerts_24h": 5,
    "anomaly": false
@@ -65,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 148887820,
-   "flow_out_usd": 19248968,
+   "flow_in_usd": 16387860,
+   "flow_out_usd": 43045398,
    "biggest": {
-    "usd": 145571492.6,
-    "text": "145.70M USDT in from 0x189736\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x36725ac9b2c684bb5d7f43fa5bb51725093d18ee9d4a7dd0d8dfa1573de36584"
+    "usd": 29968543.767029997,
+    "text": "30.00M USDT out to 0xCd1dac\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x05807bc3af72898dec5733d3401c4031f3438c1d82dfcdcaa8031cf042a43afe"
    },
-   "alerts_24h": 9,
+   "alerts_24h": 7,
    "anomaly": false
   },
   {
@@ -90,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 748352,
-   "flow_out_usd": 15062,
+   "flow_in_usd": 3204,
+   "flow_out_usd": 53794,
    "biggest": {
-    "usd": 747744.61723565,
-    "text": "748,413 USDT0 in from ERC1967Proxy",
-    "tx": "https://optimism.blockscout.com/tx/0x596020f76c4ee52c4091081861555249a3701d213d093ab67ebf1c243fc700d8"
+    "usd": 49323.469047394035,
+    "text": "49,379 USDT0 out to 0xa13077\u2026",
+    "tx": "https://optimism.blockscout.com/tx/0x2ea03aae20fb46a684a17864879672aad336fc0c41fbb5b62ada21b69014b8a0"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,14 +129,14 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 6507475,
-   "flow_out_usd": 256549,
+   "flow_in_usd": 123686,
+   "flow_out_usd": 115744,
    "biggest": {
-    "usd": 4315201.701958601,
-    "text": "2,729 ETH in from Coinbase 5",
-    "tx": "https://eth.blockscout.com/tx/0xf36068bdb3b452123b40d2b452eadeb445c365a2184e44248c309a140f97ca38"
+    "usd": 79819.78755899536,
+    "text": "50 ETH in from 0xb266f5\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x7a427724c95b6c09d406c7e6aa8f486e941b52ae56f77d63b5bdfceae67adac4"
    },
-   "alerts_24h": 2,
+   "alerts_24h": 1,
    "anomaly": true
   },
   {
@@ -204,8 +204,12 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_out_usd": 80,
+   "biggest": {
+    "usd": 1.59641197625,
+    "text": "0.001 ETH out to 0x8162ac\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x31533c0486e8c45a55aa6c91267618cd94a465de65e1fd14dc8e1214e37256cd"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -257,13 +261,9 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 87126,
-   "flow_out_usd": 962778,
-   "biggest": {
-    "usd": 948906.0,
-    "text": "600 ETH out to 0x9642b2\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xbab3ae8091fb0d89de6c6e1607e8514de3e32688aeaf292d256d63ef77132eea"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -298,8 +298,8 @@
    "flow_in_usd": 0,
    "flow_out_usd": 0,
    "biggest": null,
-   "alerts_24h": 1,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Bittrex",
@@ -362,13 +362,9 @@
     "unspecified": 1
    },
    "monitored": true,
-   "flow_in_usd": 35977,
-   "flow_out_usd": 575,
-   "biggest": {
-    "usd": 4496.031,
-    "text": "4,500 USDT in from 0xfee605\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xf1ee9b92d8f6b86dafa20680369c0b2f05517aaed6a14ea6bc105806342356e0"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   }

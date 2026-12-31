@@ -5,6 +5,41 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "ETH:0x9853ac6aeefeab5be7749664b398a27c641293fd514d76777add2774551565c4:7750000.0",
+   "url": "https://eth.blockscout.com/tx/0x9853ac6aeefeab5be7749664b398a27c641293fd514d76777add2774551565c4",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $7.7M (7.75M USDT) from an unlabeled address 0x6D1a\u202673Fd.",
+   "content_text": "Bitfinex: Hot Wallet received $7.7M (7.75M USDT) from an unlabeled address 0x6D1a\u202673Fd. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-31T22:07:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
+   "id": "ETH:0x05807bc3af72898dec5733d3401c4031f3438c1d82dfcdcaa8031cf042a43afe:29999983.75",
+   "url": "https://eth.blockscout.com/tx/0x05807bc3af72898dec5733d3401c4031f3438c1d82dfcdcaa8031cf042a43afe",
+   "title": "[MONITORING] Bitfinex: Hot Wallet sent $30.0M (30.00M USDT) to an unlabeled address 0xCd1d\u202665FE.",
+   "content_text": "Bitfinex: Hot Wallet sent $30.0M (30.00M USDT) to an unlabeled address 0xCd1d\u202665FE. Status: MONITORING. Destination is unlabeled. Not linked to any flagged wallet. Risk score 40/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2026-12-31T20:07:47Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "large",
+    "whale"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
+    "risk": 40
+   }
+  },
+  {
    "id": "ETH:0x36725ac9b2c684bb5d7f43fa5bb51725093d18ee9d4a7dd0d8dfa1573de36584:145700000.0",
    "url": "https://eth.blockscout.com/tx/0x36725ac9b2c684bb5d7f43fa5bb51725093d18ee9d4a7dd0d8dfa1573de36584",
    "title": "[SAFE] Bitfinex: Hot Wallet received $145.6M (145.70M USDT) from an unlabeled address 0x1897\u2026754a.",
@@ -2613,42 +2648,6 @@
     "status": "MONITORING",
     "basis": "No matching internal transfer found in logged activity. Destination not identified.",
     "risk": 70
-   }
-  },
-  {
-   "id": "ETH:0x79b11e013cb666dbc21c01d7dc2cc3f6d87d074cd47dcdcb670cedb5008990e3:18606104.3934",
-   "url": "https://eth.blockscout.com/tx/0x79b11e013cb666dbc21c01d7dc2cc3f6d87d074cd47dcdcb670cedb5008990e3",
-   "title": "[SAFE] Bitfinex: Hot Wallet sent $18.6M (18.61M USDT) to Bitfinex 2.",
-   "content_text": "Bitfinex: Hot Wallet sent $18.6M (18.61M USDT) to Bitfinex 2. Status: SAFE. Counterparty is Bitfinex 2 (same exchange). Internal transfer. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-17T18:24:23Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Counterparty is Bitfinex 2 (same exchange). Internal transfer.",
-    "risk": 30
-   }
-  },
-  {
-   "id": "ETH:0x5e647a2b94171119ccf5c5685289fd8681e36a44e69a8136f43774c7b5bcf2b8:153700000.0",
-   "url": "https://eth.blockscout.com/tx/0x5e647a2b94171119ccf5c5685289fd8681e36a44e69a8136f43774c7b5bcf2b8",
-   "title": "[SAFE] Bitfinex: Hot Wallet received $153.6M (153.70M USDT) from an unlabeled address 0x1897\u2026754a.",
-   "content_text": "Bitfinex: Hot Wallet received $153.6M (153.70M USDT) from an unlabeled address 0x1897\u2026754a. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 35/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-17T18:23:59Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 35
    }
   }
  ]
