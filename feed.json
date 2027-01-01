@@ -5,6 +5,40 @@
  "feed_url": "https://hackwatch.info/feed.json",
  "items": [
   {
+   "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2027-01-01T21",
+   "url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "title": "[MONITORING] Coinbase 10 (ETH) balance down 55%: $8.30M \u2192 $3.76M between checks.",
+   "content_text": "Coinbase 10 (ETH) balance down 55%: $8.30M \u2192 $3.76M between checks. Status: MONITORING. No matching internal transfer found in logged activity. Destination not identified. Risk score 70/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2027-01-01T21:41:17.800033Z",
+   "tags": [
+    "exchange",
+    "MONITORING",
+    "anomaly"
+   ],
+   "_hackwatch": {
+    "status": "MONITORING",
+    "basis": "No matching internal transfer found in logged activity. Destination not identified.",
+    "risk": 70
+   }
+  },
+  {
+   "id": "ETH:0xa2d0f82fc62cd0b6b36ebb413364cbc16f859ea477bd8e72926203fa8610ad04:7756377.85",
+   "url": "https://eth.blockscout.com/tx/0xa2d0f82fc62cd0b6b36ebb413364cbc16f859ea477bd8e72926203fa8610ad04",
+   "title": "[SAFE] Bitfinex: Hot Wallet received $7.8M (7.76M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "content_text": "Bitfinex: Hot Wallet received $7.8M (7.76M USDT) from an unlabeled address 0x386F\u20267F03. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
+   "date_published": "2027-01-01T17:38:23Z",
+   "tags": [
+    "exchange",
+    "SAFE",
+    "large"
+   ],
+   "_hackwatch": {
+    "status": "SAFE",
+    "basis": "Inbound deposit. Funds entered exchange custody.",
+    "risk": 20
+   }
+  },
+  {
    "id": "drop:ETH:0x0d0707963952f2fba59dd06f2b425ace40b492fe:2027-01-01T14",
    "url": "https://eth.blockscout.com/address/0x0d0707963952f2fba59dd06f2b425ace40b492fe",
    "title": "[MONITORING] Gate.io (ETH) balance down 56%: $19.5M \u2192 $8.55M between checks.",
@@ -2610,41 +2644,6 @@
     "status": "MONITORING",
     "basis": "Destination is unlabeled. Not linked to any flagged wallet.",
     "risk": 40
-   }
-  },
-  {
-   "id": "ETH:0xc720202ce6e57d993bc15b9157fdb57f00244e1b6592b416fba48c4839768a67:6645116.43",
-   "url": "https://eth.blockscout.com/tx/0xc720202ce6e57d993bc15b9157fdb57f00244e1b6592b416fba48c4839768a67",
-   "title": "[SAFE] Bitfinex: Hot Wallet received $6.6M (6.65M USDT) from an unlabeled address 0x386F\u20267F03.",
-   "content_text": "Bitfinex: Hot Wallet received $6.6M (6.65M USDT) from an unlabeled address 0x386F\u20267F03. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 20/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-18T09:09:59Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 20
-   }
-  },
-  {
-   "id": "ETH:0xd8f4741f85750082fc878b79aff005ef9f12afcdc4881dcdab829dc205aa2a1c:28356.907",
-   "url": "https://eth.blockscout.com/tx/0xd8f4741f85750082fc878b79aff005ef9f12afcdc4881dcdab829dc205aa2a1c",
-   "title": "[SAFE] Binance 28 received $44.1M (28,357 ETH) from an unlabeled address 0x690C\u202691cC.",
-   "content_text": "Binance 28 received $44.1M (28,357 ETH) from an unlabeled address 0x690C\u202691cC. Status: SAFE. Inbound deposit. Funds entered exchange custody. Risk score 30/100. Sources: https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan Labels are heuristic, not attribution.",
-   "date_published": "2026-12-18T09:04:47Z",
-   "tags": [
-    "exchange",
-    "SAFE",
-    "large",
-    "whale"
-   ],
-   "_hackwatch": {
-    "status": "SAFE",
-    "basis": "Inbound deposit. Funds entered exchange custody.",
-    "risk": 30
    }
   }
  ]

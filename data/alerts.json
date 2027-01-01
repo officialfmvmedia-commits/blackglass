@@ -1,6 +1,62 @@
 {
- "generated": "2027-01-01T14:53:54.197937Z",
+ "generated": "2027-01-01T21:41:17.800033Z",
  "alerts": [
+  {
+   "id": "drop:ETH:0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43:2027-01-01T21",
+   "type": "exchange",
+   "tags": [
+    "anomaly"
+   ],
+   "entity": "Coinbase",
+   "time": "2027-01-01T21:41:17.800033Z",
+   "chain": "ETH",
+   "usd": 4536547,
+   "level": 70,
+   "message": "Coinbase 10 (ETH) balance down 55%: $8.30M \u2192 $3.76M between checks.",
+   "reasons": [
+    "balance drop \u226540% between runs"
+   ],
+   "tx_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "address_url": "https://eth.blockscout.com/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Coinbase",
+   "status": "MONITORING",
+   "basis": "No matching internal transfer found in logged activity. Destination not identified."
+  },
+  {
+   "id": "ETH:0xa2d0f82fc62cd0b6b36ebb413364cbc16f859ea477bd8e72926203fa8610ad04:7756377.85",
+   "type": "exchange",
+   "tags": [
+    "large"
+   ],
+   "entity": "Bitfinex",
+   "time": "2027-01-01T17:38:23Z",
+   "chain": "ETH",
+   "usd": 7750343,
+   "level": 20,
+   "message": "Bitfinex: Hot Wallet received $7.8M (7.76M USDT) from an unlabeled address 0x386F\u20267F03.",
+   "counterparty_label": "an unlabeled address 0x386F\u20267F03",
+   "direction": "in",
+   "reasons": [],
+   "tx_url": "https://eth.blockscout.com/tx/0xa2d0f82fc62cd0b6b36ebb413364cbc16f859ea477bd8e72926203fa8610ad04",
+   "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "address_url": "https://eth.blockscout.com/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+   "sources": [
+    {
+     "name": "brianleect/etherscan-labels (etherscan, MIT)",
+     "url": "https://github.com/brianleect/etherscan-labels/tree/main/data/etherscan"
+    }
+   ],
+   "cluster": "Bitfinex",
+   "status": "SAFE",
+   "basis": "Inbound deposit. Funds entered exchange custody."
+  },
   {
    "id": "drop:ETH:0x0d0707963952f2fba59dd06f2b425ace40b492fe:2027-01-01T14",
    "type": "exchange",
