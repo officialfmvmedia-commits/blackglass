@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:01:12.088778Z",
+ "generated": "2027-01-01T14:53:54.197937Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -22,13 +22,13 @@
    },
    "monitored": true,
    "flow_in_usd": 0,
-   "flow_out_usd": 837729,
+   "flow_out_usd": 0,
    "biggest": {
-    "usd": 763940.0,
-    "text": "10.00M STRK out to 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x2532d4a1b68cff3fb92b9c15f92e698a5a3759ebfd54f76ad56307a350e018f4"
+    "usd": 1.6049832150000001e-15,
+    "text": "1e-18 ETH in from 0x28C62A\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x0622b4fa1a219ac0361d455b491ecee79f71b2466c0408e0fae909da0f0184c6"
    },
-   "alerts_24h": 2,
+   "alerts_24h": 0,
    "anomaly": false
   },
   {
@@ -65,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 16028556,
-   "flow_out_usd": 67922415,
+   "flow_in_usd": 13737796,
+   "flow_out_usd": 16156479,
    "biggest": {
-    "usd": 49953397.85410184,
-    "text": "50.00M USDT out to 0xea6DF8\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xb1a38875f6e5f344e0b07c1f25414506647a33e262730b5f8d72f56d7a7951b7"
+    "usd": 7992637.854076068,
+    "text": "8.00M USDT out to 0x14681E\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x74d7effdc6a30dcd1d57199ef8afb82e82ec8e136fbf010ff57ee4506ab7074f"
    },
-   "alerts_24h": 10,
+   "alerts_24h": 9,
    "anomaly": false
   },
   {
@@ -90,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 2225,
-   "flow_out_usd": 11617,
+   "flow_in_usd": 12,
+   "flow_out_usd": 1158,
    "biggest": {
-    "usd": 5992.425096,
-    "text": "5,999 USDT0 out to BeaconProxy",
-    "tx": "https://optimism.blockscout.com/tx/0x411b366d4d67f258ee54bf2158217f4e269b46cead34723742319d49fb478279"
+    "usd": 997.982019,
+    "text": "999 USDT0 out to BeaconProxy",
+    "tx": "https://optimism.blockscout.com/tx/0xb7cef7edc2c0bdd77d9d424a18ad3b2844e1e7b687e6349b80e0dff745afebfd"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -129,15 +129,15 @@
     "deposit": 2
    },
    "monitored": true,
-   "flow_in_usd": 6782552,
-   "flow_out_usd": 5268003,
+   "flow_in_usd": 401966,
+   "flow_out_usd": 76092,
    "biggest": {
-    "usd": 5415438.969101021,
-    "text": "3,401 ETH in from 0x6Bb99a\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xd30356bfff8f566ee762e1a4135725d75924775446b4cd190cf33e4ce3161209"
+    "usd": 227907.6084466732,
+    "text": "142 ETH in from 0xEDc700\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xa1bcb70a6e79419642f827297455c50788cebcb32b9a937465af7ce31489738d"
    },
-   "alerts_24h": 2,
-   "anomaly": true
+   "alerts_24h": 1,
+   "anomaly": false
   },
   {
    "entity": "Poloniex",
@@ -220,9 +220,13 @@
     "unspecified": 12
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 300,
+   "flow_out_usd": 329623,
+   "biggest": {
+    "usd": 149711.47841926417,
+    "text": "149,760 USDC out to 0x7E1a06\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xc871b93feb722952ad3db62394838983fc725f0470ca4f9318fa75f78dff9451"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -273,13 +277,9 @@
     "unspecified": 9
    },
    "monitored": true,
-   "flow_in_usd": 5067773,
-   "flow_out_usd": 4986871,
-   "biggest": {
-    "usd": 2014291.9780000001,
-    "text": "417,903 UNI in from Forwarder",
-    "tx": "https://eth.blockscout.com/tx/0xb516dfdf3df8db60c9a7ff38a0fb7377661382abd084a504aac0adcc77e8b793"
-   },
+   "flow_in_usd": 0,
+   "flow_out_usd": 0,
+   "biggest": null,
    "alerts_24h": 0,
    "anomaly": false
   },
@@ -295,11 +295,15 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
-   "alerts_24h": 0,
-   "anomaly": false
+   "flow_in_usd": 1710359,
+   "flow_out_usd": 5627878,
+   "biggest": {
+    "usd": 3022183.393845,
+    "text": "1,883 ETH out to Gate.io",
+    "tx": "https://eth.blockscout.com/tx/0x49226fb22b04a408960057fdfe61246fd802197c45f8476630e187b06720ca26"
+   },
+   "alerts_24h": 1,
+   "anomaly": true
   },
   {
    "entity": "Bittrex",
