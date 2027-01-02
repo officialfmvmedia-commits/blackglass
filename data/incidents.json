@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:52:37.696190Z",
+ "generated": "2027-01-02T21:30:40.463455Z",
  "incidents": [
   {
    "id": "H8916",
@@ -22,6 +22,50 @@
    "technique": "Bridge Logic Flaw",
    "classification": "Bridge & Cross-Chain",
    "description": "The attacker held withdrawal orders that Relay's deposit contracts accepted as validly signed, and used them to empty those contracts on several chains. They then made the Ethereum deposit contract send its own ETH back to itself 208 times, which it recorded as about 6,200 ETH of new deposits. Relay's solver wallet paid out real funds on other chains against those fake deposits. Relay paused all supported chains and restored service in stages. It has not said how the attacker obtained the signed orders.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HAlby Hub",
+   "name": "Alby Hub",
+   "date": "2027-01-01",
+   "amount_usd": 158000,
+   "chains": [
+    "Bitcoin"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Attackers gained access to Alby's infrastructure and drained hosted Alby Hub Lightning wallets, sweeping their on-chain Bitcoin balances and moving Lightning balances out through swaps. Alby shut down its services and confirmed losses for some Alby Cloud users. It also told users running their own hub linked to an Alby account to shut it down as a precaution. Alby has not said how the attackers got in.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "H225",
+   "name": "Enzyme Finance",
+   "date": "2027-01-01",
+   "amount_usd": 31800,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Rounding Error",
+   "classification": "Token & Share Accounting",
+   "description": "The SaiberAssetsClub - LTGF vault, run on Enzyme Finance, rounded its share price down to USDC's six decimals when issuing shares, so large deposits received slightly more shares than they paid for. Attackers flash-loaned about 80 million USDC at a time, then deposited and redeemed repeatedly within one transaction, taking a few dollars from other depositors each time. Several contracts repeated this in about 5,300 transactions over 27 hours. We found no other Enzyme vault drained this way.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -186,6 +230,28 @@
    "addresses": []
   },
   {
+   "id": "H680",
+   "name": "Tinyman",
+   "date": "2026-12-30",
+   "amount_usd": 26000,
+   "chains": [
+    "Algorand"
+   ],
+   "technique": "Key Leaked via Infrastructure",
+   "classification": "Frontend & Infrastructure",
+   "description": "Attackers compromised Tinyman's backend servers and drained 547 accounts that appear to hold its farm rewards, then sold most of the tokens. Tinyman took parts of its app offline, rebuilt its servers, set up new reward accounts and refunded the TINY farms. Liquidity pools, tALGO and locked TINY were not affected.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
    "id": "H9675",
    "name": "Brasil Bitcoin",
    "date": "2026-12-29",
@@ -203,6 +269,32 @@
    "technique": null,
    "classification": null,
    "description": "Brazilian cryptocurrency exchange Brasil Bitcoin suffered unauthorized withdrawals from its hot wallets across multiple blockchains, starting around 08:15 UTC on December 29, 2026. The attacker kept draining new deposits as they arrived, and most of the stolen USDT reached the exchange's Tron hot wallet after the attack had begun. Most of the stolen assets were then consolidated into ETH and BTC. The exchange confirmed a security incident and temporarily suspended platform access. How the attacker gained access to the hot wallets has not been established.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HWarden Protocol",
+   "name": "Warden Protocol",
+   "date": "2026-12-29",
+   "amount_usd": 280000,
+   "chains": [
+    "BSC",
+    "Ethereum",
+    "Base",
+    "Polygon",
+    "Arbitrum"
+   ],
+   "technique": null,
+   "classification": null,
+   "description": "Thousands of wallets, reported to belong to Warden Protocol users, were emptied into a single address across several EVM networks between December 29, 2026 and January 1, 2027. More than 250 of them held Warden's WARD token. A private key leak is suspected but not confirmed. Warden has not acknowledged the drain. It said wallets and private keys were not affected by the separate Relay incident and that its Token Terminal is safe to use.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -814,98 +906,6 @@
    "technique": "Withdrawal Logic Flaw",
    "classification": "Protocol Logic",
    "description": "XimFlow's legacy liquidity contract let liquidity positions be opened and withdrawn within the same transaction, with no minimum holding period. An attacker used flash loans to distort the XMF/USDT pool's reserve ratio and withdraw more USDT than they had put in. The team stopped using the contract, said it had refunded the users who took part in LP minting, and announced a replacement with a 24-hour lock.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H1700",
-   "name": "Wombat Exchange",
-   "date": "2026-12-24",
-   "amount_usd": 8600,
-   "chains": [
-    "BSC"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "An attacker used a flash loan to drain BNBx from a Wombat Exchange pool on BSC in a single transaction. They made a large WBNB deposit, swapped 2.90 BNBx for 26.76 BNBx, withdrew the deposit and sold the BNBx for BNB. The same wallet exploited Vesta Finance on Arbitrum the next day. The root cause has not been confirmed.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HTerra Classic Hyperlane Warp Routes",
-   "name": "Terra Classic Hyperlane Warp Routes",
-   "date": "2026-12-23",
-   "amount_usd": 10250,
-   "chains": [
-    "Terra Classic",
-    "Ethereum",
-    "Solana"
-   ],
-   "technique": "Unknown",
-   "classification": "Bridge & Cross-Chain",
-   "description": "Between December 23 and 24, 2026, unauthorized withdrawals affected Hyperlane warp routes connected to Terra Classic, with WBTC, PAXG, WETH, wSPYx, LUNC and 3.92B JURIS released or minted to the attacker. Juris Protocol took its Hyperlane validators offline, said pool liquidity of its own was affected and said its lending, staking and governance contracts were not exploited. A root cause has not been published.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H3577",
-   "name": "BitMart",
-   "date": "2026-12-23",
-   "amount_usd": null,
-   "chains": [
-    "Ethereum",
-    "BSC",
-    "Solana"
-   ],
-   "technique": null,
-   "classification": null,
-   "description": "On December 23, 2026, BitMart wallets on Ethereum, BSC and Solana were swept while the exchange's parent company was in court-ordered provisional liquidation. BitMart's founder reported the incident as a theft, while the liquidators, who had not been given the wallet keys, said the transfers were made without their authorization. The Ethereum and BSC tokens went to a single address that swapped or moved them on. Who made the transfers and how they gained access have not been established.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H4987",
-   "name": "Opus",
-   "date": "2026-12-23",
-   "amount_usd": 19,
-   "chains": [
-    "Starknet"
-   ],
-   "technique": "Reward Logic Flaw",
-   "classification": "Protocol Logic",
-   "description": "One address captured most of the yield meant for CASH/USDC liquidity providers staking with Opus on Starknet, in five transactions between December 23 and December 29, 2026. Each transaction used flash loans to open a large liquidity position, staked it, triggered a yield distribution, then claimed and unstaked before repaying. The staking contract had no minimum staking period, so liquidity present for a single transaction earned the same share as long-term liquidity. Opus paused the boosted yield and announced a new staking contract with a 24-hour timelock. Staked positions, accrued yield and withdrawals were not affected.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
