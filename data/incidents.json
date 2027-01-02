@@ -1,6 +1,38 @@
 {
- "generated": "2027-01-02T02:33:38.092748Z",
+ "generated": "2027-01-02T09:35:32.932435Z",
  "incidents": [
+  {
+   "id": "H8916",
+   "name": "Relay",
+   "date": "2027-01-01",
+   "amount_usd": 10900000,
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Polygon",
+    "Arbitrum",
+    "Optimism",
+    "Unichain",
+    "BSC",
+    "Robinhood Chain",
+    "Ink",
+    "Avalanche",
+    "Monad"
+   ],
+   "technique": "Bridge Logic Flaw",
+   "classification": "Bridge & Cross-Chain",
+   "description": "The attacker held withdrawal orders that Relay's deposit contracts accepted as validly signed, and used them to empty those contracts on several chains. They then made the Ethereum deposit contract send its own ETH back to itself 208 times, which it recorded as about 6,200 ETH of new deposits. Relay's solver wallet paid out real funds on other chains against those fake deposits. Relay paused all supported chains and restored service in stages. It has not said how the attacker obtained the signed orders.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
   {
    "id": "H8492",
    "name": "Liberty Swap",
@@ -874,28 +906,6 @@
    "technique": "Reward Logic Flaw",
    "classification": "Protocol Logic",
    "description": "One address captured most of the yield meant for CASH/USDC liquidity providers staking with Opus on Starknet, in five transactions between December 23 and December 29, 2026. Each transaction used flash loans to open a large liquidity position, staked it, triggered a yield distribution, then claimed and unstaked before repaying. The staking contract had no minimum staking period, so liquidity present for a single transaction earned the same share as long-term liquidity. Opus paused the boosted yield and announced a new staking contract with a 24-hour timelock. Staked positions, accrued yield and withdrawals were not affected.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "HCoTrader (Bancor LM fund)",
-   "name": "CoTrader (Bancor LM fund)",
-   "date": "2026-12-22",
-   "amount_usd": 13976.79,
-   "chains": [
-    "Ethereum"
-   ],
-   "technique": "Spot Price Manipulation",
-   "classification": "Oracle Manipulation",
-   "description": "The Bancor LM fund (FND), a CoTrader smart fund and not the Bancor protocol itself, calculated deposit share issuance using asset valuations obtained through ExchangePortal and 1inch's getExpectedReturn function, which relied on manipulable Uniswap V2 spot reserves. The attacker used a Morpho flash loan to artificially reduce the valuation of an asset representing 99.99% of the fund's value, then deposited 0.002 ETH to acquire a disproportionate share of the fund and withdraw approximately 80% of its assets.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
