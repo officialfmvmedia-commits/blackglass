@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:35:32.932435Z",
+ "generated": "2027-01-02T16:52:37.696190Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -21,14 +21,14 @@
     "hot": 24
    },
    "monitored": true,
-   "flow_in_usd": 88009740,
-   "flow_out_usd": 109658317,
+   "flow_in_usd": 119913,
+   "flow_out_usd": 0,
    "biggest": {
-    "usd": 83513073.60801041,
-    "text": "83.58M USDT in from 0x690C3E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xf54488dc00c398f5cbeee812307ebda5ca201417403fb708c5551163446fc604"
+    "usd": 119913.12000000001,
+    "text": "120,000 USDT in from 0x1157A2\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x388c83922a78703f270826405e68b0cb7fb0bc096099125e5e54753f7ce32902"
    },
-   "alerts_24h": 3,
+   "alerts_24h": 2,
    "anomaly": false
   },
   {
@@ -65,14 +65,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 5944035,
-   "flow_out_usd": 15836205,
+   "flow_in_usd": 160660365,
+   "flow_out_usd": 90877741,
    "biggest": {
-    "usd": 4996292.853691594,
-    "text": "5.00M USDT out to 0x14681E\u2026",
-    "tx": "https://eth.blockscout.com/tx/0x6c0c1010b5573ad23d0a03d9fe4da650cb6d04ec914cb56bcdfe979cb4ec82b1"
+    "usd": 84938460.0,
+    "text": "85.00M USDT in from 0x575428\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x92e376e5937bd3a0ba2fe0ec918794a128b27d1a1250f42c7dc78beb605ff674"
    },
-   "alerts_24h": 3,
+   "alerts_24h": 11,
    "anomaly": false
   },
   {
@@ -90,12 +90,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 1219,
-   "flow_out_usd": 1996,
+   "flow_in_usd": 616,
+   "flow_out_usd": 3376,
    "biggest": {
-    "usd": 1987.222638327659,
-    "text": "1,989 USDT0 out to 0x6c9Ede\u2026",
-    "tx": "https://optimism.blockscout.com/tx/0x7457921de26a28aa579a03c933ac35529ca56f0fbbf09bccf85e433703797512"
+    "usd": 1997.4067969999999,
+    "text": "1,999 USDT0 out to BeaconProxy",
+    "tx": "https://optimism.blockscout.com/tx/0xc741c8bce8303bede1dcecfe50a437ed5d38a2e7f0501a2b5a75747bb593bc48"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -290,8 +290,8 @@
    "flow_in_usd": 0,
    "flow_out_usd": 0,
    "biggest": null,
-   "alerts_24h": 1,
-   "anomaly": true
+   "alerts_24h": 0,
+   "anomaly": false
   },
   {
    "entity": "Bittrex",
