@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:41:17.800033Z",
+ "generated": "2027-01-02T02:33:38.092748Z",
  "incidents": [
   {
    "id": "H8492",
@@ -12,6 +12,28 @@
    "technique": "Missing Slippage Check",
    "classification": "Protocol Logic",
    "description": "Two wallets used flash loans to force 566 unfinished Liberty Launch bonding curves to graduate early. They set up each token's trading pool in advance and bought out the rest of its curve, so that graduation spent the curve's reserves buying the token from their own liquidity at a rigged price. Graduated tokens and user wallets were not affected. Liberty Swap paused bonding and new deposits, and said it fully refunded holders across 603 affected wallets.",
+   "returned": null,
+   "attribution": "Unattributed",
+   "actor": null,
+   "sources": [
+    {
+     "name": "DefiLlama hacks",
+     "url": "https://defillama.com/hacks"
+    }
+   ],
+   "addresses": []
+  },
+  {
+   "id": "HARESSHIELD",
+   "name": "ARESSHIELD",
+   "date": "2026-12-31",
+   "amount_usd": 7447,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Delegatecall Hijack",
+   "classification": "Access Control",
+   "description": "ARESSHIELD's fallback passed any call rejected by its main delegate contract to a second one, which let anyone change the address it delegated to. The attacker pointed it at a malicious contract that ran with ARESSHIELD's permissions, then used existing token approvals to pull funds from 20 addresses in a single transaction. Wallets that still have approvals to ARESSHIELD remain at risk until they revoke them.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,
@@ -874,28 +896,6 @@
    "technique": "Spot Price Manipulation",
    "classification": "Oracle Manipulation",
    "description": "The Bancor LM fund (FND), a CoTrader smart fund and not the Bancor protocol itself, calculated deposit share issuance using asset valuations obtained through ExchangePortal and 1inch's getExpectedReturn function, which relied on manipulable Uniswap V2 spot reserves. The attacker used a Morpho flash loan to artificially reduce the valuation of an asset representing 99.99% of the fund's value, then deposited 0.002 ETH to acquire a disproportionate share of the fund and withdraw approximately 80% of its assets.",
-   "returned": null,
-   "attribution": "Unattributed",
-   "actor": null,
-   "sources": [
-    {
-     "name": "DefiLlama hacks",
-     "url": "https://defillama.com/hacks"
-    }
-   ],
-   "addresses": []
-  },
-  {
-   "id": "H9714",
-   "name": "Jasper Vault PPO",
-   "date": "2026-12-22",
-   "amount_usd": 21000,
-   "chains": [
-    "Jasper Vault"
-   ],
-   "technique": "Unknown",
-   "classification": "Protocol Logic",
-   "description": "An apparent pricing discrepancy in Jasper Vault's PPO options allowed four accounts to purchase BTC call options with a $1 strike at approximately 56% of their reported fair value and subsequently close them at higher valuations. Across 54 trades, the accounts generated approximately $21,000 in net proceeds by repeatedly reinvesting their returns. Approximately $15,500 in USDC was subsequently bridged to Base through Hyperlane. The incident and underlying pricing vulnerability have not been publicly confirmed by Jasper Vault.",
    "returned": null,
    "attribution": "Unattributed",
    "actor": null,

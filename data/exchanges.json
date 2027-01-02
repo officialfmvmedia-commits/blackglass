@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:41:17.800033Z",
+ "generated": "2027-01-02T02:33:38.092748Z",
  "note": "Flows are sums of transfers seen in recently polled wallets this run (last ~50 tx per wallet), not full exchange totals.",
  "exchanges": [
   {
@@ -61,14 +61,14 @@
     "deposit": 1
    },
    "monitored": true,
-   "flow_in_usd": 9211948,
-   "flow_out_usd": 8112213,
+   "flow_in_usd": 10857832,
+   "flow_out_usd": 4769261,
    "biggest": {
-    "usd": 7750343.3880327,
-    "text": "7.76M USDT in from 0x386F6B\u2026",
-    "tx": "https://eth.blockscout.com/tx/0xa2d0f82fc62cd0b6b36ebb413364cbc16f859ea477bd8e72926203fa8610ad04"
+    "usd": 6248040.07095686,
+    "text": "6.25M USDT in from 0x386F6B\u2026",
+    "tx": "https://eth.blockscout.com/tx/0xb3fcfdcc768afb7fdf2368fbc7b44b002e0b73187119d2ab7c90f5648d35a632"
    },
-   "alerts_24h": 6,
+   "alerts_24h": 4,
    "anomaly": false
   },
   {
@@ -86,12 +86,12 @@
     "hot": 1
    },
    "monitored": true,
-   "flow_in_usd": 158,
-   "flow_out_usd": 12797,
+   "flow_in_usd": 0,
+   "flow_out_usd": 611271,
    "biggest": {
-    "usd": 4993.791042,
-    "text": "4,999 USDT0 out to BeaconProxy",
-    "tx": "https://optimism.blockscout.com/tx/0x54efb897da17bb4ffdfbd2c60b264be10c35d6b667653b23fcb208855f6a9c1d"
+    "usd": 604623.6656234546,
+    "text": "605,215 USDT0 out to ERC1967Proxy",
+    "tx": "https://optimism.blockscout.com/tx/0x213c8ae6e0d3a90bb1c504ce06b45760d23a647e14f2d41a762096dc6e04ccc9"
    },
    "alerts_24h": 0,
    "anomaly": false
@@ -108,9 +108,13 @@
     "deposit": 4
    },
    "monitored": true,
-   "flow_in_usd": 0,
-   "flow_out_usd": 0,
-   "biggest": null,
+   "flow_in_usd": 759301,
+   "flow_out_usd": 756045,
+   "biggest": {
+    "usd": 604654.7074343635,
+    "text": "391.7 ETH in from 0xf2FbEC\u2026",
+    "tx": "https://eth.blockscout.com/tx/0x149c48aab5b4731e8227796808851990582fccf3e927feed6b18d997274dfc9e"
+   },
    "alerts_24h": 0,
    "anomaly": false
   },
